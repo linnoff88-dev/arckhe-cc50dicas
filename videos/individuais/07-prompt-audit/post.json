@@ -1,6 +1,6 @@
 {
  "titulo": "Plantei quatro erros num CLAUDE.md e um comando do Claude Code achou os quatro #ClaudeCode",
- "descricao": "Um comando que lê seu CLAUDE.md, skills, agentes e regras e aponta o que foi escrito para modelos antigos, o que cita arquivo que não existe e o que se contradiz, com a correção proposta em diff.\n\nTécnica 07: Auditoria das instruções (/doctor prompt-audit).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/07-prompt-audit.html\n\nBase: documentação oficial da Anthropic\n- Audit your instruction files: https://code.claude.com/docs/en/memory#audit-your-instruction-files\n- Skills — /doctor: https://code.claude.com/docs/en/skills\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/07-prompt-audit.html"
+ "descricao": "Um comando que lê seu CLAUDE.md, skills, agentes e regras e aponta o que foi escrito para modelos antigos, o que cita arquivo que não existe e o que se contradiz, com a correção proposta em diff.\n\nTécnica 07: Auditoria das instruções (/doctor prompt-audit).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/07-prompt-audit.html\n\nBase: documentação oficial da Anthropic\n- Audit your instruction files: https://code.claude.com/docs/en/memory#audit-your-instruction-files\n- Skills — /doctor: https://code.claude.com/docs/en/skills\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/07-prompt-audit.html"
 }

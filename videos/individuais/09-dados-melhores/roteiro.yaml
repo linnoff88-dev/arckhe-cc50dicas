@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -73,7 +73,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">09</span><h1 style="margin-top:70px;font-size:96px">Se o Claude vive <span class="y">pesquisando</span> no Google para você, ele está <span class="y">trabalhando</span> com dado ruim.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Dados melhores, resultado melhor</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">09</span><h1 style="margin-top:70px;font-size:96px">Se o Claude vive <span class="y">pesquisando</span> no Google para você, ele está <span class="y">trabalhando</span> com dado ruim.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Dados melhores, resultado melhor</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: 'Busca web é lenta e volta rasa. O jeito certo é conectar a fonte de dados de verdade por MCP:'
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
@@ -119,7 +119,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Dados melhores, resultado melhor</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Better data</div><span class="chip">RECURSO NATIVO</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Dados melhores, resultado melhor</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Better data</div><span class="chip">RECURSO NATIVO</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: seu banco, seu CRM, sua planilha. Um comando, claude mcp add, e o Claude consulta direto, cruza e enriquece.
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
@@ -168,7 +168,7 @@ cenas:
     </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;top:250px;font-family:Sora;font-weight:800;font-size:40px;letter-spacing:4px;color:#9a9aa6">ADICIONAR UM SERVIDOR MCP REMOTO</div><div style="position:absolute;left:60px;right:60px;top:330px;display:flex;flex-direction:column;gap:40px"><div class="term" style="position:static"><div class="bar"><i></i><i></i><i></i><span>claude code</span></div><pre><span class="p">›</span> <span style="white-space:nowrap">claude</span> <span style="white-space:nowrap">mcp</span> <span style="white-space:nowrap">add</span> <span style="white-space:nowrap">--transport</span> <span style="white-space:nowrap">http</span> <span style="white-space:nowrap">minha-base</span> <span style="white-space:nowrap">https://exemplo.com/mcp</span>
 
 
-    <span class="p">›</span> <span style="white-space:nowrap">/mcp</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    <span class="p">›</span> <span style="white-space:nowrap">/mcp</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: 'Só lembra: acesso mínimo, de preferência somente leitura.'
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
@@ -214,8 +214,8 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Busca web lenta, dados rasos.</p></div><div class="box" style="top:840px;border-color:#FACC15"><div class="r" style="color:#FACC15">DEPOIS</div><p>Consulta direta na fonte, dados atuais e conferíveis.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Busca web lenta, dados rasos.</p></div><div class="box" style="top:840px;border-color:#FACC15"><div class="r" style="color:#FACC15">DEPOIS</div><p>Consulta direta na fonte, dados atuais e conferíveis.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -260,4 +260,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'

@@ -2,7 +2,7 @@
 
 Nível 1 — Configure direito · básico · técnica de prompt · estável · teste: testado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/05-regras-com-motivo.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/05-regras-com-motivo.html
 
 ## Resumo rápido
 Os modelos atuais levam "nunca" ao pé da letra e aplicam ênfase em CAIXA ALTA além da conta. Escreva cada regra com o motivo, ou diga o que fazer no lugar.

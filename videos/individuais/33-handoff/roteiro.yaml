@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -69,7 +69,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">33</span><h1 style="margin-top:70px;font-size:105px">Limpar a <span class="y">conversa</span> apaga as <span class="y">decisões.</span> Não limpar arrasta todos os erros.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Passagem de bastão entre sessões</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">33</span><h1 style="margin-top:70px;font-size:105px">Limpar a <span class="y">conversa</span> apaga as <span class="y">decisões.</span> Não limpar arrasta todos os erros.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Passagem de bastão entre sessões</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: 'A saída é o bilhete de passagem. Antes do clear, pede: escreve um handoff com o objetivo, o que'
   html: '<section class="card cc" style="--c:#34D399"><div class="glow"></div><style>
 
@@ -115,7 +115,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Passagem de bastão entre sessões</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Session handoff</div><span class="chip">PRÁTICA</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Passagem de bastão entre sessões</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Session handoff</div><span class="chip">PRÁTICA</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: foi feito, as decisões e por quê, o que falta e a próxima ação, sem as tentativas que falharam.
   html: '<section class="card cc" style="--c:#34D399"><div class="glow"></div><style>
 
@@ -165,7 +165,7 @@ cenas:
     style="white-space:nowrap">e</span> <span style="white-space:nowrap">por</span> <span style="white-space:nowrap">quê,</span> <span style="white-space:nowrap">o</span> <span style="white-space:nowrap">que</span> <span style="white-space:nowrap">está</span> <span style="white-space:nowrap">pela</span> <span style="white-space:nowrap">metade,</span> <span style="white-space:nowrap">próxima</span> <span style="white-space:nowrap">ação</span> <span style="white-space:nowrap">exata</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">dúvidas</span> <span style="white-space:nowrap">em</span> <span style="white-space:nowrap">aberto.</span> <span style="white-space:nowrap">Sem</span> <span style="white-space:nowrap">as</span> <span style="white-space:nowrap">tentativas</span> <span style="white-space:nowrap">que</span> <span style="white-space:nowrap">falharam.</span>
 
 
-    <span style="white-space:nowrap">Leia</span> <span style="white-space:nowrap">HANDOFF.md</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">continue</span> <span style="white-space:nowrap">da</span> <span style="white-space:nowrap">próxima</span> <span style="white-space:nowrap">ação.</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    <span style="white-space:nowrap">Leia</span> <span style="white-space:nowrap">HANDOFF.md</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">continue</span> <span style="white-space:nowrap">da</span> <span style="white-space:nowrap">próxima</span> <span style="white-space:nowrap">ação.</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: A sessão nova lê o bilhete e continua leve, sabendo tudo que importa.
   html: '<section class="card cc" style="--c:#34D399"><div class="glow"></div><style>
 
@@ -211,8 +211,8 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Contexto perdido ou contexto inchado.</p></div><div class="box" style="top:840px;border-color:#34D399"><div class="r" style="color:#34D399">DEPOIS</div><p>Continuidade com contexto limpo.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.
+    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Contexto perdido ou contexto inchado.</p></div><div class="box" style="top:840px;border-color:#34D399"><div class="r" style="color:#34D399">DEPOIS</div><p>Continuidade com contexto limpo.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#34D399"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -257,4 +257,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'
+    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'

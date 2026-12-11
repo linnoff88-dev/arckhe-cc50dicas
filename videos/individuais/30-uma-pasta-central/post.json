@@ -1,6 +1,6 @@
 {
  "titulo": "Cada computador seu tem um Claude Code diferente #ClaudeCode",
- "descricao": "Guarde skills, agentes, configurações e projetos em um lugar só, versionado no git. Em qualquer máquina, um pull traz tudo.\n\nTécnica 30: Uma pasta central (One home folder).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/30-uma-pasta-central.html\n\nBase: documentação oficial da Anthropic\n- Explore the .claude directory: https://code.claude.com/docs/en/claude-directory\n- Settings: https://code.claude.com/docs/en/settings\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/30-uma-pasta-central.html"
+ "descricao": "Guarde skills, agentes, configurações e projetos em um lugar só, versionado no git. Em qualquer máquina, um pull traz tudo.\n\nTécnica 30: Uma pasta central (One home folder).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/30-uma-pasta-central.html\n\nBase: documentação oficial da Anthropic\n- Explore the .claude directory: https://code.claude.com/docs/en/claude-directory\n- Settings: https://code.claude.com/docs/en/settings\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/30-uma-pasta-central.html"
 }

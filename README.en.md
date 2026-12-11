@@ -1,6 +1,6 @@
 # cc50dicas — Claude Code working on its own, and getting it right
 
-[![cc50dicas](guia/assets/banner-en.jpg)](https://inematds.github.io/cc50dicas/guia/)
+[![cc50dicas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ A free manual for people who use Claude Code and want it to work more on its own
 
 ## 📖 Manual
 
-- **Web (PT/EN/ES):** https://inematds.github.io/cc50dicas/guia/
+- **Web (PT/EN/ES):** https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/
 - 🎬 Vídeo completo: https://www.youtube.com/watch?v=cjLU4JhC0ms
 - **PDF:** [português](pdf/cc50dicas-pt.pdf) · [english](pdf/cc50dicas-en.pdf) · [español](pdf/cc50dicas-es.pdf)
 - **Chapters in markdown:** [`tecnicas/`](tecnicas/) · **Prompt and command library:** [`prompts/PROMPTS.md`](prompts/PROMPTS.md)
@@ -33,14 +33,14 @@ A free manual for people who use Claude Code and want it to work more on its own
 | 2 | Test in the terminal what can be proven and save the output | `claude -p ... > evidencias/NN-*.txt` | 🧠 session · 🤖 `claude -p` |
 | 3 | Write or update the technique in the base (single source) | edit `base/nivelN.yaml` | 🧠 session |
 | 4 | Validate the base: fields, count per level, Anthropic source, forbidden terms, links | `python3 scripts/validar_base.py --links` | ⚙️ script |
-| 5 | Translate to EN and ES using the central translator | `scripts/traduzir_base.sh [en es] [N...]` | 🤖 `inema-traduz` |
+| 5 | Translate to EN and ES using the central translator | `scripts/traduzir_base.sh [en es] [N...]` | 🤖 `arckhe-traduz` |
 | 6 | Generate the site (PT/EN/ES), the markdown chapters, and the prompt library | `python3 scripts/gerar_site.py` | ⚙️ script |
 | 7 | Generate the PDFs | `scripts/gerar_pdf.sh` | ⚙️ script |
 | 8 | Generate the short video scripts (9:16) | `python3 scripts/gerar_roteiros.py [N...]` | ⚙️ script |
 | 9 | Render the shorts with Nei's voice, subtitles, and soundtrack | `scripts/render_shorts.sh [N...]` (`cardshorts` engine, GPU slot) | ⚙️ script |
 | 10 | Put the videos in the x3 queue (lives3) and the promo on the promo channels | `scripts/enfileirar.sh` | ⚙️ script |
 | 11 | Publish the site | `git push` (GitHub Pages) | ⚙️ git |
-| 12 | Card on the portal and topic on Telegram INEMA.CCODE | skills `atualiza-portal` and `postar-telegram` | 🧠 session |
+| 12 | Card on the portal and topic on Telegram ARCKHÉ AI.CCODE | skills `atualiza-portal` and `postar-telegram` | 🧠 session |
 
 When a Claude Code feature changes: fix the technique in step 3 and rerun steps 4 to 9 only for it. Nothing is edited by hand outside `base/`.
 
@@ -64,4 +64,4 @@ The basis is Anthropic's official documentation ([`FONTES.md`](FONTES.md)). Numb
 
 ## License
 
-MIT. Free content from [INEMA.CLUB](https://inema.club).
+MIT. Free content from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-cc50dicas).

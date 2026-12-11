@@ -1,6 +1,6 @@
 {
  "titulo": "Você trata o Claude como uma ferramenta de busca, e ele responde como uma #ClaudeCode",
- "descricao": "Dê ao Claude o que você daria a alguém no primeiro dia: a intenção, como é um bom resultado e exemplos, inclusive os ruins.\n\nTécnica 19: Brief como para um funcionário novo (Brief it like a new hire).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/19-briefing-funcionario.html\n\nBase: documentação oficial da Anthropic\n- Best practices: https://code.claude.com/docs/en/best-practices\n- Prompting best practices: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/19-briefing-funcionario.html"
+ "descricao": "Dê ao Claude o que você daria a alguém no primeiro dia: a intenção, como é um bom resultado e exemplos, inclusive os ruins.\n\nTécnica 19: Brief como para um funcionário novo (Brief it like a new hire).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/19-briefing-funcionario.html\n\nBase: documentação oficial da Anthropic\n- Best practices: https://code.claude.com/docs/en/best-practices\n- Prompting best practices: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/19-briefing-funcionario.html"
 }

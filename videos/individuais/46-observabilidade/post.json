@@ -1,6 +1,6 @@
 {
  "titulo": "A conta veio alta e ninguém sabe qual rotina gastou #ClaudeCode",
- "descricao": "Meça consumo, duração, erros e ferramentas usadas. Sem medição, você não sabe o que melhorar nem quanto custa.\n\nTécnica 46: Observabilidade (Observability).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/46-observabilidade.html\n\nBase: documentação oficial da Anthropic\n- Monitoring (OpenTelemetry): https://code.claude.com/docs/en/monitoring-usage\n- Manage costs effectively: https://code.claude.com/docs/en/costs\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/46-observabilidade.html"
+ "descricao": "Meça consumo, duração, erros e ferramentas usadas. Sem medição, você não sabe o que melhorar nem quanto custa.\n\nTécnica 46: Observabilidade (Observability).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/46-observabilidade.html\n\nBase: documentação oficial da Anthropic\n- Monitoring (OpenTelemetry): https://code.claude.com/docs/en/monitoring-usage\n- Manage costs effectively: https://code.claude.com/docs/en/costs\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/46-observabilidade.html"
 }

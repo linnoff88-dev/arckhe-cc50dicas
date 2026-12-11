@@ -2,7 +2,7 @@
 
 Nível 4 — Escale sua operação · intermediário · recurso nativo · prévia de pesquisa · teste: usado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/34-sessoes-em-segundo-plano.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/34-sessoes-em-segundo-plano.html
 
 ## Resumo rápido
 /background solta a sessão para continuar trabalhando sem ocupar o terminal, e a visão de agentes mostra tudo o que está rodando, o que espera você e o que terminou.

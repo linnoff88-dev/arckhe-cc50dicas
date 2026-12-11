@@ -1,6 +1,6 @@
 {
  "titulo": "Aprovar tudo te transforma em gargalo. Liberar tudo te transforma em bombeiro #ClaudeCode",
- "descricao": "Defina o que a IA decide sozinha, o que precisa da sua aprovação e quando ela deve parar. Autonomia com pontos de controle claros.\n\nTécnica 50: Autonomia supervisionada (Human-in-the-loop).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/50-humano-no-circuito.html\n\nBase: documentação oficial da Anthropic\n- Configure permissions: https://code.claude.com/docs/en/permissions\n- Configure auto mode — add a human checkpoint: https://code.claude.com/docs/en/auto-mode-config\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/50-humano-no-circuito.html"
+ "descricao": "Defina o que a IA decide sozinha, o que precisa da sua aprovação e quando ela deve parar. Autonomia com pontos de controle claros.\n\nTécnica 50: Autonomia supervisionada (Human-in-the-loop).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/50-humano-no-circuito.html\n\nBase: documentação oficial da Anthropic\n- Configure permissions: https://code.claude.com/docs/en/permissions\n- Configure auto mode — add a human checkpoint: https://code.claude.com/docs/en/auto-mode-config\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/50-humano-no-circuito.html"
 }

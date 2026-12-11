@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Retraduz só as técnicas indicadas (inteiras) para EN e ES pelo inema-traduz e troca no base/<lang>/nivelN.yaml.
+"""Retraduz só as técnicas indicadas (inteiras) para EN e ES pelo arckhe-traduz e troca no base/<lang>/nivelN.yaml.
 Uso: python3 scripts/traduzir_tecnicas.py N [N ...]
 Preserva as outras técnicas do nível (inclusive correções manuais)."""
 import concurrent.futures as cf
@@ -43,7 +43,7 @@ def traduzir(lang, t):
 
 def _traduzir(lang, t):
     pedido = REGRAS.format(lang=NOME[lang]) + yaml.safe_dump(t, allow_unicode=True, sort_keys=False, width=1000)
-    out = subprocess.run(["inema-traduz"], input=pedido, capture_output=True, text=True, timeout=900).stdout.strip()
+    out = subprocess.run(["arckhe-traduz"], input=pedido, capture_output=True, text=True, timeout=900).stdout.strip()
     out = out.removeprefix("```yaml").removeprefix("```").removesuffix("```").strip()
     novo = yaml.safe_load(out)
     if isinstance(novo, list):

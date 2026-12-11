@@ -1,23 +1,24 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>03 · Limpar e voltar no contexto — Claude Code | cc50dicas</title>
 <meta name="description" content="Quando você já corrigiu o Claude duas vezes e ele continua errado, não corrija uma terceira. Limpe a conversa com /clear ou volte a um ponto anterior com /rewind e reescreva o pedido com o que aprendeu.">
-<link rel="canonical" href="https://inematds.github.io/cc50dicas/guia/t/03-clear-rewind.html">
-<link rel="alternate" hreflang="pt" href="https://inematds.github.io/cc50dicas/guia/t/03-clear-rewind.html">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/cc50dicas/guia/en/t/03-clear-rewind.html">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/cc50dicas/guia/es/t/03-clear-rewind.html">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/03-clear-rewind.html">
+<link rel="alternate" hreflang="pt" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/03-clear-rewind.html">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/en/t/03-clear-rewind.html">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/es/t/03-clear-rewind.html">
 <meta property="og:title" content="03 · Limpar e voltar no contexto — Claude Code | cc50dicas">
 <meta property="og:description" content="Quando você já corrigiu o Claude duas vezes e ele continua errado, não corrija uma terceira. Limpe a conversa com /clear ou volte a um ponto anterior com /rewind e reescreva o pedido com o que aprendeu.">
-<meta property="og:image" content="https://inematds.github.io/cc50dicas/guia/assets/banner.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/assets/banner.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--amb2:#fde68a;--sky:#38bdf8;--pro:#cbd5e1;color-scheme:dark}
-body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#a16207;--amb2:#854d0e;--sky:#0369a1;--pro:#b45309;color-scheme:light}
+:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;color-scheme:dark}
+body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;color-scheme:light}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
@@ -32,7 +33,7 @@ body.light nav{background:rgba(246,247,249,.86)}
 nav .wrap{display:flex;align-items:center;gap:18px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
 nav .sep{color:var(--mut);opacity:.45}
-nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .clubpro{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:16px;font-size:.92rem}
@@ -40,7 +41,7 @@ nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
 .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px}.lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
 .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;font-size:1.05rem}
-.btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+.btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
 body.light .btn{color:#fff}
 .btn:hover{text-decoration:none;filter:brightness(1.05)}
 .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
@@ -123,26 +124,26 @@ body.light pre{background:#0e0e14;color:#d6d6e0}
 <nav><div class="wrap">
   <a class="brand" href="../index.html">⚡ cc50dicas</a>
   <span class="sep">|</span>
-  <span class="clubpro"><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
+  <span class="clubpro"><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-cc50dicas" target="_blank" rel="noopener">ARCKHÉ AI</a></span>
   <div class="links">
     <a class="sec" href="../index.html#niveis">Os 5 níveis</a>
     <a class="sec" href="../index.html#indice">Todas as técnicas</a>
     <a class="sec" href="../../pdf/cc50dicas-pt.pdf">PDF</a>
     <span class="lang"><a class=on href="../t/03-clear-rewind.html">PT</a><a href="../en/t/03-clear-rewind.html">EN</a><a href="../es/t/03-clear-rewind.html">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="tema" title="tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/cc50dicas" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-cc50dicas" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
-<main style="--c:#FACC15"><div class="wrap narrow">
+<main style="--c:#6C67BD"><div class="wrap narrow">
 <div class="cap-hero"><div class="crumb"><a href="../index.html#indice">Todas as técnicas</a> · Nível 1 — Configure direito</div>
 <h1><span class="nn">03</span> Limpar e voltar no contexto</h1><div class="en">/clear and /rewind</div><div class="badges"><span class="bd">básico</span><span class="bd">recurso nativo</span><span class="bd documentado">documentado</span></div></div>
 <div class="bloco"><h2><span class="i">02</span>Resumo rápido</h2><p class="resumo-cap">Quando você já corrigiu o Claude duas vezes e ele continua errado, não corrija uma terceira. Limpe a conversa com /clear ou volte a um ponto anterior com /rewind e reescreva o pedido com o que aprendeu.</p></div><div class="bloco"><h2><span class="i">03</span>Qual problema resolve</h2><p>A conversa acumula tentativas erradas. O modelo relê esses erros a cada mensagem e tende a repeti-los.</p></div><div class="bloco"><h2><span class="i">04</span>Como funciona</h2><p>/clear começa do zero mantendo a memória do projeto (CLAUDE.md). /rewind (ou Esc duas vezes com o campo vazio) abre o menu de pontos de restauração: você pode voltar o código, a conversa ou os dois, ou resumir um trecho.</p></div><div class="bloco"><h2><span class="i">05</span>Como usar</h2><ol class="passos"><li>Depois de duas correções sem sucesso, pare.</li><li>Anote o que aprendeu (o que ele entendeu errado).</li><li>Rode /clear e mande um pedido novo já com essa informação, ou /rewind para o ponto antes do erro.</li><li>Se o erro revela uma regra que falta, grave no CLAUDE.md ou na skill (técnica 16).</li></ol><div class="cod"><div class="rot"><span>Começar limpo, nomeando a sessão que você deixa</span><button type="button" data-ok="copiado">copiar</button></div><pre><code>/clear migracao-oauth</code></pre></div><div class="cod"><div class="rot"><span>Voltar a um ponto anterior (ou Esc Esc)</span><button type="button" data-ok="copiado">copiar</button></div><pre><code>/rewind</code></pre></div></div><div class="bloco"><h2><span class="i">06</span>Exemplo prático</h2><p>O Claude insiste em usar uma biblioteca que você não quer. Em vez de &quot;não, já falei&quot;, rode /rewind até antes da escolha e peça já dizendo qual biblioteca usar e por quê.</p></div><div class="bloco"><h2><span class="i">07</span>Antes e depois</h2><div class="ad"><div class="card"><h3>Antes</h3><p>Cinco mensagens brigando com o mesmo erro.</p></div><div class="card dep"><h3>Depois</h3><p>Um pedido limpo que já nasce com a correção.</p></div></div></div><div class="bloco"><h2><span class="i">08</span>Benefícios</h2><ul class="lst"><li>Respostas melhores com contexto focado.</li><li>Menos tokens gastos relendo tentativas falhas.</li></ul></div><div class="bloco"><h2><span class="i">09</span>Riscos e limitações</h2><ul class="lst"><li>/rewind só restaura arquivos editados pelo Claude, não efeitos externos (um deploy, um e-mail enviado).</li><li>Os pontos de restauração somem na limpeza automática (cerca de 30 dias por padrão).</li></ul></div><div class="bloco"><h2><span class="i">10</span>Compatibilidade</h2><p>Todas as versões atuais do Claude Code.</p><p class="mut">recurso nativo · estável</p></div><div class="bloco"><h2><span class="i">11</span>Resultado do teste</h2><p><span class="bd documentado">documentado</span> Regra das &quot;duas correções&quot; consta nas boas práticas da Anthropic; comportamento do /rewind conferido na página de checkpointing.</p></div><div class="bloco"><h2><span class="i">12</span>Referências</h2><ul class="lst"><li><a href="https://code.claude.com/docs/en/best-practices" target="_blank" rel="noopener">Best practices — course-correct early</a></li><li><a href="https://code.claude.com/docs/en/checkpointing" target="_blank" rel="noopener">Checkpointing</a></li></ul></div>
-<p class="fim">O manual é grátis no inema.club, direto na internet. Qual dessas você vai aplicar primeiro? <a href="https://inema.club">inema.club</a> · Atualizado em 05/12/2026</p>
+<p class="fim">O manual é grátis no arckhe, direto na internet. Qual dessas você vai aplicar primeiro? <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">arckhe</a> · Atualizado em 05/12/2026</p>
 <div class="pn">
 <a class="btn ghost" href="02-effort.html">← 02 Esforço de raciocínio</a>
 <a class="btn" href="04-auto-compact.html">04 Janela de compactação automática →</a>
 </div></div></main>
-<footer><div class="wrap"><p>cc50dicas · <a href="https://github.com/inematds/cc50dicas">inematds/cc50dicas</a> · <a href="https://inema.club">INEMA.CLUB</a></p></div></footer>
+<footer><div class="wrap"><p>cc50dicas · <a href="https://github.com/linnoff88-dev/arckhe-cc50dicas">linnoff88-dev/cc50dicas</a> · <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">ARCKHÉ AI</a></p></div></footer>
 <script>(function(){var K='cc50dicas-theme',b=document.body,t=document.getElementById('themeToggle');if(!t)return;
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️'}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark')})})();

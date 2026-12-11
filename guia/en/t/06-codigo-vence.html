@@ -1,23 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>06 · When they diverge, the code wins — Claude Code | cc50dicas</title>
 <meta name="description" content="Instructions age and the code changes. Tell Claude what to do when the two disagree: follow the code and warn you about the difference.">
-<link rel="canonical" href="https://inematds.github.io/cc50dicas/guia/en/t/06-codigo-vence.html">
-<link rel="alternate" hreflang="pt" href="https://inematds.github.io/cc50dicas/guia/t/06-codigo-vence.html">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/cc50dicas/guia/en/t/06-codigo-vence.html">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/cc50dicas/guia/es/t/06-codigo-vence.html">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/en/t/06-codigo-vence.html">
+<link rel="alternate" hreflang="pt" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/06-codigo-vence.html">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/en/t/06-codigo-vence.html">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/es/t/06-codigo-vence.html">
 <meta property="og:title" content="06 · When they diverge, the code wins — Claude Code | cc50dicas">
 <meta property="og:description" content="Instructions age and the code changes. Tell Claude what to do when the two disagree: follow the code and warn you about the difference.">
-<meta property="og:image" content="https://inematds.github.io/cc50dicas/guia/assets/banner.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/assets/banner.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--amb2:#fde68a;--sky:#38bdf8;--pro:#cbd5e1;color-scheme:dark}
-body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#a16207;--amb2:#854d0e;--sky:#0369a1;--pro:#b45309;color-scheme:light}
+:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;color-scheme:dark}
+body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;color-scheme:light}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
@@ -32,7 +33,7 @@ body.light nav{background:rgba(246,247,249,.86)}
 nav .wrap{display:flex;align-items:center;gap:18px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
 nav .sep{color:var(--mut);opacity:.45}
-nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .clubpro{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:16px;font-size:.92rem}
@@ -40,7 +41,7 @@ nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
 .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px}.lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
 .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;font-size:1.05rem}
-.btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+.btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
 body.light .btn{color:#fff}
 .btn:hover{text-decoration:none;filter:brightness(1.05)}
 .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
@@ -123,26 +124,26 @@ body.light pre{background:#0e0e14;color:#d6d6e0}
 <nav><div class="wrap">
   <a class="brand" href="../../en/index.html">⚡ cc50dicas</a>
   <span class="sep">|</span>
-  <span class="clubpro"><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
+  <span class="clubpro"><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-cc50dicas" target="_blank" rel="noopener">ARCKHÉ AI</a></span>
   <div class="links">
     <a class="sec" href="../index.html#niveis">The 5 levels</a>
     <a class="sec" href="../index.html#indice">All techniques</a>
     <a class="sec" href="../../../pdf/cc50dicas-en.pdf">PDF</a>
     <span class="lang"><a href="../../t/06-codigo-vence.html">PT</a><a class=on href="../../en/t/06-codigo-vence.html">EN</a><a href="../../es/t/06-codigo-vence.html">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="tema" title="tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/cc50dicas" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-cc50dicas" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
-<main style="--c:#FACC15"><div class="wrap narrow">
+<main style="--c:#6C67BD"><div class="wrap narrow">
 <div class="cap-hero"><div class="crumb"><a href="../index.html#indice">All techniques</a> · Level 1 — Set it up right</div>
 <h1><span class="nn">06</span> When they diverge, the code wins</h1><div class="en">The code wins</div><div class="badges"><span class="bd">basic</span><span class="bd">prompting technique</span><span class="bd testado">tested</span></div></div>
-<div class="bloco"><h2><span class="i">02</span>Quick summary</h2><p class="resumo-cap">Instructions age and the code changes. Tell Claude what to do when the two disagree: follow the code and warn you about the difference.</p></div><div class="bloco"><h2><span class="i">03</span>What problem it solves</h2><p>CLAUDE.md says the project uses a library that has since been swapped. Claude notices the contradiction, but follows the old file and writes code in the old pattern.</p></div><div class="bloco"><h2><span class="i">04</span>How it works</h2><p>The memory documentation warns that when two instructions contradict each other, Claude may pick one arbitrarily. An explicit tiebreaker line removes the ambiguity, and the request to warn you makes you fix the old instruction.</p></div><div class="bloco"><h2><span class="i">05</span>How to use it</h2><ol class="passos"><li>Add the line below to your global CLAUDE.md (~/.claude/CLAUDE.md).</li><li>When Claude flags a divergence, fix the instruction right then.</li><li>Run /doctor prompt-audit from time to time to find the rest (technique 7).</li></ol><div class="cod"><div class="rot"><span>Line for the global CLAUDE.md</span><button type="button" data-ok="copied">copy</button></div><pre><code>- When this instruction and the existing code disagree, follow the code and tell me about the difference so I can update the instruction.</code></pre></div></div><div class="bloco"><h2><span class="i">06</span>Practical example</h2><p>CLAUDE.md mentions &quot;npm test&quot;, but the project became Python. With the line, Claude runs pytest and writes &quot;CLAUDE.md cites npm test, but there is no package.json&quot;.</p></div><div class="bloco"><h2><span class="i">07</span>Before and after</h2><div class="ad"><div class="card"><h3>Before</h3><p>New code in the pattern the project abandoned.</p></div><div class="card dep"><h3>After</h3><p>Code in the real pattern, plus a warning to clean up the instruction.</p></div></div></div><div class="bloco"><h2><span class="i">08</span>Benefits</h2><ul class="lst"><li>Avoids rework caused by outdated documentation.</li><li>Turns every divergence into a fix for the instruction.</li></ul></div><div class="bloco"><h2><span class="i">09</span>Risks and limits</h2><ul class="lst"><li>On a project with intentional legacy code (&quot;don&#x27;t copy the pattern in src/legacy&quot;), write that down; then the instruction is the exception.</li></ul></div><div class="bloco"><h2><span class="i">10</span>Compatibility</h2><p>Any version; it&#x27;s a text instruction.</p><p class="mut">prompting technique · stable</p></div><div class="bloco"><h2><span class="i">11</span>Test result</h2><p><span class="bd testado">tested</span> In the Dec 5, 2026 test, prompt-audit flagged the &quot;npm test&quot; line in a Python project as outdated (evidencias/07-prompt-audit.txt).</p><p><a href="https://github.com/inematds/cc50dicas/blob/main/evidencias/07-prompt-audit.txt" target="_blank" rel="noopener">See the evidence: 07-prompt-audit.txt</a></p></div><div class="bloco"><h2><span class="i">12</span>References</h2><ul class="lst"><li><a href="https://code.claude.com/docs/en/memory" target="_blank" rel="noopener">How Claude remembers your project — consistency</a></li></ul></div>
-<p class="fim">The manual is free at inema.club, right on the web. Which one will you apply first? <a href="https://inema.club">inema.club</a> · Updated on 05/12/2026</p>
+<div class="bloco"><h2><span class="i">02</span>Quick summary</h2><p class="resumo-cap">Instructions age and the code changes. Tell Claude what to do when the two disagree: follow the code and warn you about the difference.</p></div><div class="bloco"><h2><span class="i">03</span>What problem it solves</h2><p>CLAUDE.md says the project uses a library that has since been swapped. Claude notices the contradiction, but follows the old file and writes code in the old pattern.</p></div><div class="bloco"><h2><span class="i">04</span>How it works</h2><p>The memory documentation warns that when two instructions contradict each other, Claude may pick one arbitrarily. An explicit tiebreaker line removes the ambiguity, and the request to warn you makes you fix the old instruction.</p></div><div class="bloco"><h2><span class="i">05</span>How to use it</h2><ol class="passos"><li>Add the line below to your global CLAUDE.md (~/.claude/CLAUDE.md).</li><li>When Claude flags a divergence, fix the instruction right then.</li><li>Run /doctor prompt-audit from time to time to find the rest (technique 7).</li></ol><div class="cod"><div class="rot"><span>Line for the global CLAUDE.md</span><button type="button" data-ok="copied">copy</button></div><pre><code>- When this instruction and the existing code disagree, follow the code and tell me about the difference so I can update the instruction.</code></pre></div></div><div class="bloco"><h2><span class="i">06</span>Practical example</h2><p>CLAUDE.md mentions &quot;npm test&quot;, but the project became Python. With the line, Claude runs pytest and writes &quot;CLAUDE.md cites npm test, but there is no package.json&quot;.</p></div><div class="bloco"><h2><span class="i">07</span>Before and after</h2><div class="ad"><div class="card"><h3>Before</h3><p>New code in the pattern the project abandoned.</p></div><div class="card dep"><h3>After</h3><p>Code in the real pattern, plus a warning to clean up the instruction.</p></div></div></div><div class="bloco"><h2><span class="i">08</span>Benefits</h2><ul class="lst"><li>Avoids rework caused by outdated documentation.</li><li>Turns every divergence into a fix for the instruction.</li></ul></div><div class="bloco"><h2><span class="i">09</span>Risks and limits</h2><ul class="lst"><li>On a project with intentional legacy code (&quot;don&#x27;t copy the pattern in src/legacy&quot;), write that down; then the instruction is the exception.</li></ul></div><div class="bloco"><h2><span class="i">10</span>Compatibility</h2><p>Any version; it&#x27;s a text instruction.</p><p class="mut">prompting technique · stable</p></div><div class="bloco"><h2><span class="i">11</span>Test result</h2><p><span class="bd testado">tested</span> In the Dec 5, 2026 test, prompt-audit flagged the &quot;npm test&quot; line in a Python project as outdated (evidencias/07-prompt-audit.txt).</p><p><a href="https://github.com/linnoff88-dev/arckhe-cc50dicas/blob/main/evidencias/07-prompt-audit.txt" target="_blank" rel="noopener">See the evidence: 07-prompt-audit.txt</a></p></div><div class="bloco"><h2><span class="i">12</span>References</h2><ul class="lst"><li><a href="https://code.claude.com/docs/en/memory" target="_blank" rel="noopener">How Claude remembers your project — consistency</a></li></ul></div>
+<p class="fim">The manual is free at arckhe, right on the web. Which one will you apply first? <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">arckhe</a> · Updated on 05/12/2026</p>
 <div class="pn">
 <a class="btn ghost" href="05-regras-com-motivo.html">← 05 Prohibitions with reasons</a>
 <a class="btn" href="07-prompt-audit.html">07 Instruction audit →</a>
 </div></div></main>
-<footer><div class="wrap"><p>cc50dicas · <a href="https://github.com/inematds/cc50dicas">inematds/cc50dicas</a> · <a href="https://inema.club">INEMA.CLUB</a></p></div></footer>
+<footer><div class="wrap"><p>cc50dicas · <a href="https://github.com/linnoff88-dev/arckhe-cc50dicas">linnoff88-dev/cc50dicas</a> · <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">ARCKHÉ AI</a></p></div></footer>
 <script>(function(){var K='cc50dicas-theme',b=document.body,t=document.getElementById('themeToggle');if(!t)return;
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️'}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark')})})();

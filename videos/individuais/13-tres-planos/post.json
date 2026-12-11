@@ -1,6 +1,6 @@
 {
  "titulo": "O primeiro plano do Claude parece ótimo só porque é o único que você viu #ClaudeCode",
- "descricao": "Antes de executar, peça três planos de ângulos diferentes e pergunte qual tem mais chance de dar certo e por quê.\n\nTécnica 13: Três planos diferentes (Three plans).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/13-tres-planos.html\n\nBase: documentação oficial da Anthropic\n- Plan mode: https://code.claude.com/docs/en/permission-modes\n- Common workflows: https://code.claude.com/docs/en/common-workflows\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/13-tres-planos.html"
+ "descricao": "Antes de executar, peça três planos de ângulos diferentes e pergunte qual tem mais chance de dar certo e por quê.\n\nTécnica 13: Três planos diferentes (Three plans).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/13-tres-planos.html\n\nBase: documentação oficial da Anthropic\n- Plan mode: https://code.claude.com/docs/en/permission-modes\n- Common workflows: https://code.claude.com/docs/en/common-workflows\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/13-tres-planos.html"
 }

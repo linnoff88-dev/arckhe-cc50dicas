@@ -2,7 +2,7 @@
 
 Nível 3 — Gerencie como um funcionário · avançado · técnica de prompt · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/26-maquinas-de-estado.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/26-maquinas-de-estado.html
 
 ## Resumo rápido
 Todo app tem modos: carregando, vazio, erro, meio do pagamento. Muitos bugs moram nos estados que ninguém planejou. Peça ao Claude para achá-los e melhorá-los.

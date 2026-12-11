@@ -2,7 +2,7 @@
 
 Nível 1 — Configure direito · básico · recurso nativo · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/02-effort.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/02-effort.html
 
 ## Resumo rápido
 O effort controla quanto o modelo pensa em cada passo. Mais esforço não é sempre melhor: gasta mais tempo e mais uso, e em tarefa simples não melhora o resultado.

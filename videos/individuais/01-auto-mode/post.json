@@ -1,6 +1,6 @@
 {
  "titulo": "Você sai para um café e o Claude fica parado esperando você aprovar um comando bobo #ClaudeCode",
- "descricao": "Em vez de você clicar em \"permitir\" a cada comando, um classificador revisa cada ação do Claude. O que é seguro roda; o que é irreversível, destrutivo ou fora do seu ambiente é bloqueado.\n\nTécnica 01: Modo automático (Auto mode).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/01-auto-mode.html\n\nBase: documentação oficial da Anthropic\n- Choose a permission mode: https://code.claude.com/docs/en/permission-modes\n- Configure auto mode: https://code.claude.com/docs/en/auto-mode-config\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/01-auto-mode.html"
+ "descricao": "Em vez de você clicar em \"permitir\" a cada comando, um classificador revisa cada ação do Claude. O que é seguro roda; o que é irreversível, destrutivo ou fora do seu ambiente é bloqueado.\n\nTécnica 01: Modo automático (Auto mode).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/01-auto-mode.html\n\nBase: documentação oficial da Anthropic\n- Choose a permission mode: https://code.claude.com/docs/en/permission-modes\n- Configure auto mode: https://code.claude.com/docs/en/auto-mode-config\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/01-auto-mode.html"
 }

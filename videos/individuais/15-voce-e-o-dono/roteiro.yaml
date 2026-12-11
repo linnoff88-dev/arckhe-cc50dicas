@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -69,7 +69,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">15</span><h1 style="margin-top:70px;font-size:84px">Uma frase fez o Claude limpar código <span class="y">duplicado</span> em <span class="y">setenta</span> e cinco por cento das vezes, contra menos de dez por cento sem ela.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Você é o dono do código</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">15</span><h1 style="margin-top:70px;font-size:84px">Uma frase fez o Claude limpar código <span class="y">duplicado</span> em <span class="y">setenta</span> e cinco por cento das vezes, contra menos de dez por cento sem ela.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Você é o dono do código</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: 'O número é do guia oficial da Anthropic. A frase: você é o dono e mantenedor de longo prazo desta base de código, e o desenho dela é decisão sua.'
   html: '<section class="card cc" style="--c:#38BDF8"><div class="glow"></div><style>
 
@@ -115,7 +115,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Você é o dono do código</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">You are the owner</div><span class="chip">PROMPT</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Você é o dono do código</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">You are the owner</div><span class="chip">PROMPT</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: 'Ele passa a juntar duplicação em vez de remendar. Mas cuidado: ele também mexe no que você não pediu.'
   html: '<section class="card cc" style="--c:#38BDF8"><div class="glow"></div><style>
 
@@ -162,7 +162,7 @@ cenas:
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
     </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;top:250px;font-family:Sora;font-weight:800;font-size:40px;letter-spacing:4px;color:#9a9aa6">FRASE (NO PROMPT OU NO CLAUDE.MD DO PROJETO)</div><div style="position:absolute;left:60px;right:60px;top:330px;display:flex;flex-direction:column;gap:40px"><div class="term" style="position:static"><div class="bar"><i></i><i></i><i></i><span>claude code</span></div><pre><span style="white-space:nowrap">Você</span> <span style="white-space:nowrap">é</span> <span style="white-space:nowrap">o</span> <span style="white-space:nowrap">dono</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">mantenedor</span> <span style="white-space:nowrap">de</span> <span style="white-space:nowrap">longo</span> <span style="white-space:nowrap">prazo</span> <span style="white-space:nowrap">desta</span> <span style="white-space:nowrap">base</span>
-    <span style="white-space:nowrap">de</span> <span style="white-space:nowrap">código,</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">o</span> <span style="white-space:nowrap">desenho</span> <span style="white-space:nowrap">dela</span> <span style="white-space:nowrap">é</span> <span style="white-space:nowrap">decisão</span> <span style="white-space:nowrap">sua.</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    <span style="white-space:nowrap">de</span> <span style="white-space:nowrap">código,</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">o</span> <span style="white-space:nowrap">desenho</span> <span style="white-space:nowrap">dela</span> <span style="white-space:nowrap">é</span> <span style="white-space:nowrap">decisão</span> <span style="white-space:nowrap">sua.</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Em correção pequena, deixa de fora.
   html: '<section class="card cc" style="--c:#38BDF8"><div class="glow"></div><style>
 
@@ -208,8 +208,8 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Remendo local, duplicação crescendo.</p></div><div class="box" style="top:840px;border-color:#38BDF8"><div class="r" style="color:#38BDF8">DEPOIS</div><p>Código consolidado e mais fácil de manter.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.
+    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Remendo local, duplicação crescendo.</p></div><div class="box" style="top:840px;border-color:#38BDF8"><div class="r" style="color:#38BDF8">DEPOIS</div><p>Código consolidado e mais fácil de manter.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#38BDF8"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -254,4 +254,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'
+    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'

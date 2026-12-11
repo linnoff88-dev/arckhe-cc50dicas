@@ -2,7 +2,7 @@
 
 Nível 5 — Engenharia e automação · intermediário · recurso nativo · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/50-humano-no-circuito.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/50-humano-no-circuito.html
 
 ## Resumo rápido
 Defina o que a IA decide sozinha, o que precisa da sua aprovação e quando ela deve parar. Autonomia com pontos de controle claros.

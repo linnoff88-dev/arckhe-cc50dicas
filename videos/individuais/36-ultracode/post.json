@@ -1,6 +1,6 @@
 {
  "titulo": "Uma palavra no seu pedido faz o Claude trabalhar com dezenas de agentes ao mesmo tempo #ClaudeCode",
- "descricao": "Para trabalho grande e divisível, peça um workflow: o Claude escreve um roteiro que distribui a tarefa entre muitos subagentes em paralelo. A palavra ultracode no pedido ativa isso.\n\nTécnica 36: Divida e rode em paralelo (Ultracode and workflows).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/36-ultracode.html\n\nBase: documentação oficial da Anthropic\n- Orchestrate subagents at scale with dynamic workflows: https://code.claude.com/docs/en/workflows\n- Run agents in parallel: https://code.claude.com/docs/en/agents\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/36-ultracode.html"
+ "descricao": "Para trabalho grande e divisível, peça um workflow: o Claude escreve um roteiro que distribui a tarefa entre muitos subagentes em paralelo. A palavra ultracode no pedido ativa isso.\n\nTécnica 36: Divida e rode em paralelo (Ultracode and workflows).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/36-ultracode.html\n\nBase: documentação oficial da Anthropic\n- Orchestrate subagents at scale with dynamic workflows: https://code.claude.com/docs/en/workflows\n- Run agents in parallel: https://code.claude.com/docs/en/agents\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/36-ultracode.html"
 }

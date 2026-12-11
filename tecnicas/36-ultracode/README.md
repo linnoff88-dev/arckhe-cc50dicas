@@ -2,7 +2,7 @@
 
 Nível 4 — Escale sua operação · avançado · recurso nativo · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/36-ultracode.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/36-ultracode.html
 
 ## Resumo rápido
 Para trabalho grande e divisível, peça um workflow: o Claude escreve um roteiro que distribui a tarefa entre muitos subagentes em paralelo. A palavra ultracode no pedido ativa isso.

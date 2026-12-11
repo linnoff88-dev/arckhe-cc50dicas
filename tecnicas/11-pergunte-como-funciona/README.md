@@ -2,7 +2,7 @@
 
 Nível 2 — Comunique melhor · básico · recurso nativo · estável · teste: usado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/11-pergunte-como-funciona.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/11-pergunte-como-funciona.html
 
 ## Resumo rápido
 O Claude Code conhece a própria documentação. Quando um recurso parecer confuso, pergunte a ele e peça para configurar para você.

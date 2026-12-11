@@ -1,6 +1,6 @@
 {
  "titulo": "Você cola o manual inteiro no CLAUDE.md e paga por ele em toda pergunta #ClaudeCode",
- "descricao": "Não carregue tudo em toda sessão. Skills, regras por caminho e subagentes trazem conhecimento só quando a tarefa precisa.\n\nTécnica 45: Contexto sob demanda (Context on demand).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/45-contexto-sob-demanda.html\n\nBase: documentação oficial da Anthropic\n- Skills: https://code.claude.com/docs/en/skills\n- How Claude remembers your project — rules: https://code.claude.com/docs/en/memory\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/45-contexto-sob-demanda.html"
+ "descricao": "Não carregue tudo em toda sessão. Skills, regras por caminho e subagentes trazem conhecimento só quando a tarefa precisa.\n\nTécnica 45: Contexto sob demanda (Context on demand).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/45-contexto-sob-demanda.html\n\nBase: documentação oficial da Anthropic\n- Skills: https://code.claude.com/docs/en/skills\n- How Claude remembers your project — rules: https://code.claude.com/docs/en/memory\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/45-contexto-sob-demanda.html"
 }

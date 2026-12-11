@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -73,7 +73,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">06</span><h1 style="margin-top:70px;font-size:109px">Seu <span class="y">CLAUDE.md</span> está mentindo para o Claude, e ele está <span class="y">obedecendo.</span></h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Quando divergir, o código vence</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">06</span><h1 style="margin-top:70px;font-size:109px">Seu <span class="y">CLAUDE.md</span> está mentindo para o Claude, e ele está <span class="y">obedecendo.</span></h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Quando divergir, o código vence</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: O projeto mudou e a instrução ficou velha. Quando as duas brigam, o Claude pode escolher qualquer uma.
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
@@ -119,7 +119,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Quando divergir, o código vence</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">The code wins</div><span class="chip">PROMPT</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Quando divergir, o código vence</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">The code wins</div><span class="chip">PROMPT</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: 'Resolve com uma linha no seu CLAUDE.md global: quando a instrução e o código discordarem, siga o código e me avise da diferença.'
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
@@ -166,7 +166,7 @@ cenas:
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
     </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;top:250px;font-family:Sora;font-weight:800;font-size:40px;letter-spacing:4px;color:#9a9aa6">LINHA PARA O CLAUDE.MD GLOBAL</div><div style="position:absolute;left:60px;right:60px;top:330px;display:flex;flex-direction:column;gap:40px"><div class="term" style="position:static"><div class="bar"><i></i><i></i><i></i><span>claude code</span></div><pre><span style="white-space:nowrap">-</span> <span style="white-space:nowrap">Quando</span> <span style="white-space:nowrap">esta</span> <span style="white-space:nowrap">instrução</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">o</span> <span style="white-space:nowrap">código</span> <span style="white-space:nowrap">existente</span> <span style="white-space:nowrap">discordarem,</span> <span style="white-space:nowrap">siga</span> <span style="white-space:nowrap">o</span>
-    <span style="white-space:nowrap">código</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">me</span> <span style="white-space:nowrap">avise</span> <span style="white-space:nowrap">da</span> <span style="white-space:nowrap">diferença</span> <span style="white-space:nowrap">para</span> <span style="white-space:nowrap">eu</span> <span style="white-space:nowrap">atualizar</span> <span style="white-space:nowrap">a</span> <span style="white-space:nowrap">instrução.</span></pre></div><div class="term" style="position:static;border-color:#4ade80"><div class="bar"><span style="color:#4ade80;margin:0">resultado real</span></div><pre style="color:#4ade80;font-size:36px">npm test num projeto Python → apontado como desatualizado</pre></div><div class="selo" style="position:static;color:#4ade80;border-color:#4ade80;align-self:flex-start">TESTADO NO CLAUDE CODE 2.1.337</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    <span style="white-space:nowrap">código</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">me</span> <span style="white-space:nowrap">avise</span> <span style="white-space:nowrap">da</span> <span style="white-space:nowrap">diferença</span> <span style="white-space:nowrap">para</span> <span style="white-space:nowrap">eu</span> <span style="white-space:nowrap">atualizar</span> <span style="white-space:nowrap">a</span> <span style="white-space:nowrap">instrução.</span></pre></div><div class="term" style="position:static;border-color:#4ade80"><div class="bar"><span style="color:#4ade80;margin:0">resultado real</span></div><pre style="color:#4ade80;font-size:36px">npm test num projeto Python → apontado como desatualizado</pre></div><div class="selo" style="position:static;color:#4ade80;border-color:#4ade80;align-self:flex-start">TESTADO NO CLAUDE CODE 2.1.337</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Ele escreve no padrão certo e você fica sabendo o que atualizar.
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
@@ -212,8 +212,8 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Código novo no padrão que o projeto abandonou.</p></div><div class="box" style="top:840px;border-color:#FACC15"><div class="r" style="color:#FACC15">DEPOIS</div><p>Código no padrão real, mais um aviso para limpar a instrução.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Código novo no padrão que o projeto abandonou.</p></div><div class="box" style="top:840px;border-color:#FACC15"><div class="r" style="color:#FACC15">DEPOIS</div><p>Código no padrão real, mais um aviso para limpar a instrução.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -258,4 +258,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'

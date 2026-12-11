@@ -1,6 +1,6 @@
 {
  "titulo": "O Claude diz pronto e ainda falta metade #ClaudeCode",
- "descricao": "Defina uma condição de pronto, como \"todos os testes passam e o build está limpo\", e o Claude continua trabalhando até cumprir. Um modelo separado confere a condição depois de cada turno.\n\nTécnica 35: Trabalhe até a meta (/goal).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/35-goal.html\n\nBase: documentação oficial da Anthropic\n- Keep Claude working toward a goal: https://code.claude.com/docs/en/goal\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/35-goal.html"
+ "descricao": "Defina uma condição de pronto, como \"todos os testes passam e o build está limpo\", e o Claude continua trabalhando até cumprir. Um modelo separado confere a condição depois de cada turno.\n\nTécnica 35: Trabalhe até a meta (/goal).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/35-goal.html\n\nBase: documentação oficial da Anthropic\n- Keep Claude working toward a goal: https://code.claude.com/docs/en/goal\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/35-goal.html"
 }

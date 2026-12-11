@@ -2,7 +2,7 @@
 
 Nível 2 — Comunique melhor · básico · técnica de prompt · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/12-pergunte-ate-ter-certeza.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/12-pergunte-ate-ter-certeza.html
 
 ## Resumo rápido
 Termine pedidos maiores mandando o Claude te entrevistar antes de construir. Ele encontra as partes que você ainda não decidiu.

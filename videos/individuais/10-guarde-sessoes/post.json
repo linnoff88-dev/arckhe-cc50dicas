@@ -1,6 +1,6 @@
 {
  "titulo": "O Claude Code apaga suas conversas depois de trinta dias, e ali está o mapa do que… #ClaudeCode",
- "descricao": "O Claude Code apaga o histórico local das sessões depois de 30 dias. Aumente esse prazo e use o histórico para descobrir o que você vive repetindo.\n\nTécnica 10: Guarde suas sessões (Keep your sessions).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/10-guarde-sessoes.html\n\nBase: documentação oficial da Anthropic\n- Manage sessions — retention: https://code.claude.com/docs/en/sessions\n- Commands — /insights: https://code.claude.com/docs/en/commands\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/10-guarde-sessoes.html"
+ "descricao": "O Claude Code apaga o histórico local das sessões depois de 30 dias. Aumente esse prazo e use o histórico para descobrir o que você vive repetindo.\n\nTécnica 10: Guarde suas sessões (Keep your sessions).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/10-guarde-sessoes.html\n\nBase: documentação oficial da Anthropic\n- Manage sessions — retention: https://code.claude.com/docs/en/sessions\n- Commands — /insights: https://code.claude.com/docs/en/commands\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/10-guarde-sessoes.html"
 }

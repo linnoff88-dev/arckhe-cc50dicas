@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -69,7 +69,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">28</span><h1 style="margin-top:70px;font-size:105px">Aquela skill famosa que você instalou pode ter uma <span class="y">instrução</span> <span class="y">escondida.</span></h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Confira as skills antes de instalar</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">28</span><h1 style="margin-top:70px;font-size:105px">Aquela skill famosa que você instalou pode ter uma <span class="y">instrução</span> <span class="y">escondida.</span></h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Confira as skills antes de instalar</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Skill é prompt, às vezes com script junto. Antes de instalar, pede para o
   html: '<section class="card cc" style="--c:#A78BFA"><div class="glow"></div><style>
 
@@ -115,7 +115,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Confira as skills antes de instalar</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Vet your skills</div><span class="chip">PRÁTICA</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Confira as skills antes de instalar</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Vet your skills</div><span class="chip">PRÁTICA</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Claude ler sem executar e apontar instrução escondida, acesso à rede e link externo.
   html: '<section class="card cc" style="--c:#A78BFA"><div class="glow"></div><style>
 
@@ -166,7 +166,7 @@ cenas:
     <span style="white-space:nowrap">com</span> <span style="white-space:nowrap">o</span> <span style="white-space:nowrap">necessário.</span>
 
 
-    <span class="p">›</span> <span style="white-space:nowrap">/skill-doctor</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    <span class="p">›</span> <span style="white-space:nowrap">/skill-doctor</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: 'Depois reescreve uma versão limpa. E a melhor skill é a sua: faz a tarefa uma vez, deu certo, pede transforma isso numa skill.'
   html: '<section class="card cc" style="--c:#A78BFA"><div class="glow"></div><style>
 
@@ -212,8 +212,8 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Instalar e confiar.</p></div><div class="box" style="top:840px;border-color:#A78BFA"><div class="r" style="color:#A78BFA">DEPOIS</div><p>Ler, limpar e só então usar.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.
+    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Instalar e confiar.</p></div><div class="box" style="top:840px;border-color:#A78BFA"><div class="r" style="color:#A78BFA">DEPOIS</div><p>Ler, limpar e só então usar.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#A78BFA"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -258,4 +258,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'
+    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'

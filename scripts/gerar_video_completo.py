@@ -44,7 +44,7 @@ def main():
     cenas = [
         {"chapter": "Abertura", "title": "Ainda vigiando cada passo do Claude Code?", "kind": "statement",
          "labels": ["Aprova comando por comando", "Corrige o mesmo erro de novo", "Refaz o que ele disse que estava pronto"],
-         "takeaway": "O método dos 5 níveis: sozinho, e certo.", "source": "INEMA · manual cc50dicas", "svg": None,
+         "takeaway": "O método dos 5 níveis: sozinho, e certo.", "source": "ARCKHÉ AI · manual cc50dicas", "svg": None,
          "speech": "Você ainda vigia cada passo do Claude Code? Aprova comando por comando, corrige o mesmo erro de novo, "
                    "refaz o que ele disse que estava pronto? Com o método dos cinco níveis, ele trabalha sozinho, e certo. "
                    "Aqui estão as cinquenta técnicas, uma por uma, do ajuste básico até a automação."},
@@ -52,14 +52,14 @@ def main():
          "labels": ["Configure", "Comunique", "Gerencie", "Escale", "Automatize"],
          "takeaway": "Tudo conferido na documentação oficial da Anthropic.", "source": "docs.anthropic.com · code.claude.com", "svg": None,
          "speech": "São cinco níveis: configure, comunique, gerencie, escale e automatize. Cada técnica foi conferida na documentação "
-                   "oficial da Anthropic, e o comando pronto de cada uma está no manual grátis no inema ponto club."},
+                   "oficial da Anthropic, e o comando pronto de cada uma está no manual grátis no arckhe ponto club."},
     ]
     for d in niveis:
         nv = d["nivel"]
         cap = f"Nível {nv} · {d['titulo']}"
         cenas.append({"chapter": cap, "title": f"Nível {nv}: {d['titulo']}", "kind": "statement",
                       "labels": [t["pt"] for t in d["tecnicas"]][:6],
-                      "takeaway": curto(d["ideia"]), "source": "INEMA · manual cc50dicas", "svg": None, "speech": NIVEL_FALA[nv]})
+                      "takeaway": curto(d["ideia"]), "source": "ARCKHÉ AI · manual cc50dicas", "svg": None, "speech": NIVEL_FALA[nv]})
         for t in d["tecnicas"]:
             c = {"chapter": cap, "title": f"{t['n']:02d} · {t['pt']}", "kind": "terminal" if codigo(t) else "statement",
                  "labels": [], "takeaway": curto(t["depois"]),
@@ -72,9 +72,9 @@ def main():
             cenas.append(c)
     cenas.append({"chapter": "Fecho", "title": "Qual você testa primeiro?", "kind": "statement",
                   "labels": ["Manual grátis em PT · EN · ES", "Comando pronto com botão de copiar", "PDF para baixar"],
-                  "takeaway": "INEMA.CLUB · manual cc50dicas, grátis", "source": "inema.club", "svg": None,
+                  "takeaway": "ARCKHÉ AI · manual cc50dicas, grátis", "source": "arckhe", "svg": None,
                   "speech": "Essas são as cinquenta técnicas. Qual delas você já usa, e qual vai testar primeiro? "
-                            "O manual completo, com o comando de cada uma, está grátis no inema ponto club, direto na internet."})
+                            "O manual completo, com o comando de cada uma, está grátis no arckhe ponto club, direto na internet."})
     (OUT / "roteiro").mkdir(parents=True, exist_ok=True)
     (OUT / "roteiro/pt.json").write_text(json.dumps(cenas, ensure_ascii=False, indent=1))
     cfg = {
@@ -84,8 +84,8 @@ def main():
         "scene_files": {"pt": str(OUT / "roteiro/pt.json")},
         "template": "TEMPLATE-AVATAR16", "profile": str(pathlib.Path.home() / ".cache/inemaccbot/perfil-heygen"),
         "max_chars": 4400, "balanced_blocks": True, "hyperframes": "0.8.77", "transcriber": "whisper-local",
-        "whisper_prompt": "Nei Maldaner, INEMA, Claude Code, Claude, Anthropic, CLAUDE.md, hooks, MCP, skills, subagentes, "
-                          "worktree, sandbox, deny, ultracode, barra goal, barra advisor, claude traço p, inema ponto club.",
+        "whisper_prompt": "Nei Maldaner, ARCKHÉ AI, Claude Code, Claude, Anthropic, CLAUDE.md, hooks, MCP, skills, subagentes, "
+                          "worktree, sandbox, deny, ultracode, barra goal, barra advisor, claude traço p, arckhe ponto club.",
         "corrections": CORRECOES,
     }
     (EV / "examples/cc50dicas-completo.json").write_text(json.dumps(cfg, ensure_ascii=False, indent=2))

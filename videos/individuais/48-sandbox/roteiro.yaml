@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -69,7 +69,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">48</span><h1 style="margin-top:70px;font-size:105px">Os <span class="y">comandos</span> que o <span class="y">Claude</span> roda têm o mesmo acesso que você. Tudo mesmo.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Sandbox, isolamento de segurança</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">48</span><h1 style="margin-top:70px;font-size:105px">Os <span class="y">comandos</span> que o <span class="y">Claude</span> roda têm o mesmo acesso que você. Tudo mesmo.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Sandbox, isolamento de segurança</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: 'O sandbox muda isso. Barra sandbox liga uma fronteira: só as pastas e os sites que você liberar.'
   html: '<section class="card cc" style="--c:#FB7185"><div class="glow"></div><style>
 
@@ -115,7 +115,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Sandbox, isolamento de segurança</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Sandboxing</div><span class="chip">RECURSO NATIVO</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Sandbox, isolamento de segurança</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Sandboxing</div><span class="chip">RECURSO NATIVO</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Se algo escapar das outras proteções, fica preso lá dentro. E para código de terceiro, roda o Claude Code dentro de um contêiner.
   html: '<section class="card cc" style="--c:#FB7185"><div class="glow"></div><style>
 
@@ -164,7 +164,7 @@ cenas:
     </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;top:250px;font-family:Sora;font-weight:800;font-size:40px;letter-spacing:4px;color:#9a9aa6">LIGAR E CONFIGURAR</div><div style="position:absolute;left:60px;right:60px;top:330px;display:flex;flex-direction:column;gap:40px"><div class="term" style="position:static"><div class="bar"><i></i><i></i><i></i><span>claude code</span></div><pre><span class="p">›</span> <span style="white-space:nowrap">/sandbox</span>
 
 
-    <span style="white-space:nowrap">{</span> <span style="white-space:nowrap">&quot;sandbox&quot;:</span> <span style="white-space:nowrap">{</span> <span style="white-space:nowrap">&quot;enabled&quot;:</span> <span style="white-space:nowrap">true,</span> <span style="white-space:nowrap">&quot;allowUnsandboxedCommands&quot;:</span> <span style="white-space:nowrap">false,</span> <span style="white-space:nowrap">&quot;filesystem&quot;:</span> <span style="white-space:nowrap">{</span> <span style="white-space:nowrap">&quot;denyRead&quot;:</span> <span style="white-space:nowrap">[&quot;~/.ssh&quot;,</span> <span style="white-space:nowrap">&quot;~/.aws&quot;]</span> <span style="white-space:nowrap">}</span> <span style="white-space:nowrap">}</span> <span style="white-space:nowrap">}</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    <span style="white-space:nowrap">{</span> <span style="white-space:nowrap">&quot;sandbox&quot;:</span> <span style="white-space:nowrap">{</span> <span style="white-space:nowrap">&quot;enabled&quot;:</span> <span style="white-space:nowrap">true,</span> <span style="white-space:nowrap">&quot;allowUnsandboxedCommands&quot;:</span> <span style="white-space:nowrap">false,</span> <span style="white-space:nowrap">&quot;filesystem&quot;:</span> <span style="white-space:nowrap">{</span> <span style="white-space:nowrap">&quot;denyRead&quot;:</span> <span style="white-space:nowrap">[&quot;~/.ssh&quot;,</span> <span style="white-space:nowrap">&quot;~/.aws&quot;]</span> <span style="white-space:nowrap">}</span> <span style="white-space:nowrap">}</span> <span style="white-space:nowrap">}</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Mais autonomia com menos risco.
   html: '<section class="card cc" style="--c:#FB7185"><div class="glow"></div><style>
 
@@ -210,8 +210,8 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Comandos com o mesmo acesso que você.</p></div><div class="box" style="top:840px;border-color:#FB7185"><div class="r" style="color:#FB7185">DEPOIS</div><p>Escrita e rede presas a uma fronteira definida; segredos protegidos com denyRead nos comandos e deny Read nas ferramentas do Claude.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.
+    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Comandos com o mesmo acesso que você.</p></div><div class="box" style="top:840px;border-color:#FB7185"><div class="r" style="color:#FB7185">DEPOIS</div><p>Escrita e rede presas a uma fronteira definida; segredos protegidos com denyRead nos comandos e deny Read nas ferramentas do Claude.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#FB7185"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -256,4 +256,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'
+    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'

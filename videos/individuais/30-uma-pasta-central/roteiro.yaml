@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -73,7 +73,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">30</span><h1 style="margin-top:70px;font-size:126px">Cada <span class="y">computador</span> seu tem um Claude Code <span class="y">diferente.</span></h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Uma pasta central</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">30</span><h1 style="margin-top:70px;font-size:126px">Cada <span class="y">computador</span> seu tem um Claude Code <span class="y">diferente.</span></h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Uma pasta central</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: 'Skills num lugar, regras em outro, versão velha no notebook. Junta tudo numa pasta só, num repositório git privado:'
   html: '<section class="card cc" style="--c:#34D399"><div class="glow"></div><style>
 
@@ -119,7 +119,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Uma pasta central</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">One home folder</div><span class="chip">PRÁTICA</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Uma pasta central</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">One home folder</div><span class="chip">PRÁTICA</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: skills, agentes, CLAUDE.md, referências. Em qualquer máquina, um pull e está igual.
   html: '<section class="card cc" style="--c:#34D399"><div class="glow"></div><style>
 
@@ -175,7 +175,7 @@ cenas:
 
     <span style="white-space:nowrap">├──</span> <span style="white-space:nowrap">referencias/</span>
 
-    <span style="white-space:nowrap">└──</span> <span style="white-space:nowrap">projetos/</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    <span style="white-space:nowrap">└──</span> <span style="white-space:nowrap">projetos/</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Só não coloca segredo no git, e dado de cliente fica em projeto separado.
   html: '<section class="card cc" style="--c:#34D399"><div class="glow"></div><style>
 
@@ -221,8 +221,8 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Configurações divergentes entre máquinas.</p></div><div class="box" style="top:840px;border-color:#34D399"><div class="r" style="color:#34D399">DEPOIS</div><p>Uma fonte única com histórico.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.
+    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Configurações divergentes entre máquinas.</p></div><div class="box" style="top:840px;border-color:#34D399"><div class="r" style="color:#34D399">DEPOIS</div><p>Uma fonte única com histórico.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#34D399"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -267,4 +267,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'
+    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'

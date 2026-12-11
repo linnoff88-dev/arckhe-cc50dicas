@@ -2,7 +2,7 @@
 
 Nível 3 — Gerencie como um funcionário · intermediário · prática de engenharia · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/29-auditoria-trimestral.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/29-auditoria-trimestral.html
 
 ## Resumo rápido
 Os modelos e o Claude Code mudam rápido. A cada trimestre, faça backup da sua configuração e uma revisão completa: o que ainda é necessário, o que pesa no contexto, o que ficou velho.

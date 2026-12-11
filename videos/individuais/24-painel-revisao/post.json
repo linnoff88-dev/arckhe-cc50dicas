@@ -1,6 +1,6 @@
 {
  "titulo": "Todo mundo à sua volta pensa igual a você. Por isso os furos passam #ClaudeCode",
- "descricao": "Crie subagentes com pontos de vista diferentes (seu cliente ideal, um cético, um concorrente e alguém que não é seu público) e peça que cada um critique a ideia ou o produto.\n\nTécnica 24: Painel de revisores (A review panel).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/24-painel-revisao.html\n\nBase: documentação oficial da Anthropic\n- Create custom subagents: https://code.claude.com/docs/en/sub-agents\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/24-painel-revisao.html"
+ "descricao": "Crie subagentes com pontos de vista diferentes (seu cliente ideal, um cético, um concorrente e alguém que não é seu público) e peça que cada um critique a ideia ou o produto.\n\nTécnica 24: Painel de revisores (A review panel).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/24-painel-revisao.html\n\nBase: documentação oficial da Anthropic\n- Create custom subagents: https://code.claude.com/docs/en/sub-agents\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/24-painel-revisao.html"
 }

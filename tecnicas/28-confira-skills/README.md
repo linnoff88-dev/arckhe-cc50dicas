@@ -2,7 +2,7 @@
 
 Nível 3 — Gerencie como um funcionário · intermediário · prática de engenharia · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/28-confira-skills.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/28-confira-skills.html
 
 ## Resumo rápido
 Uma skill é um prompt, às vezes com scripts. Antes de instalar uma da internet, peça ao Claude para ler e apontar instruções escondidas e links externos. As melhores skills nascem de uma tarefa sua que deu certo.

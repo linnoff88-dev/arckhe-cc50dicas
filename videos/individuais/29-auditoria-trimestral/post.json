@@ -1,6 +1,6 @@
 {
  "titulo": "A sua configuração do Claude Code foi escrita para um modelo que nem existe mais #ClaudeCode",
- "descricao": "Os modelos e o Claude Code mudam rápido. A cada trimestre, faça backup da sua configuração e uma revisão completa: o que ainda é necessário, o que pesa no contexto, o que ficou velho.\n\nTécnica 29: Auditoria trimestral (Quarterly audit).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/29-auditoria-trimestral.html\n\nBase: documentação oficial da Anthropic\n- Debug your configuration: https://code.claude.com/docs/en/debug-your-config\n- Commands: https://code.claude.com/docs/en/commands\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/29-auditoria-trimestral.html"
+ "descricao": "Os modelos e o Claude Code mudam rápido. A cada trimestre, faça backup da sua configuração e uma revisão completa: o que ainda é necessário, o que pesa no contexto, o que ficou velho.\n\nTécnica 29: Auditoria trimestral (Quarterly audit).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/29-auditoria-trimestral.html\n\nBase: documentação oficial da Anthropic\n- Debug your configuration: https://code.claude.com/docs/en/debug-your-config\n- Commands: https://code.claude.com/docs/en/commands\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/29-auditoria-trimestral.html"
 }

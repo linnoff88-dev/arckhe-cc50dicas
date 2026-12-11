@@ -2,7 +2,7 @@
 
 Nível 1 — Configure direito · básico · recurso nativo · estável · teste: testado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/07-prompt-audit.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/07-prompt-audit.html
 
 ## Resumo rápido
 Um comando que lê seu CLAUDE.md, skills, agentes e regras e aponta o que foi escrito para modelos antigos, o que cita arquivo que não existe e o que se contradiz, com a correção proposta em diff.

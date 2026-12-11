@@ -8,7 +8,7 @@ set -euo pipefail
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 X3="$HOME/projetos/yt-pub-x3/yt-pub-x3"
 REG="$RAIZ/videos/enfileirados.txt"; touch "$REG"
-SITE="https://inematds.github.io/cc50dicas/guia/"
+SITE="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/"
 
 entra() { # canal arquivo titulo descricao tags chave
   if grep -qxF "$6" "$REG"; then echo "já na fila: $6"; return; fi
@@ -35,9 +35,9 @@ case "${1:-}" in
 
 Manual grátis em português, inglês e espanhol, com PDF: $SITE
 
-#ClaudeCode #IA #Programação #INEMA"
+#ClaudeCode #IA #Programação #ARCKHÉ AI"
     for c in lives1 lives3 lives4 lives7 lives8; do
-      entra "$c" "$mp4" "$tit" "$desc" "Claude Code,Anthropic,IA,programação,agentes,INEMA" "$c:promo"
+      entra "$c" "$mp4" "$tit" "$desc" "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI" "$c:promo"
     done ;;
   *) sed -n 2,6p "$0"; exit 1 ;;
 esac

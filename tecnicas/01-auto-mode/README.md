@@ -2,7 +2,7 @@
 
 Nível 1 — Configure direito · básico · recurso nativo · estável · teste: usado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/01-auto-mode.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/01-auto-mode.html
 
 ## Resumo rápido
 Em vez de você clicar em "permitir" a cada comando, um classificador revisa cada ação do Claude. O que é seguro roda; o que é irreversível, destrutivo ou fora do seu ambiente é bloqueado.

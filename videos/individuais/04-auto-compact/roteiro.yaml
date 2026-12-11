@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -69,7 +69,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">04</span><h1 style="margin-top:70px;font-size:88px">Muita gente ainda acha que o <span class="y">Claude</span> Code só <span class="y">compacta</span> perto de um milhão de tokens. Não é mais assim.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Janela de compactação automática</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">04</span><h1 style="margin-top:70px;font-size:88px">Muita gente ainda acha que o <span class="y">Claude</span> Code só <span class="y">compacta</span> perto de um milhão de tokens. Não é mais assim.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Janela de compactação automática</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Nos modelos atuais o padrão auto compacta perto de quatrocentos mil, justamente para sessões longas gastarem menos.
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
@@ -115,7 +115,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Janela de compactação automática</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Auto-compact window</div><span class="chip">RECURSO NATIVO</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Janela de compactação automática</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Auto-compact window</div><span class="chip">RECURSO NATIVO</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: 'Quer controlar? Barra autocompact e o tamanho. E antes de mudar de assunto, barra compact dizendo o que manter:'
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
@@ -164,7 +164,7 @@ cenas:
     </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;top:250px;font-family:Sora;font-weight:800;font-size:40px;letter-spacing:4px;color:#9a9aa6">DEFINIR A JANELA DO MODELO ATUAL</div><div style="position:absolute;left:60px;right:60px;top:330px;display:flex;flex-direction:column;gap:40px"><div class="term" style="position:static"><div class="bar"><i></i><i></i><i></i><span>claude code</span></div><pre><span class="p">›</span> <span style="white-space:nowrap">/autocompact</span> <span style="white-space:nowrap">400k</span>
 
 
-    <span style="white-space:nowrap">{</span> <span style="white-space:nowrap">&quot;autoCompactWindow&quot;:</span> <span style="white-space:nowrap">400000</span> <span style="white-space:nowrap">}</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    <span style="white-space:nowrap">{</span> <span style="white-space:nowrap">&quot;autoCompactWindow&quot;:</span> <span style="white-space:nowrap">400000</span> <span style="white-space:nowrap">}</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: as decisões e as pendências. Sessão longa fica mais leve e mais certeira.
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
@@ -210,8 +210,8 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Conversa arrastando todo o histórico até o limite.</p></div><div class="box" style="top:840px;border-color:#FACC15"><div class="r" style="color:#FACC15">DEPOIS</div><p>Sessões longas mais leves, com resumos no ponto certo.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Conversa arrastando todo o histórico até o limite.</p></div><div class="box" style="top:840px;border-color:#FACC15"><div class="r" style="color:#FACC15">DEPOIS</div><p>Sessões longas mais leves, com resumos no ponto certo.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -256,4 +256,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'

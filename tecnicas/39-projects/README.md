@@ -2,7 +2,7 @@
 
 Nível 4 — Escale sua operação · intermediário · recurso nativo · beta · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/39-projects.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/39-projects.html
 
 ## Resumo rápido
 Uma conversa principal recebe todo o trabalho de uma frente e abre uma thread para cada tarefa, rodando em paralelo. Você conversa com um lugar só.

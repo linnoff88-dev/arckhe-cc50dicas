@@ -2,7 +2,7 @@
 
 Nível 3 — Gerencie como um funcionário · intermediário · recurso nativo · estável · teste: usado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/21-de-olhos.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/21-de-olhos.html
 
 ## Resumo rápido
 O Claude lê imagens. Para o que ele não vê direto, como um vídeo, dê um caminho: quadros extraídos, transcrição, captura de tela ou o navegador.

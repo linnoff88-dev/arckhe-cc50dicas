@@ -1,6 +1,6 @@
 {
  "titulo": "Você não consegue reproduzir aquele bug? Ele mora num estado que ninguém desenhou #ClaudeCode",
- "descricao": "Todo app tem modos: carregando, vazio, erro, meio do pagamento. Muitos bugs moram nos estados que ninguém planejou. Peça ao Claude para achá-los e melhorá-los.\n\nTécnica 26: Estados escondidos do app (Implicit state machines).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/26-maquinas-de-estado.html\n\nBase: documentação oficial da Anthropic\n- Common workflows: https://code.claude.com/docs/en/common-workflows\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/26-maquinas-de-estado.html"
+ "descricao": "Todo app tem modos: carregando, vazio, erro, meio do pagamento. Muitos bugs moram nos estados que ninguém planejou. Peça ao Claude para achá-los e melhorá-los.\n\nTécnica 26: Estados escondidos do app (Implicit state machines).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/26-maquinas-de-estado.html\n\nBase: documentação oficial da Anthropic\n- Common workflows: https://code.claude.com/docs/en/common-workflows\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/26-maquinas-de-estado.html"
 }

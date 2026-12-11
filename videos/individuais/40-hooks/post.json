@@ -1,6 +1,6 @@
 {
  "titulo": "Escrever sempre no CLAUDE.md não garante nada. Hook garante #ClaudeCode",
- "descricao": "Hooks rodam comandos seus automaticamente em pontos do ciclo do Claude Code: antes de uma ferramenta, depois de uma edição, ao terminar. São regras que acontecem sempre, não \"quase sempre\".\n\nTécnica 40: Hooks, automação determinística (Hooks).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/40-hooks.html\n\nBase: documentação oficial da Anthropic\n- Automate actions with hooks: https://code.claude.com/docs/en/hooks-guide\n- Hooks reference: https://code.claude.com/docs/en/hooks\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/40-hooks.html"
+ "descricao": "Hooks rodam comandos seus automaticamente em pontos do ciclo do Claude Code: antes de uma ferramenta, depois de uma edição, ao terminar. São regras que acontecem sempre, não \"quase sempre\".\n\nTécnica 40: Hooks, automação determinística (Hooks).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/40-hooks.html\n\nBase: documentação oficial da Anthropic\n- Automate actions with hooks: https://code.claude.com/docs/en/hooks-guide\n- Hooks reference: https://code.claude.com/docs/en/hooks\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/40-hooks.html"
 }

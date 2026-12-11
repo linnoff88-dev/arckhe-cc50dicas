@@ -2,7 +2,7 @@
 
 Nível 5 — Engenharia e automação · avançado · recurso nativo · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/48-sandbox.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/48-sandbox.html
 
 ## Resumo rápido
 O sandbox limita onde os comandos do Claude podem escrever e quais endereços de rede alcançam. A leitura continua liberada em quase toda a máquina, inclusive credenciais, até você bloquear com denyRead; e, por padrão, um comando que falha no sandbox pode tentar de novo fora dele.

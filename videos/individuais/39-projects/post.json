@@ -1,6 +1,6 @@
 {
  "titulo": "E se você parasse de gerenciar vinte sessões e falasse com uma só? #ClaudeCode",
- "descricao": "Uma conversa principal recebe todo o trabalho de uma frente e abre uma thread para cada tarefa, rodando em paralelo. Você conversa com um lugar só.\n\nTécnica 39: Projetos com threads (Claude Code Projects).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/39-projects.html\n\nBase: documentação oficial da Anthropic\n- Let Claude coordinate ongoing work with Projects: https://code.claude.com/docs/en/claude-projects\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/39-projects.html"
+ "descricao": "Uma conversa principal recebe todo o trabalho de uma frente e abre uma thread para cada tarefa, rodando em paralelo. Você conversa com um lugar só.\n\nTécnica 39: Projetos com threads (Claude Code Projects).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/39-projects.html\n\nBase: documentação oficial da Anthropic\n- Let Claude coordinate ongoing work with Projects: https://code.claude.com/docs/en/claude-projects\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/39-projects.html"
 }

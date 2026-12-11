@@ -2,7 +2,7 @@
 
 Nível 1 — Configure direito · intermediário · recurso nativo · estável · teste: usado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/09-dados-melhores.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/09-dados-melhores.html
 
 ## Resumo rápido
 O Claude é tão bom quanto os dados que alcança. Em vez de deixá-lo garimpar na busca web, conecte fontes de dados confiáveis por MCP: banco, CRM, planilha, base de pesquisa.

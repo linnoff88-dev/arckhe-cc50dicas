@@ -2,7 +2,7 @@
 
 Nível 1 — Configure direito · básico · prática de engenharia · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/08-claude-md-enxuto.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/08-claude-md-enxuto.html
 
 ## Resumo rápido
 O CLAUDE.md entra em toda sessão. Guarde nele só o que o Claude não descobre lendo o código: como testar, armadilhas, decisões que não estão no repositório e o que você já corrigiu duas vezes.

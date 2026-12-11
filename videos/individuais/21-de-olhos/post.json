@@ -1,6 +1,6 @@
 {
  "titulo": "Você fica descrevendo para o Claude o que está errado na tela #ClaudeCode",
- "descricao": "O Claude lê imagens. Para o que ele não vê direto, como um vídeo, dê um caminho: quadros extraídos, transcrição, captura de tela ou o navegador.\n\nTécnica 21: Dê olhos a ele (Give it eyes).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/21-de-olhos.html\n\nBase: documentação oficial da Anthropic\n- Use Claude Code with Chrome: https://code.claude.com/docs/en/chrome\n- Common workflows — work with images: https://code.claude.com/docs/en/common-workflows\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/21-de-olhos.html"
+ "descricao": "O Claude lê imagens. Para o que ele não vê direto, como um vídeo, dê um caminho: quadros extraídos, transcrição, captura de tela ou o navegador.\n\nTécnica 21: Dê olhos a ele (Give it eyes).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/21-de-olhos.html\n\nBase: documentação oficial da Anthropic\n- Use Claude Code with Chrome: https://code.claude.com/docs/en/chrome\n- Common workflows — work with images: https://code.claude.com/docs/en/common-workflows\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/21-de-olhos.html"
 }

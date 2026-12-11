@@ -2,7 +2,7 @@
 
 Nível 4 — Escale sua operação · intermediário · recurso nativo · experimental · teste: usado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/37-advisor.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/37-advisor.html
 
 ## Resumo rápido
 Trabalhe com um modelo do dia a dia e deixe um modelo mais forte ser consultado só nos momentos que importam: antes de escolher a abordagem, quando um erro se repete e antes de dizer que terminou.

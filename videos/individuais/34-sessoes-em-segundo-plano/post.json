@@ -1,6 +1,6 @@
 {
  "titulo": "Cinco terminais abertos e você não sabe qual está esperando por você #ClaudeCode",
- "descricao": "/background solta a sessão para continuar trabalhando sem ocupar o terminal, e a visão de agentes mostra tudo o que está rodando, o que espera você e o que terminou.\n\nTécnica 34: Sessões em segundo plano (Background sessions).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/34-sessoes-em-segundo-plano.html\n\nBase: documentação oficial da Anthropic\n- Manage multiple agents with agent view: https://code.claude.com/docs/en/agent-view\n- Message your other Claude Code sessions: https://code.claude.com/docs/en/cross-session-messaging\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/34-sessoes-em-segundo-plano.html"
+ "descricao": "/background solta a sessão para continuar trabalhando sem ocupar o terminal, e a visão de agentes mostra tudo o que está rodando, o que espera você e o que terminou.\n\nTécnica 34: Sessões em segundo plano (Background sessions).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/34-sessoes-em-segundo-plano.html\n\nBase: documentação oficial da Anthropic\n- Manage multiple agents with agent view: https://code.claude.com/docs/en/agent-view\n- Message your other Claude Code sessions: https://code.claude.com/docs/en/cross-session-messaging\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/34-sessoes-em-segundo-plano.html"
 }

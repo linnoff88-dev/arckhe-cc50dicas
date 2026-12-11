@@ -2,7 +2,7 @@
 
 Nível 2 — Comunique melhor · básico · técnica de prompt · estável · teste: usado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/17-va-voce-fazer.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/17-va-voce-fazer.html
 
 ## Resumo rápido
 Quando o Claude te devolver uma lista de passos para você executar, peça para ele mesmo executar. Muitas vezes ele consegue.

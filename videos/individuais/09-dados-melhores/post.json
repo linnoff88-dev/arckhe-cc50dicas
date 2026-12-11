@@ -1,6 +1,6 @@
 {
  "titulo": "Se o Claude vive pesquisando no Google para você, ele está trabalhando com dado ruim #ClaudeCode",
- "descricao": "O Claude é tão bom quanto os dados que alcança. Em vez de deixá-lo garimpar na busca web, conecte fontes de dados confiáveis por MCP: banco, CRM, planilha, base de pesquisa.\n\nTécnica 09: Dados melhores, resultado melhor (Better data).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/09-dados-melhores.html\n\nBase: documentação oficial da Anthropic\n- Connect Claude Code to tools via MCP: https://code.claude.com/docs/en/mcp\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/09-dados-melhores.html"
+ "descricao": "O Claude é tão bom quanto os dados que alcança. Em vez de deixá-lo garimpar na busca web, conecte fontes de dados confiáveis por MCP: banco, CRM, planilha, base de pesquisa.\n\nTécnica 09: Dados melhores, resultado melhor (Better data).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/09-dados-melhores.html\n\nBase: documentação oficial da Anthropic\n- Connect Claude Code to tools via MCP: https://code.claude.com/docs/en/mcp\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/09-dados-melhores.html"
 }

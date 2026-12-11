@@ -1,6 +1,6 @@
 {
  "titulo": "Terminar o código é metade do trabalho. A outra metade é o pull request #ClaudeCode",
- "descricao": "/ship abre o pull request no GitHub, revisa a mudança e fica de olho: corrige checagens que falham, responde comentários e resolve conflitos. O merge fica com você.\n\nTécnica 23: Entrega até o pull request pronto (/ship).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/23-ship.html\n\nBase: documentação oficial da Anthropic\n- Get a pull request ready with /ship and /steward: https://code.claude.com/docs/en/ship-command\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/23-ship.html"
+ "descricao": "/ship abre o pull request no GitHub, revisa a mudança e fica de olho: corrige checagens que falham, responde comentários e resolve conflitos. O merge fica com você.\n\nTécnica 23: Entrega até o pull request pronto (/ship).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/23-ship.html\n\nBase: documentação oficial da Anthropic\n- Get a pull request ready with /ship and /steward: https://code.claude.com/docs/en/ship-command\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/23-ship.html"
 }

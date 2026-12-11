@@ -1,6 +1,6 @@
 {
  "titulo": "Os comandos que o Claude roda têm o mesmo acesso que você. Tudo mesmo #ClaudeCode",
- "descricao": "O sandbox limita onde os comandos do Claude podem escrever e quais endereços de rede alcançam. A leitura continua liberada em quase toda a máquina, inclusive credenciais, até você bloquear com denyRead; e, por padrão, um comando que falha no sandbox pode tentar de novo fora dele.\n\nTécnica 48: Sandbox, isolamento de segurança (Sandboxing).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/48-sandbox.html\n\nBase: documentação oficial da Anthropic\n- Configure the sandboxed Bash tool: https://code.claude.com/docs/en/sandboxing\n- Choose a sandbox environment: https://code.claude.com/docs/en/sandbox-environments\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/48-sandbox.html"
+ "descricao": "O sandbox limita onde os comandos do Claude podem escrever e quais endereços de rede alcançam. A leitura continua liberada em quase toda a máquina, inclusive credenciais, até você bloquear com denyRead; e, por padrão, um comando que falha no sandbox pode tentar de novo fora dele.\n\nTécnica 48: Sandbox, isolamento de segurança (Sandboxing).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/48-sandbox.html\n\nBase: documentação oficial da Anthropic\n- Configure the sandboxed Bash tool: https://code.claude.com/docs/en/sandboxing\n- Choose a sandbox environment: https://code.claude.com/docs/en/sandbox-environments\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/48-sandbox.html"
 }

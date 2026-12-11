@@ -2,7 +2,7 @@
 
 Nível 3 — Gerencie como um funcionário · intermediário · recurso nativo · estável · teste: usado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/24-painel-revisao.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/24-painel-revisao.html
 
 ## Resumo rápido
 Crie subagentes com pontos de vista diferentes (seu cliente ideal, um cético, um concorrente e alguém que não é seu público) e peça que cada um critique a ideia ou o produto.

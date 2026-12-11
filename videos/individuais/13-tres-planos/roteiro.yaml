@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -69,7 +69,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">13</span><h1 style="margin-top:70px;font-size:103px">O <span class="y">primeiro</span> plano do <span class="y">Claude</span> parece ótimo só porque é o único que você viu.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Três planos diferentes</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">13</span><h1 style="margin-top:70px;font-size:103px">O <span class="y">primeiro</span> plano do <span class="y">Claude</span> parece ótimo só porque é o único que você viu.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Três planos diferentes</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: 'Entra no modo plano e pede três planos de ângulos diferentes: o mais simples, o mais robusto e o que muda menos código.'
   html: '<section class="card cc" style="--c:#38BDF8"><div class="glow"></div><style>
 
@@ -115,7 +115,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Três planos diferentes</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Three plans</div><span class="chip">PROMPT</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Três planos diferentes</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Three plans</div><span class="chip">PROMPT</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Depois pergunta qual tem mais chance de dar certo e por quê.
   html: '<section class="card cc" style="--c:#38BDF8"><div class="glow"></div><style>
 
@@ -165,7 +165,7 @@ cenas:
 
 
     <span style="white-space:nowrap">Proponha</span> <span style="white-space:nowrap">3</span> <span style="white-space:nowrap">planos</span> <span style="white-space:nowrap">com</span> <span style="white-space:nowrap">ângulos</span> <span style="white-space:nowrap">diferentes</span> <span style="white-space:nowrap">(o</span> <span style="white-space:nowrap">mais</span> <span style="white-space:nowrap">simples,</span> <span style="white-space:nowrap">o</span> <span style="white-space:nowrap">mais</span> <span style="white-space:nowrap">robusto</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">o</span> <span style="white-space:nowrap">que</span> <span style="white-space:nowrap">muda</span> <span style="white-space:nowrap">menos</span> <span style="white-space:nowrap">código).</span> <span style="white-space:nowrap">Compare</span> <span style="white-space:nowrap">riscos</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">esforço</span>
-    <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">diga</span> <span style="white-space:nowrap">qual</span> <span style="white-space:nowrap">tem</span> <span style="white-space:nowrap">mais</span> <span style="white-space:nowrap">chance</span> <span style="white-space:nowrap">de</span> <span style="white-space:nowrap">dar</span> <span style="white-space:nowrap">certo</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">por</span> <span style="white-space:nowrap">quê.</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">diga</span> <span style="white-space:nowrap">qual</span> <span style="white-space:nowrap">tem</span> <span style="white-space:nowrap">mais</span> <span style="white-space:nowrap">chance</span> <span style="white-space:nowrap">de</span> <span style="white-space:nowrap">dar</span> <span style="white-space:nowrap">certo</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">por</span> <span style="white-space:nowrap">quê.</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Os riscos aparecem antes do código, e você escolhe em vez de aceitar.
   html: '<section class="card cc" style="--c:#38BDF8"><div class="glow"></div><style>
 
@@ -211,8 +211,8 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Seguir o primeiro plano.</p></div><div class="box" style="top:840px;border-color:#38BDF8"><div class="r" style="color:#38BDF8">DEPOIS</div><p>Escolha consciente entre alternativas.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.
+    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Seguir o primeiro plano.</p></div><div class="box" style="top:840px;border-color:#38BDF8"><div class="r" style="color:#38BDF8">DEPOIS</div><p>Escolha consciente entre alternativas.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#38BDF8"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -257,4 +257,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'
+    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'

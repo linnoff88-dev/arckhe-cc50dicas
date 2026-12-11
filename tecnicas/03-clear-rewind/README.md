@@ -2,7 +2,7 @@
 
 Nível 1 — Configure direito · básico · recurso nativo · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/03-clear-rewind.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/03-clear-rewind.html
 
 ## Resumo rápido
 Quando você já corrigiu o Claude duas vezes e ele continua errado, não corrija uma terceira. Limpe a conversa com /clear ou volte a um ponto anterior com /rewind e reescreva o pedido com o que aprendeu.

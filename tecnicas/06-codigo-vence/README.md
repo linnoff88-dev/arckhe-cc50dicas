@@ -2,7 +2,7 @@
 
 Nível 1 — Configure direito · básico · técnica de prompt · estável · teste: testado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/06-codigo-vence.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/06-codigo-vence.html
 
 ## Resumo rápido
 Instruções envelhecem e o código muda. Diga ao Claude o que fazer quando os dois discordarem: seguir o código e avisar você da diferença.

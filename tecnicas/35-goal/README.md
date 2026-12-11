@@ -2,7 +2,7 @@
 
 Nível 4 — Escale sua operação · intermediário · recurso nativo · estável · teste: usado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/35-goal.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/35-goal.html
 
 ## Resumo rápido
 Defina uma condição de pronto, como "todos os testes passam e o build está limpo", e o Claude continua trabalhando até cumprir. Um modelo separado confere a condição depois de cada turno.

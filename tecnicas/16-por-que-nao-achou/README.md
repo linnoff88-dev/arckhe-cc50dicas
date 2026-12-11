@@ -2,7 +2,7 @@
 
 Nível 2 — Comunique melhor · básico · técnica de prompt · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/16-por-que-nao-achou.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/16-por-que-nao-achou.html
 
 ## Resumo rápido
 Quando o Claude erra algo que deveria acertar, pergunte o caminho que ele fez e transforme a resposta numa regra. O erro acontece uma vez só.

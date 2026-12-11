@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -69,7 +69,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">20</span><h1 style="margin-top:70px;font-size:118px">O Claude disse que <span class="y">terminou.</span> Você testou e não <span class="y">funciona.</span></h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Faça ele provar o trabalho</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">20</span><h1 style="margin-top:70px;font-size:118px">O Claude disse que <span class="y">terminou.</span> Você testou e não <span class="y">funciona.</span></h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Faça ele provar o trabalho</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: 'Não aceita pronto sem prova. Diz como você confere: roda os testes, abre a página, testa os três fluxos.'
   html: '<section class="card cc" style="--c:#A78BFA"><div class="glow"></div><style>
 
@@ -115,7 +115,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Faça ele provar o trabalho</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Make it prove it</div><span class="chip">RECURSO NATIVO</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Faça ele provar o trabalho</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Make it prove it</div><span class="chip">RECURSO NATIVO</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: E manda ele só dizer pronto mostrando a saída. No final, barra verify, que roda o app de verdade e olha o resultado.
   html: '<section class="card cc" style="--c:#A78BFA"><div class="glow"></div><style>
 
@@ -165,7 +165,7 @@ cenas:
     <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">conferir</span> <span style="white-space:nowrap">os</span> <span style="white-space:nowrap">3</span> <span style="white-space:nowrap">fluxos</span> <span style="white-space:nowrap">principais.</span> <span style="white-space:nowrap">Mostre</span> <span style="white-space:nowrap">a</span> <span style="white-space:nowrap">saída</span> <span style="white-space:nowrap">dos</span> <span style="white-space:nowrap">testes</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">o</span> <span style="white-space:nowrap">que</span> <span style="white-space:nowrap">você</span> <span style="white-space:nowrap">viu</span> <span style="white-space:nowrap">em</span> <span style="white-space:nowrap">cada</span> <span style="white-space:nowrap">fluxo.</span>
 
 
-    <span class="p">›</span> <span style="white-space:nowrap">/verify</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    <span class="p">›</span> <span style="white-space:nowrap">/verify</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Você recebe a versão dez, não a versão um.
   html: '<section class="card cc" style="--c:#A78BFA"><div class="glow"></div><style>
 
@@ -211,8 +211,8 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Versão 1 que você precisa testar e devolver várias vezes.</p></div><div class="box" style="top:840px;border-color:#A78BFA"><div class="r" style="color:#A78BFA">DEPOIS</div><p>Entrega já conferida.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.
+    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Versão 1 que você precisa testar e devolver várias vezes.</p></div><div class="box" style="top:840px;border-color:#A78BFA"><div class="r" style="color:#A78BFA">DEPOIS</div><p>Entrega já conferida.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#A78BFA"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -257,4 +257,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'
+    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'

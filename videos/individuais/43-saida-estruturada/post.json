@@ -1,6 +1,6 @@
 {
  "titulo": "Seu script quebrou porque o Claude respondeu claro, aqui está, antes dos dados #ClaudeCode",
- "descricao": "Peça a resposta num formato JSON definido por você, validado por um schema. Outro programa consegue ler sem adivinhar.\n\nTécnica 43: Saída estruturada em JSON (Structured output).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/43-saida-estruturada.html\n\nBase: documentação oficial da Anthropic\n- Run Claude Code programmatically — structured output: https://code.claude.com/docs/en/headless\n- Get structured output from agents: https://code.claude.com/docs/en/agent-sdk/structured-outputs\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/43-saida-estruturada.html"
+ "descricao": "Peça a resposta num formato JSON definido por você, validado por um schema. Outro programa consegue ler sem adivinhar.\n\nTécnica 43: Saída estruturada em JSON (Structured output).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/43-saida-estruturada.html\n\nBase: documentação oficial da Anthropic\n- Run Claude Code programmatically — structured output: https://code.claude.com/docs/en/headless\n- Get structured output from agents: https://code.claude.com/docs/en/agent-sdk/structured-outputs\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/43-saida-estruturada.html"
 }

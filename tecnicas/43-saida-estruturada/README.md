@@ -2,7 +2,7 @@
 
 Nível 5 — Engenharia e automação · intermediário · recurso nativo · estável · teste: testado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/43-saida-estruturada.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/43-saida-estruturada.html
 
 ## Resumo rápido
 Peça a resposta num formato JSON definido por você, validado por um schema. Outro programa consegue ler sem adivinhar.

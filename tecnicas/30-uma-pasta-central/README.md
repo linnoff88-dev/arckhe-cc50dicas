@@ -2,7 +2,7 @@
 
 Nível 4 — Escale sua operação · intermediário · prática de engenharia · estável · teste: usado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/30-uma-pasta-central.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/30-uma-pasta-central.html
 
 ## Resumo rápido
 Guarde skills, agentes, configurações e projetos em um lugar só, versionado no git. Em qualquer máquina, um pull traz tudo.

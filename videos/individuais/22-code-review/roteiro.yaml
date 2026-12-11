@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -69,7 +69,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">22</span><h1 style="margin-top:70px;font-size:84px">Você deixa o mesmo Claude que <span class="y">escreveu</span> o código <span class="y">revisar</span> o próprio código? Ele tende a não ver o próprio erro.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Revisão independente de código</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">22</span><h1 style="margin-top:70px;font-size:84px">Você deixa o mesmo Claude que <span class="y">escreveu</span> o código <span class="y">revisar</span> o próprio código? Ele tende a não ver o próprio erro.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Revisão independente de código</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Vale para gente e para IA. A conversa que criou o código acha que ele está certo.
   html: '<section class="card cc" style="--c:#A78BFA"><div class="glow"></div><style>
 
@@ -115,7 +115,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Revisão independente de código</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">/code-review and a second opinion</div><span class="chip">RECURSO NATIVO</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Revisão independente de código</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">/code-review and a second opinion</div><span class="chip">RECURSO NATIVO</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: 'Roda barra code review: ele analisa suas mudanças procurando bug, sem o viés da conversa.'
   html: '<section class="card cc" style="--c:#A78BFA"><div class="glow"></div><style>
 
@@ -164,7 +164,7 @@ cenas:
     </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;top:250px;font-family:Sora;font-weight:800;font-size:40px;letter-spacing:4px;color:#9a9aa6">REVISAR O BRANCH ATUAL</div><div style="position:absolute;left:60px;right:60px;top:330px;display:flex;flex-direction:column;gap:40px"><div class="term" style="position:static"><div class="bar"><i></i><i></i><i></i><span>claude code</span></div><pre><span class="p">›</span> <span style="white-space:nowrap">/code-review</span> <span style="white-space:nowrap">high</span>
 
 
-    <span class="p">›</span> <span style="white-space:nowrap">/code-review</span> <span style="white-space:nowrap">medium</span> <span style="white-space:nowrap">--fix</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    <span class="p">›</span> <span style="white-space:nowrap">/code-review</span> <span style="white-space:nowrap">medium</span> <span style="white-space:nowrap">--fix</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Com traço traço fix, já corrige. E em mudança crítica, pede uma segunda opinião em outro modelo, que erra de outro jeito.
   html: '<section class="card cc" style="--c:#A78BFA"><div class="glow"></div><style>
 
@@ -210,8 +210,8 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>O autor aprova o próprio código.</p></div><div class="box" style="top:840px;border-color:#A78BFA"><div class="r" style="color:#A78BFA">DEPOIS</div><p>Um revisor sem o viés da conversa.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.
+    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>O autor aprova o próprio código.</p></div><div class="box" style="top:840px;border-color:#A78BFA"><div class="r" style="color:#A78BFA">DEPOIS</div><p>Um revisor sem o viés da conversa.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#A78BFA"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -256,4 +256,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'
+    </style><div class="topo"><span>NÍVEL 3 · GERENCIE COMO UM FUNCIONÁRIO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'

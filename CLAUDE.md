@@ -1,6 +1,6 @@
 # cc50dicas
 
-- Commits: autor `inematds <inematds@gmail.com>` (conta inematds).
+- Commits: autor `linnoff88-dev <linnoff88-dev@gmail.com>` (conta linnoff88-dev).
 - Fonte única: `base/nivelN.yaml`. Tudo em `guia/`, `tecnicas/`, `prompts/`, `pdf/` e `videos/roteiros/` é gerado; não edite à mão.
 - Fonte das técnicas = documentação da Anthropic. Não citar o vídeo que inspirou a lista, o autor, as pessoas citadas nele, os mods ou skills dele nem o patrocinador (o validador barra).
 - Número só com fonte Anthropic linkada.

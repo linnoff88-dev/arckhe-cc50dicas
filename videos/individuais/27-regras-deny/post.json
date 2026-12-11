@@ -1,6 +1,6 @@
 {
  "titulo": "Você proibiu no prompt, mas o Claude ainda consegue rodar o comando. A regra de… #ClaudeCode",
- "descricao": "Se um agente pode tocar em algo, assuma que um dia vai tocar. O que nunca pode acontecer não vai no prompt: vai numa regra deny ou numa credencial que não permite a ação.\n\nTécnica 27: Regras de bloqueio (Deny rules).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/27-regras-deny.html\n\nBase: documentação oficial da Anthropic\n- Configure permissions: https://code.claude.com/docs/en/permissions\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/27-regras-deny.html"
+ "descricao": "Se um agente pode tocar em algo, assuma que um dia vai tocar. O que nunca pode acontecer não vai no prompt: vai numa regra deny ou numa credencial que não permite a ação.\n\nTécnica 27: Regras de bloqueio (Deny rules).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/27-regras-deny.html\n\nBase: documentação oficial da Anthropic\n- Configure permissions: https://code.claude.com/docs/en/permissions\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/27-regras-deny.html"
 }

@@ -2,7 +2,7 @@
 
 Nível 3 — Gerencie como um funcionário · avançado · técnica de prompt · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/25-tente-invadir.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/25-tente-invadir.html
 
 ## Resumo rápido
 Em vez de perguntar se o app é seguro, peça para o Claude tentar quebrá-lo, em ambiente de teste seu: usuários de teste diferentes tentando acessar dados uns dos outros, com prova de cada falha.

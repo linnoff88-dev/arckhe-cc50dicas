@@ -1,6 +1,6 @@
 {
  "titulo": "O Claude errou de novo uma coisa que você já tinha mostrado #ClaudeCode",
- "descricao": "Quando o Claude erra algo que deveria acertar, pergunte o caminho que ele fez e transforme a resposta numa regra. O erro acontece uma vez só.\n\nTécnica 16: Pergunte por que ele não achou (Ask why it missed).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/16-por-que-nao-achou.html\n\nBase: documentação oficial da Anthropic\n- How Claude remembers your project — auto memory: https://code.claude.com/docs/en/memory\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/16-por-que-nao-achou.html"
+ "descricao": "Quando o Claude erra algo que deveria acertar, pergunte o caminho que ele fez e transforme a resposta numa regra. O erro acontece uma vez só.\n\nTécnica 16: Pergunte por que ele não achou (Ask why it missed).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/16-por-que-nao-achou.html\n\nBase: documentação oficial da Anthropic\n- How Claude remembers your project — auto memory: https://code.claude.com/docs/en/memory\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/16-por-que-nao-achou.html"
 }

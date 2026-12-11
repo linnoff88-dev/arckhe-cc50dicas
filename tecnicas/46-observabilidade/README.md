@@ -2,7 +2,7 @@
 
 Nível 5 — Engenharia e automação · avançado · recurso nativo · estável · teste: testado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/46-observabilidade.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/46-observabilidade.html
 
 ## Resumo rápido
 Meça consumo, duração, erros e ferramentas usadas. Sem medição, você não sabe o que melhorar nem quanto custa.

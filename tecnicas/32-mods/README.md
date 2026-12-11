@@ -2,7 +2,7 @@
 
 Nível 4 — Escale sua operação · avançado · recurso nativo · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/32-mods.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/32-mods.html
 
 ## Resumo rápido
 Mods são plugins que mudam como o próprio Claude Code se comporta e aparece: painéis, comandos e regras sobre chamadas de ferramenta. Você pode pedir para o Claude escrever um.

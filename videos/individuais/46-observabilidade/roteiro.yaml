@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -69,7 +69,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">46</span><h1 style="margin-top:70px;font-size:122px">A conta veio alta e <span class="y">ninguém</span> sabe qual <span class="y">rotina</span> gastou.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Observabilidade</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">46</span><h1 style="margin-top:70px;font-size:122px">A conta veio alta e <span class="y">ninguém</span> sabe qual <span class="y">rotina</span> gastou.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Observabilidade</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Sem medir, você só chuta. No dia a dia, barra usage mostra custo e limites.
   html: '<section class="card cc" style="--c:#FB7185"><div class="glow"></div><style>
 
@@ -115,7 +115,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Observabilidade</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Observability</div><span class="chip">RECURSO NATIVO</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Observabilidade</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Observability</div><span class="chip">RECURSO NATIVO</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Nas rotinas automáticas, a saída JSON do claude traço p traz o custo de cada execução.
   html: '<section class="card cc" style="--c:#FB7185"><div class="glow"></div><style>
 
@@ -168,7 +168,7 @@ cenas:
     <span style="white-space:nowrap">export</span> <span style="white-space:nowrap">OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:4317</span>
 
 
-    <span class="p">›</span> <span style="white-space:nowrap">claude</span> <span style="white-space:nowrap">-p</span> <span style="white-space:nowrap">&quot;...&quot;</span> <span style="white-space:nowrap">--output-format</span> <span style="white-space:nowrap">json</span> <span style="white-space:nowrap">|</span> <span style="white-space:nowrap">jq</span> <span style="white-space:nowrap">&#x27;.total_cost_usd&#x27;</span></pre></div><div class="term" style="position:static;border-color:#4ade80"><div class="bar"><span style="color:#4ade80;margin:0">resultado real</span></div><pre style="color:#4ade80;font-size:36px">&quot;total_cost_usd&quot;: 0.43, &quot;num_turns&quot;: 4</pre></div><div class="selo" style="position:static;color:#4ade80;border-color:#4ade80;align-self:flex-start">TESTADO NO CLAUDE CODE 2.1.337</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    <span class="p">›</span> <span style="white-space:nowrap">claude</span> <span style="white-space:nowrap">-p</span> <span style="white-space:nowrap">&quot;...&quot;</span> <span style="white-space:nowrap">--output-format</span> <span style="white-space:nowrap">json</span> <span style="white-space:nowrap">|</span> <span style="white-space:nowrap">jq</span> <span style="white-space:nowrap">&#x27;.total_cost_usd&#x27;</span></pre></div><div class="term" style="position:static;border-color:#4ade80"><div class="bar"><span style="color:#4ade80;margin:0">resultado real</span></div><pre style="color:#4ade80;font-size:36px">&quot;total_cost_usd&quot;: 0.43, &quot;num_turns&quot;: 4</pre></div><div class="selo" style="position:static;color:#4ade80;border-color:#4ade80;align-self:flex-start">TESTADO NO CLAUDE CODE 2.1.337</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: E para um time, o Claude Code exporta métricas por OpenTelemetry. Aí dá para criar alerta antes da surpresa.
   html: '<section class="card cc" style="--c:#FB7185"><div class="glow"></div><style>
 
@@ -214,8 +214,8 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Gasto e falhas invisíveis.</p></div><div class="box" style="top:840px;border-color:#FB7185"><div class="r" style="color:#FB7185">DEPOIS</div><p>Números para decidir.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.
+    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Gasto e falhas invisíveis.</p></div><div class="box" style="top:840px;border-color:#FB7185"><div class="r" style="color:#FB7185">DEPOIS</div><p>Números para decidir.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#FB7185"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -260,4 +260,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'
+    </style><div class="topo"><span>NÍVEL 5 · ENGENHARIA E AUTOMAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'

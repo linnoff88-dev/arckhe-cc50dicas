@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -69,7 +69,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">39</span><h1 style="margin-top:70px;font-size:108px">E se você parasse de <span class="y">gerenciar</span> vinte sessões e <span class="y">falasse</span> com uma só?</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Projetos com threads</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">39</span><h1 style="margin-top:70px;font-size:108px">E se você parasse de <span class="y">gerenciar</span> vinte sessões e <span class="y">falasse</span> com uma só?</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Projetos com threads</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: É o Projects do Claude Code. Uma conversa principal recebe as tarefas e abre uma thread para cada uma, em paralelo, na nuvem.
   html: '<section class="card cc" style="--c:#34D399"><div class="glow"></div><style>
 
@@ -115,7 +115,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Projetos com threads</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Claude Code Projects</div><span class="chip">RECURSO NATIVO</span><span class=chip style=color:#fb923c>BETA</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Projetos com threads</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">Claude Code Projects</div><span class="chip">RECURSO NATIVO</span><span class=chip style=color:#fb923c>BETA</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Elas seguem com o notebook fechado, e o painel mostra o que terminou e o que espera você.
   html: '<section class="card cc" style="--c:#34D399"><div class="glow"></div><style>
 
@@ -163,7 +163,7 @@ cenas:
 
     </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;top:250px;font-family:Sora;font-weight:800;font-size:40px;letter-spacing:4px;color:#9a9aa6">PEDIDO NA CONVERSA DO PROJETO</div><div style="position:absolute;left:60px;right:60px;top:330px;display:flex;flex-direction:column;gap:40px"><div class="term" style="position:static"><div class="bar"><i></i><i></i><i></i><span>claude code</span></div><pre><span style="white-space:nowrap">Três</span> <span style="white-space:nowrap">tarefas</span> <span style="white-space:nowrap">-</span> <span style="white-space:nowrap">corrigir</span> <span style="white-space:nowrap">o</span> <span style="white-space:nowrap">bug</span> <span style="white-space:nowrap">do</span> <span style="white-space:nowrap">login</span> <span style="white-space:nowrap">(#142),</span> <span style="white-space:nowrap">atualizar</span> <span style="white-space:nowrap">as</span> <span
     style="white-space:nowrap">dependências</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">escrever</span> <span style="white-space:nowrap">testes</span> <span style="white-space:nowrap">do</span> <span style="white-space:nowrap">módulo</span> <span style="white-space:nowrap">de</span> <span style="white-space:nowrap">pagamento.</span> <span style="white-space:nowrap">Abra</span> <span style="white-space:nowrap">uma</span> <span style="white-space:nowrap">thread</span> <span style="white-space:nowrap">para</span> <span style="white-space:nowrap">cada</span> <span style="white-space:nowrap">e</span> <span style="white-space:nowrap">me</span> <span style="white-space:nowrap">avise</span> <span style="white-space:nowrap">quando</span> <span style="white-space:nowrap">houver</span> <span style="white-space:nowrap">PR</span> <span style="white-space:nowrap">para</span> <span style="white-space:nowrap">revisar.</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO
-    NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Está em beta nos planos pagos.
   html: '<section class="card cc" style="--c:#34D399"><div class="glow"></div><style>
 
@@ -209,8 +209,8 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Muitas sessões para vigiar.</p></div><div class="box" style="top:840px;border-color:#34D399"><div class="r" style="color:#34D399">DEPOIS</div><p>Uma conversa que delega e informa.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.
+    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Muitas sessões para vigiar.</p></div><div class="box" style="top:840px;border-color:#34D399"><div class="r" style="color:#34D399">DEPOIS</div><p>Uma conversa que delega e informa.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#34D399"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -255,4 +255,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'
+    </style><div class="topo"><span>NÍVEL 4 · ESCALE SUA OPERAÇÃO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'

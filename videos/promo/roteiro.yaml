@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -66,7 +66,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div style="position:absolute;left:70px;right:70px;top:330px"><h1 style="font-size:112px">Ainda <span class="y">vigiando</span> cada passo do Claude Code?</h1><div style="margin-top:70px;font-family:Sora;font-weight:800;font-size:58px;color:#9a9aa6">O MÉTODO DOS 5 NÍVEIS</div><div style="font-family:Sora;font-weight:800;font-size:96px;color:#FACC15;margin-top:6px">Sozinho. E certo.</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div style="position:absolute;left:70px;right:70px;top:330px"><h1 style="font-size:112px">Ainda <span class="y">vigiando</span> cada passo do Claude Code?</h1><div style="margin-top:70px;font-family:Sora;font-weight:800;font-size:58px;color:#9a9aa6">O MÉTODO DOS 5 NÍVEIS</div><div style="font-family:Sora;font-weight:800;font-size:96px;color:#FACC15;margin-top:6px">Sozinho. E certo.</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Configure, comunique, gerencie, escale e automatize.
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
@@ -113,7 +113,7 @@ cenas:
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
     </style><div style="position:absolute;left:70px;right:70px;top:300px"><div style="display:flex;align-items:center;gap:34px;margin:26px 0"><span class="nn" style="background:#FACC15;font-size:84px;padding:0 30px">1</span><span style="font-family:Sora;font-weight:800;font-size:92px;color:#FACC15">Configure</span></div><div style="display:flex;align-items:center;gap:34px;margin:26px 0"><span class="nn" style="background:#38BDF8;font-size:84px;padding:0 30px">2</span><span style="font-family:Sora;font-weight:800;font-size:92px;color:#38BDF8">Comunique</span></div><div style="display:flex;align-items:center;gap:34px;margin:26px 0"><span class="nn" style="background:#A78BFA;font-size:84px;padding:0 30px">3</span><span style="font-family:Sora;font-weight:800;font-size:92px;color:#A78BFA">Gerencie</span></div><div style="display:flex;align-items:center;gap:34px;margin:26px 0"><span class="nn" style="background:#34D399;font-size:84px;padding:0 30px">4</span><span style="font-family:Sora;font-weight:800;font-size:92px;color:#34D399">Escale</span></div><div
-    style="display:flex;align-items:center;gap:34px;margin:26px 0"><span class="nn" style="background:#FB7185;font-size:84px;padding:0 30px">5</span><span style="font-family:Sora;font-weight:800;font-size:92px;color:#FB7185">Automatize</span></div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    style="display:flex;align-items:center;gap:34px;margin:26px 0"><span class="nn" style="background:#FB7185;font-size:84px;padding:0 30px">5</span><span style="font-family:Sora;font-weight:800;font-size:92px;color:#FB7185">Automatize</span></div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: Cada técnica vem com o comando pronto, conferida na documentação da Anthropic.
   html: '<section class="card cc" style="--c:#4ade80"><div class="glow"></div><style>
 
@@ -165,8 +165,8 @@ cenas:
 
     <span class="p">›</span> /code-review
 
-    <span class="p">›</span> claude -p --output-format json</pre></div><div class="selo" style="top:1080px;font-size:26px;color:#4ade80;border-color:#4ade80">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: O manual completo é grátis no inema ponto club, direto na internet.
+    <span class="p">›</span> claude -p --output-format json</pre></div><div class="selo" style="top:1080px;font-size:26px;color:#4ade80;border-color:#4ade80">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -211,4 +211,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div style="position:absolute;left:70px;right:70px;top:460px"><div style="font-family:Sora;font-weight:800;font-size:64px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:128px;color:#FACC15;margin-top:20px">INEMA.CLUB</div><div style="font-family:Sora;font-size:52px;color:#9a9aa6;margin-top:30px">PT · EN · ES · PDF</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div style="position:absolute;left:70px;right:70px;top:460px"><div style="font-family:Sora;font-weight:800;font-size:64px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:128px;color:#FACC15;margin-top:20px">ARCKHÉ AI</div><div style="font-family:Sora;font-size:52px;color:#9a9aa6;margin-top:30px">PT · EN · ES · PDF</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'

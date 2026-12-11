@@ -1,6 +1,6 @@
 {
  "titulo": "Você queria um botão a mais no Claude Code? Ele mesmo escreve essa mudança para você #ClaudeCode",
- "descricao": "Mods são plugins que mudam como o próprio Claude Code se comporta e aparece: painéis, comandos e regras sobre chamadas de ferramenta. Você pode pedir para o Claude escrever um.\n\nTécnica 32: Mods do Claude Code (Mods).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/32-mods.html\n\nBase: documentação oficial da Anthropic\n- Mods overview: https://code.claude.com/docs/en/plugins/mods/overview\n- Create a mod: https://code.claude.com/docs/en/plugins/mods/create\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/32-mods.html"
+ "descricao": "Mods são plugins que mudam como o próprio Claude Code se comporta e aparece: painéis, comandos e regras sobre chamadas de ferramenta. Você pode pedir para o Claude escrever um.\n\nTécnica 32: Mods do Claude Code (Mods).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/32-mods.html\n\nBase: documentação oficial da Anthropic\n- Mods overview: https://code.claude.com/docs/en/plugins/mods/overview\n- Create a mod: https://code.claude.com/docs/en/plugins/mods/create\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/32-mods.html"
 }

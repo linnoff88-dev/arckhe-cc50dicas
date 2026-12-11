@@ -2,7 +2,7 @@
 
 Nível 1 — Configure direito · intermediário · recurso nativo · estável · teste: usado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/10-guarde-sessoes.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/10-guarde-sessoes.html
 
 ## Resumo rápido
 O Claude Code apaga o histórico local das sessões depois de 30 dias. Aumente esse prazo e use o histórico para descobrir o que você vive repetindo.

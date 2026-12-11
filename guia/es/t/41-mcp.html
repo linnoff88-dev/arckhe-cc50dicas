@@ -1,23 +1,24 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>41 · MCP, conectando herramientas — Claude Code | cc50dicas</title>
 <meta name="description" content="MCP es el estándar abierto que conecta Claude Code con bases de datos, APIs, navegadores y servicios. Un comando agrega el servidor y sus herramientas aparecen para Claude.">
-<link rel="canonical" href="https://inematds.github.io/cc50dicas/guia/es/t/41-mcp.html">
-<link rel="alternate" hreflang="pt" href="https://inematds.github.io/cc50dicas/guia/t/41-mcp.html">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/cc50dicas/guia/en/t/41-mcp.html">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/cc50dicas/guia/es/t/41-mcp.html">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/es/t/41-mcp.html">
+<link rel="alternate" hreflang="pt" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/41-mcp.html">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/en/t/41-mcp.html">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/es/t/41-mcp.html">
 <meta property="og:title" content="41 · MCP, conectando herramientas — Claude Code | cc50dicas">
 <meta property="og:description" content="MCP es el estándar abierto que conecta Claude Code con bases de datos, APIs, navegadores y servicios. Un comando agrega el servidor y sus herramientas aparecen para Claude.">
-<meta property="og:image" content="https://inematds.github.io/cc50dicas/guia/assets/banner.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/assets/banner.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--amb2:#fde68a;--sky:#38bdf8;--pro:#cbd5e1;color-scheme:dark}
-body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#a16207;--amb2:#854d0e;--sky:#0369a1;--pro:#b45309;color-scheme:light}
+:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;color-scheme:dark}
+body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;color-scheme:light}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
@@ -32,7 +33,7 @@ body.light nav{background:rgba(246,247,249,.86)}
 nav .wrap{display:flex;align-items:center;gap:18px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
 nav .sep{color:var(--mut);opacity:.45}
-nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .clubpro{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:16px;font-size:.92rem}
@@ -40,7 +41,7 @@ nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
 .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px}.lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
 .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;font-size:1.05rem}
-.btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+.btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
 body.light .btn{color:#fff}
 .btn:hover{text-decoration:none;filter:brightness(1.05)}
 .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
@@ -123,26 +124,26 @@ body.light pre{background:#0e0e14;color:#d6d6e0}
 <nav><div class="wrap">
   <a class="brand" href="../../es/index.html">⚡ cc50dicas</a>
   <span class="sep">|</span>
-  <span class="clubpro"><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
+  <span class="clubpro"><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-cc50dicas" target="_blank" rel="noopener">ARCKHÉ AI</a></span>
   <div class="links">
     <a class="sec" href="../index.html#niveis">Los 5 niveles</a>
     <a class="sec" href="../index.html#indice">Todas las técnicas</a>
     <a class="sec" href="../../../pdf/cc50dicas-es.pdf">PDF</a>
     <span class="lang"><a href="../../t/41-mcp.html">PT</a><a href="../../en/t/41-mcp.html">EN</a><a class=on href="../../es/t/41-mcp.html">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="tema" title="tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/cc50dicas" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-cc50dicas" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 <main style="--c:#FB7185"><div class="wrap narrow">
 <div class="cap-hero"><div class="crumb"><a href="../index.html#indice">Todas las técnicas</a> · Nivel 5 — Ingeniería y automatización</div>
 <h1><span class="nn">41</span> MCP, conectando herramientas</h1><div class="en">MCP</div><div class="badges"><span class="bd">intermedio</span><span class="bd">función nativa</span><span class="bd usado">usado</span></div></div>
 <div class="bloco"><h2><span class="i">02</span>Resumen rápido</h2><p class="resumo-cap">MCP es el estándar abierto que conecta Claude Code con bases de datos, APIs, navegadores y servicios. Un comando agrega el servidor y sus herramientas aparecen para Claude.</p></div><div class="bloco"><h2><span class="i">03</span>Qué problema resuelve</h2><p>Copias y pegas datos de Notion, de la base de datos y del monitoreo dentro de la conversación.</p></div><div class="bloco"><h2><span class="i">04</span>Cómo funciona</h2><p>Los servidores MCP exponen herramientas y recursos. Los remotos usan HTTP; los locales corren como proceso. La configuración queda en el ámbito local, del proyecto (.mcp.json, compartible) o del usuario. /mcp lista, autentica y reconecta.</p></div><div class="bloco"><h2><span class="i">05</span>Cómo usarla</h2><ol class="passos"><li>Agrega el servidor.</li><li>Autentícate en /mcp si lo pide.</li><li>Pide tareas usando la herramienta.</li><li>Para el equipo, versiona el .mcp.json del proyecto (sin secretos).</li></ol><div class="cod"><div class="rot"><span>Servidor remoto</span><button type="button" data-ok="copiado">copiar</button></div><pre><code>claude mcp add --transport http notion https://mcp.notion.com/mcp</code></pre></div><div class="cod"><div class="rot"><span>Listar servidores</span><button type="button" data-ok="copiado">copiar</button></div><pre><code>claude mcp list</code></pre></div></div><div class="bloco"><h2><span class="i">06</span>Ejemplo práctico</h2><p>Con el servidor de tu base de datos (solo lectura), &quot;¿qué clientes cancelaron este mes y por qué?&quot; se vuelve una consulta directa.</p></div><div class="bloco"><h2><span class="i">07</span>Antes y después</h2><div class="ad"><div class="card"><h3>Antes</h3><p>Copiar y pegar entre sistemas.</p></div><div class="card dep"><h3>Después</h3><p>Claude consulta y actúa directo en la herramienta.</p></div></div></div><div class="bloco"><h2><span class="i">08</span>Beneficios</h2><ul class="lst"><li>Integración estándar con cientos de servicios.</li></ul></div><div class="bloco"><h2><span class="i">09</span>Riesgos y límites</h2><ul class="lst"><li>Un servidor de terceros puede traer contenido no confiable (inyección); usa los revisados y da acceso mínimo.</li><li>Muchas herramientas pesan en el contexto.</li></ul></div><div class="bloco"><h2><span class="i">10</span>Compatibilidad</h2><p>Todas las versiones actuales.</p><p class="mut">función nativa · estable</p></div><div class="bloco"><h2><span class="i">11</span>Resultado de la prueba</h2><p><span class="bd usado">usado</span> Esta producción usó servidores MCP; comandos verificados en mcp el 05/12/2026.</p></div><div class="bloco"><h2><span class="i">12</span>Referencias</h2><ul class="lst"><li><a href="https://code.claude.com/docs/en/mcp" target="_blank" rel="noopener">Connect Claude Code to tools via MCP</a></li></ul></div>
-<p class="fim">El manual es gratis en inema.club, directo en internet. ¿Cuál vas a aplicar primero? <a href="https://inema.club">inema.club</a> · Actualizado el 05/12/2026</p>
+<p class="fim">El manual es gratis en arckhe, directo en internet. ¿Cuál vas a aplicar primero? <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">arckhe</a> · Actualizado el 05/12/2026</p>
 <div class="pn">
 <a class="btn ghost" href="40-hooks.html">← 40 Hooks, automatización determinista</a>
 <a class="btn" href="42-headless.html">42 Modo sin interfaz →</a>
 </div></div></main>
-<footer><div class="wrap"><p>cc50dicas · <a href="https://github.com/inematds/cc50dicas">inematds/cc50dicas</a> · <a href="https://inema.club">INEMA.CLUB</a></p></div></footer>
+<footer><div class="wrap"><p>cc50dicas · <a href="https://github.com/linnoff88-dev/arckhe-cc50dicas">linnoff88-dev/cc50dicas</a> · <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">ARCKHÉ AI</a></p></div></footer>
 <script>(function(){var K='cc50dicas-theme',b=document.body,t=document.getElementById('themeToggle');if(!t)return;
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️'}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark')})})();

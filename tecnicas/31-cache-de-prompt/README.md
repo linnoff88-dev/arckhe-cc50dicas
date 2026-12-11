@@ -2,7 +2,7 @@
 
 Nível 4 — Escale sua operação · intermediário · recurso nativo · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/31-cache-de-prompt.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/31-cache-de-prompt.html
 
 ## Resumo rápido
 Cada mensagem reenvia a conversa inteira; o cache é o que torna isso barato. Ele expira depois de um tempo parado, e a volta custa caro. Saber disso muda como você pausa e troca de modelo.

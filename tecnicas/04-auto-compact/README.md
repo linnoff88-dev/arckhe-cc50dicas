@@ -2,7 +2,7 @@
 
 Nível 1 — Configure direito · intermediário · recurso nativo · estável · teste: usado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/04-auto-compact.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/04-auto-compact.html
 
 ## Resumo rápido
 A compactação resume a conversa quando ela enche. Você escolhe em que tamanho isso acontece. Nos modelos atuais de 1 milhão de tokens, o padrão "auto" já compacta perto de 400 mil.

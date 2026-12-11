@@ -1,23 +1,24 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>49 · Pruebas de regresión — Claude Code | cc50dicas</title>
 <meta name="description" content="Guarda un conjunto fijo de tareas con el resultado esperado y vuelve a ejecutarlo siempre que cambies modelo, prompt, skill o configuración. Descubres si algo empeoró antes de usarlo en el trabajo real.">
-<link rel="canonical" href="https://inematds.github.io/cc50dicas/guia/es/t/49-testes-de-regressao.html">
-<link rel="alternate" hreflang="pt" href="https://inematds.github.io/cc50dicas/guia/t/49-testes-de-regressao.html">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/cc50dicas/guia/en/t/49-testes-de-regressao.html">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/cc50dicas/guia/es/t/49-testes-de-regressao.html">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/es/t/49-testes-de-regressao.html">
+<link rel="alternate" hreflang="pt" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/49-testes-de-regressao.html">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/en/t/49-testes-de-regressao.html">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/es/t/49-testes-de-regressao.html">
 <meta property="og:title" content="49 · Pruebas de regresión — Claude Code | cc50dicas">
 <meta property="og:description" content="Guarda un conjunto fijo de tareas con el resultado esperado y vuelve a ejecutarlo siempre que cambies modelo, prompt, skill o configuración. Descubres si algo empeoró antes de usarlo en el trabajo real.">
-<meta property="og:image" content="https://inematds.github.io/cc50dicas/guia/assets/banner.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/assets/banner.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--amb2:#fde68a;--sky:#38bdf8;--pro:#cbd5e1;color-scheme:dark}
-body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#a16207;--amb2:#854d0e;--sky:#0369a1;--pro:#b45309;color-scheme:light}
+:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;color-scheme:dark}
+body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;color-scheme:light}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
@@ -32,7 +33,7 @@ body.light nav{background:rgba(246,247,249,.86)}
 nav .wrap{display:flex;align-items:center;gap:18px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
 nav .sep{color:var(--mut);opacity:.45}
-nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .clubpro{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:16px;font-size:.92rem}
@@ -40,7 +41,7 @@ nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
 .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px}.lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
 .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;font-size:1.05rem}
-.btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+.btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
 body.light .btn{color:#fff}
 .btn:hover{text-decoration:none;filter:brightness(1.05)}
 .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
@@ -123,14 +124,14 @@ body.light pre{background:#0e0e14;color:#d6d6e0}
 <nav><div class="wrap">
   <a class="brand" href="../../es/index.html">⚡ cc50dicas</a>
   <span class="sep">|</span>
-  <span class="clubpro"><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
+  <span class="clubpro"><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-cc50dicas" target="_blank" rel="noopener">ARCKHÉ AI</a></span>
   <div class="links">
     <a class="sec" href="../index.html#niveis">Los 5 niveles</a>
     <a class="sec" href="../index.html#indice">Todas las técnicas</a>
     <a class="sec" href="../../../pdf/cc50dicas-es.pdf">PDF</a>
     <span class="lang"><a href="../../t/49-testes-de-regressao.html">PT</a><a href="../../en/t/49-testes-de-regressao.html">EN</a><a class=on href="../../es/t/49-testes-de-regressao.html">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="tema" title="tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/cc50dicas" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-cc50dicas" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 <main style="--c:#FB7185"><div class="wrap narrow">
@@ -139,13 +140,13 @@ body.light pre{background:#0e0e14;color:#d6d6e0}
 <div class="bloco"><h2><span class="i">02</span>Resumen rápido</h2><p class="resumo-cap">Guarda un conjunto fijo de tareas con el resultado esperado y vuelve a ejecutarlo siempre que cambies modelo, prompt, skill o configuración. Descubres si algo empeoró antes de usarlo en el trabajo real.</p></div><div class="bloco"><h2><span class="i">03</span>Qué problema resuelve</h2><p>Actualizas una skill y solo semanas después notas que dejó de hacer algo que hacía.</p></div><div class="bloco"><h2><span class="i">04</span>Cómo funciona</h2><p>Cada caso es una solicitud más una verificación automática (una prueba, un comando, un campo del JSON). Con claude -p y salida estructurada, un script ejecuta los casos y compara con la referencia. El cambio solo entra si la tasa de aciertos no baja.</p></div><div class="bloco"><h2><span class="i">05</span>Cómo usarla</h2><ol class="passos"><li>Elige de 5 a 20 tareas reales con respuesta verificable.</li><li>Escribe la verificación de cada una.</li><li>Ejecuta antes y después de cada cambio.</li><li>Guarda el historial de las notas.</li></ol><div class="cod"><div class="rot"><span>Un caso (casos/01.sh)</span><button type="button" data-ok="copiado">copiar</button></div><pre><code>r=$(claude -p &quot;Quantos arquivos .py existem?&quot; --output-format json \
   --json-schema &#x27;{&quot;type&quot;:&quot;object&quot;,&quot;properties&quot;:{&quot;n&quot;:{&quot;type&quot;:&quot;integer&quot;}},&quot;required&quot;:[&quot;n&quot;]}&#x27; \
   | jq &#x27;.structured_output.n&#x27;)
-[ &quot;$r&quot; = &quot;1&quot; ] &amp;&amp; echo PASSOU || echo FALHOU</code></pre></div></div><div class="bloco"><h2><span class="i">06</span>Ejemplo práctico</h2><p>Al cambiar de modelo, 18 de 20 casos pasan; los 2 que fallan muestran exactamente qué ajustar en el prompt.</p></div><div class="bloco"><h2><span class="i">07</span>Antes y después</h2><div class="ad"><div class="card"><h3>Antes</h3><p>Empeoramiento descubierto tarde, en el uso real.</p></div><div class="card dep"><h3>Después</h3><p>Cambios con prueba de que no rompieron nada.</p></div></div></div><div class="bloco"><h2><span class="i">08</span>Beneficios</h2><ul class="lst"><li>Actualizar modelo y skills con seguridad.</li></ul></div><div class="bloco"><h2><span class="i">09</span>Riesgos y límites</h2><ul class="lst"><li>Las respuestas varían entre ejecuciones; ejecuta cada caso más de una vez en los puntos críticos.</li><li>Cada ronda consume uso.</li></ul></div><div class="bloco"><h2><span class="i">10</span>Compatibilidad</h2><p>Práctica de ingeniería; usa claude -p y salida estructurada.</p><p class="mut">práctica de ingeniería · estable</p></div><div class="bloco"><h2><span class="i">11</span>Resultado de la prueba</h2><p><span class="bd documentado">documentado</span> La suite de regresión en sí no se ejecutó aquí. El caso del ejemplo usa el mismo mecanismo de la prueba real de salida estructurada (evidencias/43-structured-output.json).</p><p><a href="https://github.com/inematds/cc50dicas/blob/main/evidencias/43-structured-output.json" target="_blank" rel="noopener">Ver la evidencia: 43-structured-output.json</a></p></div><div class="bloco"><h2><span class="i">12</span>Referencias</h2><ul class="lst"><li><a href="https://code.claude.com/docs/en/headless" target="_blank" rel="noopener">Run Claude Code programmatically</a></li></ul></div>
-<p class="fim">El manual es gratis en inema.club, directo en internet. ¿Cuál vas a aplicar primero? <a href="https://inema.club">inema.club</a> · Actualizado el 05/12/2026</p>
+[ &quot;$r&quot; = &quot;1&quot; ] &amp;&amp; echo PASSOU || echo FALHOU</code></pre></div></div><div class="bloco"><h2><span class="i">06</span>Ejemplo práctico</h2><p>Al cambiar de modelo, 18 de 20 casos pasan; los 2 que fallan muestran exactamente qué ajustar en el prompt.</p></div><div class="bloco"><h2><span class="i">07</span>Antes y después</h2><div class="ad"><div class="card"><h3>Antes</h3><p>Empeoramiento descubierto tarde, en el uso real.</p></div><div class="card dep"><h3>Después</h3><p>Cambios con prueba de que no rompieron nada.</p></div></div></div><div class="bloco"><h2><span class="i">08</span>Beneficios</h2><ul class="lst"><li>Actualizar modelo y skills con seguridad.</li></ul></div><div class="bloco"><h2><span class="i">09</span>Riesgos y límites</h2><ul class="lst"><li>Las respuestas varían entre ejecuciones; ejecuta cada caso más de una vez en los puntos críticos.</li><li>Cada ronda consume uso.</li></ul></div><div class="bloco"><h2><span class="i">10</span>Compatibilidad</h2><p>Práctica de ingeniería; usa claude -p y salida estructurada.</p><p class="mut">práctica de ingeniería · estable</p></div><div class="bloco"><h2><span class="i">11</span>Resultado de la prueba</h2><p><span class="bd documentado">documentado</span> La suite de regresión en sí no se ejecutó aquí. El caso del ejemplo usa el mismo mecanismo de la prueba real de salida estructurada (evidencias/43-structured-output.json).</p><p><a href="https://github.com/linnoff88-dev/arckhe-cc50dicas/blob/main/evidencias/43-structured-output.json" target="_blank" rel="noopener">Ver la evidencia: 43-structured-output.json</a></p></div><div class="bloco"><h2><span class="i">12</span>Referencias</h2><ul class="lst"><li><a href="https://code.claude.com/docs/en/headless" target="_blank" rel="noopener">Run Claude Code programmatically</a></li></ul></div>
+<p class="fim">El manual es gratis en arckhe, directo en internet. ¿Cuál vas a aplicar primero? <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">arckhe</a> · Actualizado el 05/12/2026</p>
 <div class="pn">
 <a class="btn ghost" href="48-sandbox.html">← 48 Sandbox, aislamiento de seguridad</a>
 <a class="btn" href="50-humano-no-circuito.html">50 Autonomía supervisada →</a>
 </div></div></main>
-<footer><div class="wrap"><p>cc50dicas · <a href="https://github.com/inematds/cc50dicas">inematds/cc50dicas</a> · <a href="https://inema.club">INEMA.CLUB</a></p></div></footer>
+<footer><div class="wrap"><p>cc50dicas · <a href="https://github.com/linnoff88-dev/arckhe-cc50dicas">linnoff88-dev/cc50dicas</a> · <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">ARCKHÉ AI</a></p></div></footer>
 <script>(function(){var K='cc50dicas-theme',b=document.body,t=document.getElementById('themeToggle');if(!t)return;
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️'}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark')})})();

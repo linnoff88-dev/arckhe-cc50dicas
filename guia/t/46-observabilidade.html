@@ -1,23 +1,24 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>46 · Observabilidade — Claude Code | cc50dicas</title>
 <meta name="description" content="Meça consumo, duração, erros e ferramentas usadas. Sem medição, você não sabe o que melhorar nem quanto custa.">
-<link rel="canonical" href="https://inematds.github.io/cc50dicas/guia/t/46-observabilidade.html">
-<link rel="alternate" hreflang="pt" href="https://inematds.github.io/cc50dicas/guia/t/46-observabilidade.html">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/cc50dicas/guia/en/t/46-observabilidade.html">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/cc50dicas/guia/es/t/46-observabilidade.html">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/46-observabilidade.html">
+<link rel="alternate" hreflang="pt" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/46-observabilidade.html">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/en/t/46-observabilidade.html">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/es/t/46-observabilidade.html">
 <meta property="og:title" content="46 · Observabilidade — Claude Code | cc50dicas">
 <meta property="og:description" content="Meça consumo, duração, erros e ferramentas usadas. Sem medição, você não sabe o que melhorar nem quanto custa.">
-<meta property="og:image" content="https://inematds.github.io/cc50dicas/guia/assets/banner.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/assets/banner.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--amb2:#fde68a;--sky:#38bdf8;--pro:#cbd5e1;color-scheme:dark}
-body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#a16207;--amb2:#854d0e;--sky:#0369a1;--pro:#b45309;color-scheme:light}
+:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;color-scheme:dark}
+body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;color-scheme:light}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
@@ -32,7 +33,7 @@ body.light nav{background:rgba(246,247,249,.86)}
 nav .wrap{display:flex;align-items:center;gap:18px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
 nav .sep{color:var(--mut);opacity:.45}
-nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .clubpro{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:16px;font-size:.92rem}
@@ -40,7 +41,7 @@ nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
 .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px}.lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
 .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;font-size:1.05rem}
-.btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+.btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
 body.light .btn{color:#fff}
 .btn:hover{text-decoration:none;filter:brightness(1.05)}
 .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
@@ -123,14 +124,14 @@ body.light pre{background:#0e0e14;color:#d6d6e0}
 <nav><div class="wrap">
   <a class="brand" href="../index.html">⚡ cc50dicas</a>
   <span class="sep">|</span>
-  <span class="clubpro"><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
+  <span class="clubpro"><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-cc50dicas" target="_blank" rel="noopener">ARCKHÉ AI</a></span>
   <div class="links">
     <a class="sec" href="../index.html#niveis">Os 5 níveis</a>
     <a class="sec" href="../index.html#indice">Todas as técnicas</a>
     <a class="sec" href="../../pdf/cc50dicas-pt.pdf">PDF</a>
     <span class="lang"><a class=on href="../t/46-observabilidade.html">PT</a><a href="../en/t/46-observabilidade.html">EN</a><a href="../es/t/46-observabilidade.html">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="tema" title="tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/cc50dicas" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-cc50dicas" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 <main style="--c:#FB7185"><div class="wrap narrow">
@@ -138,13 +139,13 @@ body.light pre{background:#0e0e14;color:#d6d6e0}
 <h1><span class="nn">46</span> Observabilidade</h1><div class="en">Observability</div><div class="badges"><span class="bd">avançado</span><span class="bd">recurso nativo</span><span class="bd testado">testado</span></div></div>
 <div class="bloco"><h2><span class="i">02</span>Resumo rápido</h2><p class="resumo-cap">Meça consumo, duração, erros e ferramentas usadas. Sem medição, você não sabe o que melhorar nem quanto custa.</p></div><div class="bloco"><h2><span class="i">03</span>Qual problema resolve</h2><p>A conta do mês veio alta e ninguém sabe qual rotina gastou.</p></div><div class="bloco"><h2><span class="i">04</span>Como funciona</h2><p>O Claude Code exporta métricas, eventos e, opcionalmente, rastros por OpenTelemetry, ligados por variáveis de ambiente. Na sessão, /usage mostra custo, limites e estatísticas, e /context mostra o uso do contexto. Em claude -p, a saída JSON traz total_cost_usd por execução.</p></div><div class="bloco"><h2><span class="i">05</span>Como usar</h2><ol class="passos"><li>Para uso pessoal, comece com /usage e o custo do JSON nas rotinas.</li><li>Para time, ligue a telemetria e mande para seu coletor.</li><li>Crie alertas para custo e erro fora do normal.</li></ol><div class="cod"><div class="rot"><span>Ligar telemetria</span><button type="button" data-ok="copiado">copiar</button></div><pre><code>export CLAUDE_CODE_ENABLE_TELEMETRY=1
 export OTEL_METRICS_EXPORTER=otlp
-export OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:4317</code></pre></div><div class="cod"><div class="rot"><span>Custo de uma rotina</span><button type="button" data-ok="copiado">copiar</button></div><pre><code>claude -p &quot;...&quot; --output-format json | jq &#x27;.total_cost_usd&#x27;</code></pre></div></div><div class="bloco"><h2><span class="i">06</span>Exemplo prático</h2><p>No teste de saída estruturada desta produção, o JSON trouxe total_cost_usd e num_turns da execução, prontos para um registro.</p></div><div class="bloco"><h2><span class="i">07</span>Antes e depois</h2><div class="ad"><div class="card"><h3>Antes</h3><p>Gasto e falhas invisíveis.</p></div><div class="card dep"><h3>Depois</h3><p>Números para decidir.</p></div></div></div><div class="bloco"><h2><span class="i">08</span>Benefícios</h2><ul class="lst"><li>Controle de custo e detecção de problema.</li></ul></div><div class="bloco"><h2><span class="i">09</span>Riscos e limitações</h2><ul class="lst"><li>Telemetria pode carregar conteúdo sensível conforme a configuração; revise o que é exportado.</li></ul></div><div class="bloco"><h2><span class="i">10</span>Compatibilidade</h2><p>OpenTelemetry nas versões atuais.</p><p class="mut">recurso nativo · estável</p></div><div class="bloco"><h2><span class="i">11</span>Resultado do teste</h2><p><span class="bd testado">testado</span> total_cost_usd e num_turns lidos do JSON real em 05/12/2026 (evidencias/43-structured-output.json); telemetria OTel documentada, não ligada aqui.</p><p><a href="https://github.com/inematds/cc50dicas/blob/main/evidencias/43-structured-output.json" target="_blank" rel="noopener">Ver a evidência: 43-structured-output.json</a></p></div><div class="bloco"><h2><span class="i">12</span>Referências</h2><ul class="lst"><li><a href="https://code.claude.com/docs/en/monitoring-usage" target="_blank" rel="noopener">Monitoring (OpenTelemetry)</a></li><li><a href="https://code.claude.com/docs/en/costs" target="_blank" rel="noopener">Manage costs effectively</a></li></ul></div>
-<p class="fim">O manual é grátis no inema.club, direto na internet. Qual dessas você vai aplicar primeiro? <a href="https://inema.club">inema.club</a> · Atualizado em 05/12/2026</p>
+export OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:4317</code></pre></div><div class="cod"><div class="rot"><span>Custo de uma rotina</span><button type="button" data-ok="copiado">copiar</button></div><pre><code>claude -p &quot;...&quot; --output-format json | jq &#x27;.total_cost_usd&#x27;</code></pre></div></div><div class="bloco"><h2><span class="i">06</span>Exemplo prático</h2><p>No teste de saída estruturada desta produção, o JSON trouxe total_cost_usd e num_turns da execução, prontos para um registro.</p></div><div class="bloco"><h2><span class="i">07</span>Antes e depois</h2><div class="ad"><div class="card"><h3>Antes</h3><p>Gasto e falhas invisíveis.</p></div><div class="card dep"><h3>Depois</h3><p>Números para decidir.</p></div></div></div><div class="bloco"><h2><span class="i">08</span>Benefícios</h2><ul class="lst"><li>Controle de custo e detecção de problema.</li></ul></div><div class="bloco"><h2><span class="i">09</span>Riscos e limitações</h2><ul class="lst"><li>Telemetria pode carregar conteúdo sensível conforme a configuração; revise o que é exportado.</li></ul></div><div class="bloco"><h2><span class="i">10</span>Compatibilidade</h2><p>OpenTelemetry nas versões atuais.</p><p class="mut">recurso nativo · estável</p></div><div class="bloco"><h2><span class="i">11</span>Resultado do teste</h2><p><span class="bd testado">testado</span> total_cost_usd e num_turns lidos do JSON real em 05/12/2026 (evidencias/43-structured-output.json); telemetria OTel documentada, não ligada aqui.</p><p><a href="https://github.com/linnoff88-dev/arckhe-cc50dicas/blob/main/evidencias/43-structured-output.json" target="_blank" rel="noopener">Ver a evidência: 43-structured-output.json</a></p></div><div class="bloco"><h2><span class="i">12</span>Referências</h2><ul class="lst"><li><a href="https://code.claude.com/docs/en/monitoring-usage" target="_blank" rel="noopener">Monitoring (OpenTelemetry)</a></li><li><a href="https://code.claude.com/docs/en/costs" target="_blank" rel="noopener">Manage costs effectively</a></li></ul></div>
+<p class="fim">O manual é grátis no arckhe, direto na internet. Qual dessas você vai aplicar primeiro? <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">arckhe</a> · Atualizado em 05/12/2026</p>
 <div class="pn">
 <a class="btn ghost" href="45-contexto-sob-demanda.html">← 45 Contexto sob demanda</a>
 <a class="btn" href="47-retentativa-inteligente.html">47 Retentativa inteligente →</a>
 </div></div></main>
-<footer><div class="wrap"><p>cc50dicas · <a href="https://github.com/inematds/cc50dicas">inematds/cc50dicas</a> · <a href="https://inema.club">INEMA.CLUB</a></p></div></footer>
+<footer><div class="wrap"><p>cc50dicas · <a href="https://github.com/linnoff88-dev/arckhe-cc50dicas">linnoff88-dev/cc50dicas</a> · <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">ARCKHÉ AI</a></p></div></footer>
 <script>(function(){var K='cc50dicas-theme',b=document.body,t=document.getElementById('themeToggle');if(!t)return;
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️'}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark')})})();

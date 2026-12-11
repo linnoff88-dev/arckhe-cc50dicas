@@ -1,6 +1,6 @@
 {
  "titulo": "Seu modelo mais caro está fazendo trabalho de estagiário #ClaudeCode",
- "descricao": "Coloque o modelo mais capaz só para orquestrar: planejar, distribuir tarefas para subagentes de modelos mais baratos, interpretar e verificar o que eles trazem. Ele não executa nada.\n\nTécnica 38: O modelo mais forte como gerente (The model as manager).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/38-modelo-gerente.html\n\nBase: documentação oficial da Anthropic\n- Create custom subagents: https://code.claude.com/docs/en/sub-agents\n- Prompting Claude Fable 5.2 — subagents: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/38-modelo-gerente.html"
+ "descricao": "Coloque o modelo mais capaz só para orquestrar: planejar, distribuir tarefas para subagentes de modelos mais baratos, interpretar e verificar o que eles trazem. Ele não executa nada.\n\nTécnica 38: O modelo mais forte como gerente (The model as manager).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/38-modelo-gerente.html\n\nBase: documentação oficial da Anthropic\n- Create custom subagents: https://code.claude.com/docs/en/sub-agents\n- Prompting Claude Fable 5.2 — subagents: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/38-modelo-gerente.html"
 }

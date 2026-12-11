@@ -1,6 +1,6 @@
 {
  "titulo": "O melhor professor de Claude Code é o próprio Claude Code #ClaudeCode",
- "descricao": "O Claude Code conhece a própria documentação. Quando um recurso parecer confuso, pergunte a ele e peça para configurar para você.\n\nTécnica 11: Pergunte ao Claude Code como ele funciona (Ask it how it works).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/11-pergunte-como-funciona.html\n\nBase: documentação oficial da Anthropic\n- Create custom subagents — built-in subagents: https://code.claude.com/docs/en/sub-agents\n- Documentation index (llms.txt): https://code.claude.com/docs/llms.txt\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/11-pergunte-como-funciona.html"
+ "descricao": "O Claude Code conhece a própria documentação. Quando um recurso parecer confuso, pergunte a ele e peça para configurar para você.\n\nTécnica 11: Pergunte ao Claude Code como ele funciona (Ask it how it works).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/11-pergunte-como-funciona.html\n\nBase: documentação oficial da Anthropic\n- Create custom subagents — built-in subagents: https://code.claude.com/docs/en/sub-agents\n- Documentation index (llms.txt): https://code.claude.com/docs/llms.txt\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/11-pergunte-como-funciona.html"
 }

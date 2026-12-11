@@ -1,6 +1,6 @@
 {
  "titulo": "Você deixa o mesmo Claude que escreveu o código revisar o próprio código? Ele tende… #ClaudeCode",
- "descricao": "Quem escreveu não revisa. /code-review analisa suas mudanças procurando bugs, sem o viés da conversa em que o código nasceu. Para uma segunda opinião, use também outro modelo ou outra ferramenta.\n\nTécnica 22: Revisão independente de código (/code-review and a second opinion).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/22-code-review.html\n\nBase: documentação oficial da Anthropic\n- Review locally with /code-review: https://code.claude.com/docs/en/code-review-local\n- Find bugs with ultrareview: https://code.claude.com/docs/en/ultrareview\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/22-code-review.html"
+ "descricao": "Quem escreveu não revisa. /code-review analisa suas mudanças procurando bugs, sem o viés da conversa em que o código nasceu. Para uma segunda opinião, use também outro modelo ou outra ferramenta.\n\nTécnica 22: Revisão independente de código (/code-review and a second opinion).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/22-code-review.html\n\nBase: documentação oficial da Anthropic\n- Review locally with /code-review: https://code.claude.com/docs/en/code-review-local\n- Find bugs with ultrareview: https://code.claude.com/docs/en/ultrareview\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/22-code-review.html"
 }

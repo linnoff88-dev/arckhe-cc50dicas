@@ -1,6 +1,6 @@
 {
  "titulo": "Você pergunta se o seu app é seguro e o Claude diz que sim. Isso não prova nada #ClaudeCode",
- "descricao": "Em vez de perguntar se o app é seguro, peça para o Claude tentar quebrá-lo, em ambiente de teste seu: usuários de teste diferentes tentando acessar dados uns dos outros, com prova de cada falha.\n\nTécnica 25: Tente invadir (no seu ambiente) (Try to break in).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/25-tente-invadir.html\n\nBase: documentação oficial da Anthropic\n- Commands — /security-review: https://code.claude.com/docs/en/commands\n- Security: https://code.claude.com/docs/en/security\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/25-tente-invadir.html"
+ "descricao": "Em vez de perguntar se o app é seguro, peça para o Claude tentar quebrá-lo, em ambiente de teste seu: usuários de teste diferentes tentando acessar dados uns dos outros, com prova de cada falha.\n\nTécnica 25: Tente invadir (no seu ambiente) (Try to break in).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/25-tente-invadir.html\n\nBase: documentação oficial da Anthropic\n- Commands — /security-review: https://code.claude.com/docs/en/commands\n- Security: https://code.claude.com/docs/en/security\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/25-tente-invadir.html"
 }

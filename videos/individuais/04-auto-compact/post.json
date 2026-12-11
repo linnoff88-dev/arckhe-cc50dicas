@@ -1,6 +1,6 @@
 {
  "titulo": "Muita gente ainda acha que o Claude Code só compacta perto de um milhão de tokens.… #ClaudeCode",
- "descricao": "A compactação resume a conversa quando ela enche. Você escolhe em que tamanho isso acontece. Nos modelos atuais de 1 milhão de tokens, o padrão \"auto\" já compacta perto de 400 mil.\n\nTécnica 04: Janela de compactação automática (Auto-compact window).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/04-auto-compact.html\n\nBase: documentação oficial da Anthropic\n- Model configuration — auto-compact window: https://code.claude.com/docs/en/model-config\n- Commands — /autocompact: https://code.claude.com/docs/en/commands\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/04-auto-compact.html"
+ "descricao": "A compactação resume a conversa quando ela enche. Você escolhe em que tamanho isso acontece. Nos modelos atuais de 1 milhão de tokens, o padrão \"auto\" já compacta perto de 400 mil.\n\nTécnica 04: Janela de compactação automática (Auto-compact window).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/04-auto-compact.html\n\nBase: documentação oficial da Anthropic\n- Model configuration — auto-compact window: https://code.claude.com/docs/en/model-config\n- Commands — /autocompact: https://code.claude.com/docs/en/commands\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/04-auto-compact.html"
 }

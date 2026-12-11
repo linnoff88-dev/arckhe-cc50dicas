@@ -2,7 +2,7 @@
 
 Nível 3 — Gerencie como um funcionário · intermediário · recurso nativo · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/22-code-review.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/22-code-review.html
 
 ## Resumo rápido
 Quem escreveu não revisa. /code-review analisa suas mudanças procurando bugs, sem o viés da conversa em que o código nasceu. Para uma segunda opinião, use também outro modelo ou outra ferramenta.

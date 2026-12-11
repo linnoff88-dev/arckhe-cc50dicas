@@ -1,6 +1,6 @@
 {
  "titulo": "O Claude Code pode trabalhar enquanto você dorme, sem ninguém apertar enter #ClaudeCode",
- "descricao": "claude -p roda o Claude Code sem a tela interativa: num script, num agendador ou num pipeline. Você manda a tarefa, ele executa e devolve o resultado.\n\nTécnica 42: Modo sem interface (Headless mode).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/42-headless.html\n\nBase: documentação oficial da Anthropic\n- Run Claude Code programmatically: https://code.claude.com/docs/en/headless\n- CLI reference: https://code.claude.com/docs/en/cli-reference\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/42-headless.html"
+ "descricao": "claude -p roda o Claude Code sem a tela interativa: num script, num agendador ou num pipeline. Você manda a tarefa, ele executa e devolve o resultado.\n\nTécnica 42: Modo sem interface (Headless mode).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/42-headless.html\n\nBase: documentação oficial da Anthropic\n- Run Claude Code programmatically: https://code.claude.com/docs/en/headless\n- CLI reference: https://code.claude.com/docs/en/cli-reference\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/42-headless.html"
 }

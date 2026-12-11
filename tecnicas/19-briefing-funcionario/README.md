@@ -2,7 +2,7 @@
 
 Nível 3 — Gerencie como um funcionário · básico · técnica de prompt · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/19-briefing-funcionario.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/19-briefing-funcionario.html
 
 ## Resumo rápido
 Dê ao Claude o que você daria a alguém no primeiro dia: a intenção, como é um bom resultado e exemplos, inclusive os ruins.

@@ -1,6 +1,6 @@
 {
  "titulo": "Por que a primeira resposta depois do almoço demora tanto? #ClaudeCode",
- "descricao": "Cada mensagem reenvia a conversa inteira; o cache é o que torna isso barato. Ele expira depois de um tempo parado, e a volta custa caro. Saber disso muda como você pausa e troca de modelo.\n\nTécnica 31: Cache de prompt (Prompt cache).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/31-cache-de-prompt.html\n\nBase: documentação oficial da Anthropic\n- How Claude Code uses prompt caching: https://code.claude.com/docs/en/prompt-caching\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/31-cache-de-prompt.html"
+ "descricao": "Cada mensagem reenvia a conversa inteira; o cache é o que torna isso barato. Ele expira depois de um tempo parado, e a volta custa caro. Saber disso muda como você pausa e troca de modelo.\n\nTécnica 31: Cache de prompt (Prompt cache).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/31-cache-de-prompt.html\n\nBase: documentação oficial da Anthropic\n- How Claude Code uses prompt caching: https://code.claude.com/docs/en/prompt-caching\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/31-cache-de-prompt.html"
 }

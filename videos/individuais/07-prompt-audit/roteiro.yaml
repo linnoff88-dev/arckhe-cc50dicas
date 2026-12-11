@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -69,7 +69,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">07</span><h1 style="margin-top:70px;font-size:99px">Plantei quatro erros num <span class="y">CLAUDE.md</span> e um <span class="y">comando</span> do Claude Code achou os quatro.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Auditoria das instruções</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">07</span><h1 style="margin-top:70px;font-size:99px">Plantei quatro erros num <span class="y">CLAUDE.md</span> e um <span class="y">comando</span> do Claude Code achou os quatro.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Auditoria das instruções</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: O comando é barra doctor prompt audit. Ele lê suas instruções, skills e agentes e aponta o
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
@@ -115,7 +115,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Auditoria das instruções</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">/doctor prompt-audit</div><span class="chip">RECURSO NATIVO</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Auditoria das instruções</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">/doctor prompt-audit</div><span class="chip">RECURSO NATIVO</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: que foi escrito para modelo antigo, o que cita arquivo que não existe e o que se contradiz.
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
@@ -164,7 +164,7 @@ cenas:
     </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;top:250px;font-family:Sora;font-weight:800;font-size:40px;letter-spacing:4px;color:#9a9aa6">AUDITAR TUDO</div><div style="position:absolute;left:60px;right:60px;top:330px;display:flex;flex-direction:column;gap:40px"><div class="term" style="position:static"><div class="bar"><i></i><i></i><i></i><span>claude code</span></div><pre><span class="p">›</span> <span style="white-space:nowrap">/doctor</span> <span style="white-space:nowrap">prompt-audit</span>
 
 
-    <span class="p">›</span> <span style="white-space:nowrap">/doctor</span> <span style="white-space:nowrap">prompt-audit</span> <span style="white-space:nowrap">.claude/skills/deploy</span></pre></div><div class="term" style="position:static;border-color:#4ade80"><div class="bar"><span style="color:#4ade80;margin:0">resultado real</span></div><pre style="color:#4ade80;font-size:36px">4 achados · diff proposto (não aplicado)</pre></div><div class="selo" style="position:static;color:#4ade80;border-color:#4ade80;align-self:flex-start">TESTADO NO CLAUDE CODE 2.1.337</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    <span class="p">›</span> <span style="white-space:nowrap">/doctor</span> <span style="white-space:nowrap">prompt-audit</span> <span style="white-space:nowrap">.claude/skills/deploy</span></pre></div><div class="term" style="position:static;border-color:#4ade80"><div class="bar"><span style="color:#4ade80;margin:0">resultado real</span></div><pre style="color:#4ade80;font-size:36px">4 achados · diff proposto (não aplicado)</pre></div><div class="selo" style="position:static;color:#4ade80;border-color:#4ade80;align-self:flex-start">TESTADO NO CLAUDE CODE 2.1.337</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: E entrega o diff da correção, sem mudar nada até você mandar. Roda uma vez por mês.
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
@@ -210,8 +210,8 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Instruções velhas pesando em toda sessão.</p></div><div class="box" style="top:840px;border-color:#FACC15"><div class="r" style="color:#FACC15">DEPOIS</div><p>Arquivo enxuto, atual e sem contradição.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Instruções velhas pesando em toda sessão.</p></div><div class="box" style="top:840px;border-color:#FACC15"><div class="r" style="color:#FACC15">DEPOIS</div><p>Arquivo enxuto, atual e sem contradição.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#FACC15"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -256,4 +256,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'
+    </style><div class="topo"><span>NÍVEL 1 · CONFIGURE DIREITO</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'

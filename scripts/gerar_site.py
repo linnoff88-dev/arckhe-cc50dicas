@@ -17,8 +17,8 @@ import re
 import yaml
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
-REPO = "https://github.com/inematds/cc50dicas"
-SITE = "https://inematds.github.io/cc50dicas/guia/"
+REPO = "https://github.com/linnoff88-dev/arckhe-cc50dicas"
+SITE = "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/"
 ATUALIZADO = "05/12/2026"
 ATUALIZADO_ISO = "2026-12-05"
 VERSAO_CC = "2.1.337"
@@ -52,7 +52,7 @@ UI = {
   "teste": {"testado": "testado", "usado": "usado", "documentado": "documentado"},
   "copiar": "copiar", "copiado": "copiado", "antes": "Antes", "depois": "Depois", "atencao": "Atenção",
   "evidencia": "Ver a evidência", "voltar": "Todas as técnicas", "anterior": "Anterior", "proxima": "Próxima",
-  "nivel": "Nível", "tec": "Técnica", "fim": "O manual é grátis no inema.club, direto na internet. Qual dessas você vai aplicar primeiro?",
+  "nivel": "Nível", "tec": "Técnica", "fim": "O manual é grátis no arckhe, direto na internet. Qual dessas você vai aplicar primeiro?",
   "imprimir_t": "Claude Code: manual completo em 5 níveis",
  },
  "en": {
@@ -82,7 +82,7 @@ UI = {
   "teste": {"testado": "tested", "usado": "used", "documentado": "documented"},
   "copiar": "copy", "copiado": "copied", "antes": "Before", "depois": "After", "atencao": "Heads-up",
   "evidencia": "See the evidence", "voltar": "All techniques", "anterior": "Previous", "proxima": "Next",
-  "nivel": "Level", "tec": "Technique", "fim": "The manual is free at inema.club, right on the web. Which one will you apply first?",
+  "nivel": "Level", "tec": "Technique", "fim": "The manual is free at arckhe, right on the web. Which one will you apply first?",
   "imprimir_t": "Claude Code: the complete 5-level manual",
  },
  "es": {
@@ -112,7 +112,7 @@ UI = {
   "teste": {"testado": "probado", "usado": "usado", "documentado": "documentado"},
   "copiar": "copiar", "copiado": "copiado", "antes": "Antes", "depois": "Después", "atencao": "Atención",
   "evidencia": "Ver la evidencia", "voltar": "Todas las técnicas", "anterior": "Anterior", "proxima": "Siguiente",
-  "nivel": "Nivel", "tec": "Técnica", "fim": "El manual es gratis en inema.club, directo en internet. ¿Cuál vas a aplicar primero?",
+  "nivel": "Nivel", "tec": "Técnica", "fim": "El manual es gratis en arckhe, directo en internet. ¿Cuál vas a aplicar primero?",
   "imprimir_t": "Claude Code: manual completo en 5 niveles",
  },
 }
@@ -134,7 +134,7 @@ body.light nav{background:rgba(246,247,249,.86)}
 nav .wrap{display:flex;align-items:center;gap:18px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
 nav .sep{color:var(--mut);opacity:.45}
-nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .clubpro{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:16px;font-size:.92rem}
@@ -281,7 +281,7 @@ def nav(L, prefixo, lang, ancora_niveis):
     return f"""<nav><div class="wrap">
   <a class="brand" href="{raiz_guia}{langs[lang][1]}index.html">⚡ cc50dicas</a>
   <span class="sep">|</span>
-  <span class="clubpro"><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
+  <span class="clubpro"><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-cc50dicas" target="_blank" rel="noopener">ARCKHÉ AI</a></span>
   <div class="links">
     <a class="sec" href="{ancora_niveis}#niveis">{e(ui['niveis_t'])}</a>
     <a class="sec" href="{ancora_niveis}#indice">{e(ui['indice_t'])}</a>
@@ -385,7 +385,7 @@ def gerar_capitulos(lang, niveis, dest):
                   f'<div class="cap-hero"><div class="crumb"><a href="../index.html#indice">{e(ui["voltar"])}</a> · {e(ui["nivel"])} {t["_nivel"]} — {e(tit_nv[t["_nivel"]])}</div>',
                   f'<h1><span class="nn">{t["n"]:02d}</span> {e(t["pt"])}</h1><div class="en">{e(t["en"])}</div>{badges(t, ui)}</div>',
                   corpo_tecnica(t, ui, tit_nv[t["_nivel"]]),
-                  f'<p class="fim">{e(ui["fim"])} <a href="https://inema.club">inema.club</a> · {e(ui["atualizado"])} {ATUALIZADO}</p>',
+                  f'<p class="fim">{e(ui["fim"])} <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">arckhe</a> · {e(ui["atualizado"])} {ATUALIZADO}</p>',
                   '<div class="pn">']
         if i > 0:
             a = todas[i - 1]
@@ -396,7 +396,7 @@ def gerar_capitulos(lang, niveis, dest):
             p = todas[i + 1]
             partes.append(f'<a class="btn" href="{nome_arq(p)}">{p["n"]:02d} {e(p["pt"])} →</a>')
         partes.append("</div></div></main>")
-        partes.append(f'<footer><div class="wrap"><p>cc50dicas · <a href="{REPO}">inematds/cc50dicas</a> · <a href="https://inema.club">INEMA.CLUB</a></p></div></footer>')
+        partes.append(f'<footer><div class="wrap"><p>cc50dicas · <a href="{REPO}">linnoff88-dev/cc50dicas</a> · <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">ARCKHÉ AI</a></p></div></footer>')
         partes.append(f"<script>{JS_TEMA}</script></body></html>")
         (dest / "t" / arq).write_text("\n".join(partes), encoding="utf-8")
 
@@ -449,7 +449,7 @@ def gerar_index(lang, niveis, dest):
 <section id="fontes"><div class="wrap"><h2>{e(ui['fontes_t'])}</h2><p class="sub">{e(ui['fontes_s'])}</p><ul class="lst">{fontes}</ul>
 <p style="margin-top:1.4em"><a class="btn" href="{pdf}">{e(ui['pdf'])}</a></p><p class="mut">{e(ui['atualizado'])} {ATUALIZADO} · Claude Code {VERSAO_CC}</p></div></section>""",
              f'<footer><div class="wrap"><div class="pill">Claude Code</div><div class="pill">PT · EN · ES</div><div class="pill">PDF</div>'
-             f'<p style="margin-top:18px">cc50dicas · <a href="{REPO}">inematds/cc50dicas</a> · <a href="https://inema.club">INEMA.CLUB</a></p></div></footer>',
+             f'<p style="margin-top:18px">cc50dicas · <a href="{REPO}">linnoff88-dev/cc50dicas</a> · <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">ARCKHÉ AI</a></p></div></footer>',
              f"<script>{JS_TEMA}{JS_BUSCA}</script></body></html>"]
     (dest / "index.html").write_text("\n".join(html_), encoding="utf-8")
 
@@ -463,7 +463,7 @@ def gerar_impressao(lang, niveis, dest):
         partes.append(f'<div class="cap" style="--c:{nv["cor"]}"><div class="cap-hero"><span class="chip" style="color:{nv["cor"]}">{e(ui["nivel"])} {nv["nivel"]}</span><h1>{e(nv["titulo"])}</h1><p>{e(nv["ideia"])}</p></div></div>')
         for t in nv["tecnicas"]:
             partes.append(f'<div class="cap" style="--c:{t["_cor"]}"><div class="cap-hero"><h1><span class="nn">{t["n"]:02d}</span> {e(t["pt"])}</h1><div class="en">{e(t["en"])}</div>{badges(t, ui)}</div>{corpo_tecnica(t, ui, nv["titulo"], h="h3")}</div>')
-    partes.append(f'<p class="fim">{e(ui["fim"])} inema.club</p></div></main></body></html>')
+    partes.append(f'<p class="fim">{e(ui["fim"])} arckhe</p></div></main></body></html>')
     (dest / "imprimir.html").write_text("\n".join(partes), encoding="utf-8")
 
 

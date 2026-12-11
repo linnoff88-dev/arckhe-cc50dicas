@@ -17,7 +17,7 @@ import sys
 import yaml
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
-SITE = "https://inematds.github.io/cc50dicas/guia/"
+SITE = "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/"
 VERSAO_CC = "2.1.337"
 # Configuração exata usada no teste, quando difere do exemplo da base (a tela da prova tem de bater com o resultado).
 PROVA_CODIGO = {27: (".claude/settings.json do teste", '{\n  "permissions": {\n    "deny": ["Bash(git log *)"]\n  }\n}')}
@@ -61,7 +61,7 @@ ESTILO = """<style>
 </style>"""
 
 
-CORRECOES = {"enema": "inema", "cloud": "Claude", "claud": "Claude", "antropik": "Anthropic", "antropic": "Anthropic", "entropic": "Anthropic", "anthropique": "Anthropic", "antrópico": "Anthropic", "clóvis": "Claude", "cláudio": "Claude", "nino": "deny", "dinai": "deny", "cloudmd": "CLAUDE.md", "claudemd": "CLAUDE.md", "comit": "commit", "chip": "ship"}  # palavra ouvida errada pelo Whisper → grafia certa
+CORRECOES = {"enema": "arckhe", "cloud": "Claude", "claud": "Claude", "antropik": "Anthropic", "antropic": "Anthropic", "entropic": "Anthropic", "anthropique": "Anthropic", "antrópico": "Anthropic", "clóvis": "Claude", "cláudio": "Claude", "nino": "deny", "dinai": "deny", "cloudmd": "CLAUDE.md", "claudemd": "CLAUDE.md", "comit": "commit", "chip": "ship"}  # palavra ouvida errada pelo Whisper → grafia certa
 
 def e(s):
     return html.escape(str(s))
@@ -131,7 +131,7 @@ def term(codigo, max_linhas=9):
 def cenas(t, nv):
     c = nv["cor"]
     topo = f'<div class="topo"><span>NÍVEL {nv["nivel"]} · {e(nv["titulo"].upper())}</span><span class="m">CLAUDE CODE</span></div>'
-    rod = '<div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div>'
+    rod = '<div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div>'
     g = t["short"]["gancho"]
     b, cc, d = em_tres(t["short"]["fala"])
     testado = t["teste"]["estado"] == "testado"
@@ -167,11 +167,11 @@ def cenas(t, nv):
         {"fala": d, "html": f'<section class="card cc" style="--c:{c}"><div class="glow"></div>{ESTILO}{topo}'
             f'<div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>{e(t["antes"])}</p></div>'
             f'<div class="box" style="top:840px;border-color:{c}"><div class="r" style="color:{c}">DEPOIS</div><p>{e(t["depois"])}</p></div>{rod}</section>'},
-        {"fala": "Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.",
+        {"fala": "Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.",
          "html": f'<section class="card cc" style="--c:{c}"><div class="glow"></div>{ESTILO}{topo}'
             f'<div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1>'
             f'<div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div>'
-            f'<div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'},
+            f'<div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'},
     ]
 
 
@@ -204,11 +204,11 @@ def gerar(filtro):
         refs = "\n".join(f"- {r['t']}: {r['u']}" for r in t["refs"])
         desc = (f"{t['resumo']}\n\nTécnica {t['n']:02d}: {t['pt']} ({t['en']}).\n"
                 f"Manual grátis, com o comando pronto para copiar: {url}\n\n"
-                f"Base: documentação oficial da Anthropic\n{refs}\n\n#ClaudeCode #IA #Programação #INEMA")
-        (pasta / "post.json").write_text(json.dumps({"titulo": titulo, "descricao": desc, "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
+                f"Base: documentação oficial da Anthropic\n{refs}\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI")
+        (pasta / "post.json").write_text(json.dumps({"titulo": titulo, "descricao": desc, "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
                                                      "url": url}, ensure_ascii=False, indent=1), encoding="utf-8")
         md = [f"# Short {t['n']:02d} — {t['pt']}", "", f"Título: {titulo}", f"Página: {url}", "", "| Cena | Fala | Tela |", "|---|---|---|"]
-        telas = ["Número + manchete (gancho)", "Nome da técnica", "Terminal com o comando real" + (" + selo TESTADO" if t["teste"]["estado"] == "testado" else ""), "Antes × depois", "Convite + INEMA.CLUB"]
+        telas = ["Número + manchete (gancho)", "Nome da técnica", "Terminal com o comando real" + (" + selo TESTADO" if t["teste"]["estado"] == "testado" else ""), "Antes × depois", "Convite + ARCKHÉ AI"]
         for i, (c, tela) in enumerate(zip(cs, telas), 1):
             md.append(f"| {i} | {c['fala']} | {tela} |")
         (RAIZ / "videos" / "roteiros" / f"{nome}.md").write_text("\n".join(md) + "\n", encoding="utf-8")

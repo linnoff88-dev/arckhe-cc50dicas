@@ -1,6 +1,6 @@
 {
  "titulo": "Seu CLAUDE.md gigante está deixando o Claude mais burro #ClaudeCode",
- "descricao": "O CLAUDE.md entra em toda sessão. Guarde nele só o que o Claude não descobre lendo o código: como testar, armadilhas, decisões que não estão no repositório e o que você já corrigiu duas vezes.\n\nTécnica 08: CLAUDE.md enxuto (Lean CLAUDE.md).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/08-claude-md-enxuto.html\n\nBase: documentação oficial da Anthropic\n- Best practices — Keep CLAUDE.md short: https://code.claude.com/docs/en/best-practices\n- How Claude remembers your project: https://code.claude.com/docs/en/memory\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/08-claude-md-enxuto.html"
+ "descricao": "O CLAUDE.md entra em toda sessão. Guarde nele só o que o Claude não descobre lendo o código: como testar, armadilhas, decisões que não estão no repositório e o que você já corrigiu duas vezes.\n\nTécnica 08: CLAUDE.md enxuto (Lean CLAUDE.md).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/08-claude-md-enxuto.html\n\nBase: documentação oficial da Anthropic\n- Best practices — Keep CLAUDE.md short: https://code.claude.com/docs/en/best-practices\n- How Claude remembers your project: https://code.claude.com/docs/en/memory\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/08-claude-md-enxuto.html"
 }

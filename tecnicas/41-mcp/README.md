@@ -2,7 +2,7 @@
 
 Nível 5 — Engenharia e automação · intermediário · recurso nativo · estável · teste: usado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/41-mcp.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/41-mcp.html
 
 ## Resumo rápido
 O MCP é o padrão aberto que liga o Claude Code a bancos de dados, APIs, navegadores e serviços. Um comando adiciona o servidor e as ferramentas dele aparecem para o Claude.

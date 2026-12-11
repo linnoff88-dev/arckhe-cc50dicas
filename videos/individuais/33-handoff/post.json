@@ -1,6 +1,6 @@
 {
  "titulo": "Limpar a conversa apaga as decisões. Não limpar arrasta todos os erros #ClaudeCode",
- "descricao": "Antes de limpar uma sessão longa, peça um bilhete com o que foi feito, o que foi decidido e o que falta. A sessão nova começa com as conclusões, sem as tentativas falhas.\n\nTécnica 33: Passagem de bastão entre sessões (Session handoff).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/33-handoff.html\n\nBase: documentação oficial da Anthropic\n- Manage sessions: https://code.claude.com/docs/en/sessions\n- Best practices — manage context: https://code.claude.com/docs/en/best-practices\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/33-handoff.html"
+ "descricao": "Antes de limpar uma sessão longa, peça um bilhete com o que foi feito, o que foi decidido e o que falta. A sessão nova começa com as conclusões, sem as tentativas falhas.\n\nTécnica 33: Passagem de bastão entre sessões (Session handoff).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/33-handoff.html\n\nBase: documentação oficial da Anthropic\n- Manage sessions: https://code.claude.com/docs/en/sessions\n- Best practices — manage context: https://code.claude.com/docs/en/best-practices\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/33-handoff.html"
 }

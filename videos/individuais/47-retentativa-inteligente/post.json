@@ -1,6 +1,6 @@
 {
  "titulo": "Sua automação tentou cinquenta vezes um erro que nunca ia dar certo #ClaudeCode",
- "descricao": "Nem toda falha merece nova tentativa. Separe falha temporária (rede, sobrecarga), permanente (credencial errada, arquivo ausente) e repetitiva (mesmo erro de novo), e trate cada uma de um jeito.\n\nTécnica 47: Retentativa inteligente (Smart retry).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/47-retentativa-inteligente.html\n\nBase: documentação oficial da Anthropic\n- Environment variables: https://code.claude.com/docs/en/env-vars\n- Error reference: https://code.claude.com/docs/en/errors\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/47-retentativa-inteligente.html"
+ "descricao": "Nem toda falha merece nova tentativa. Separe falha temporária (rede, sobrecarga), permanente (credencial errada, arquivo ausente) e repetitiva (mesmo erro de novo), e trate cada uma de um jeito.\n\nTécnica 47: Retentativa inteligente (Smart retry).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/47-retentativa-inteligente.html\n\nBase: documentação oficial da Anthropic\n- Environment variables: https://code.claude.com/docs/en/env-vars\n- Error reference: https://code.claude.com/docs/en/errors\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/47-retentativa-inteligente.html"
 }

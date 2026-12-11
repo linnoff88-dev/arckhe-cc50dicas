@@ -1,6 +1,6 @@
 {
  "titulo": "Você virou o estagiário do Claude Code #ClaudeCode",
- "descricao": "Quando o Claude te devolver uma lista de passos para você executar, peça para ele mesmo executar. Muitas vezes ele consegue.\n\nTécnica 17: Não, faça você (No, you go do it).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/17-va-voce-fazer.html\n\nBase: documentação oficial da Anthropic\n- Interactive mode: https://code.claude.com/docs/en/interactive-mode\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/17-va-voce-fazer.html"
+ "descricao": "Quando o Claude te devolver uma lista de passos para você executar, peça para ele mesmo executar. Muitas vezes ele consegue.\n\nTécnica 17: Não, faça você (No, you go do it).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/17-va-voce-fazer.html\n\nBase: documentação oficial da Anthropic\n- Interactive mode: https://code.claude.com/docs/en/interactive-mode\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/17-va-voce-fazer.html"
 }

@@ -2,7 +2,7 @@
 
 Nível 5 — Engenharia e automação · intermediário · recurso nativo · estável · teste: testado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/40-hooks.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/40-hooks.html
 
 ## Resumo rápido
 Hooks rodam comandos seus automaticamente em pontos do ciclo do Claude Code: antes de uma ferramenta, depois de uma edição, ao terminar. São regras que acontecem sempre, não "quase sempre".

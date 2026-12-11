@@ -2,7 +2,7 @@
 
 Nível 2 — Comunique melhor · intermediário · recurso nativo · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/18-artifacts.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/18-artifacts.html
 
 ## Resumo rápido
 Em vez de copiar o resultado para um documento ou mandar HTML por mensagem, peça ao Claude Code para publicar como artefato: uma página viva no claude.ai que se atualiza a cada versão.

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Traduz base/nivelN.yaml para base/en/ e base/es/ pelo tradutor central inema-traduz (assinatura).
+# Traduz base/nivelN.yaml para base/en/ e base/es/ pelo tradutor central arckhe-traduz (assinatura).
 # Uso: scripts/traduzir_base.sh [en|es] [N ...]   (sem argumentos: en e es, níveis 1-5)
 set -uo pipefail
 cd "$(dirname "$0")/.."
@@ -22,7 +22,7 @@ Regras:
 - Preserve aspas e escapes para o YAML continuar válido. Se um valor traduzido tiver ": " e não estiver entre aspas ou em bloco ">-", coloque-o entre aspas duplas.
 
 EOF
-        cat "base/nivel$n.yaml"; } | inema-traduz -o "base/$l/nivel$n.yaml.tmp" \
+        cat "base/nivel$n.yaml"; } | arckhe-traduz -o "base/$l/nivel$n.yaml.tmp" \
         && sed -e '/^```/d' "base/$l/nivel$n.yaml.tmp" > "base/$l/nivel$n.yaml" && rm -f "base/$l/nivel$n.yaml.tmp" \
         && python3 -c "import yaml,sys; d=yaml.safe_load(open('base/$l/nivel$n.yaml')); assert len(d['tecnicas'])>0" \
         && echo "ok $l $n" || echo "FALHOU $l $n"

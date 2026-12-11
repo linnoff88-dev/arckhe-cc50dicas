@@ -1,23 +1,24 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>42 · Modo sem interface — Claude Code | cc50dicas</title>
 <meta name="description" content="claude -p roda o Claude Code sem a tela interativa: num script, num agendador ou num pipeline. Você manda a tarefa, ele executa e devolve o resultado.">
-<link rel="canonical" href="https://inematds.github.io/cc50dicas/guia/t/42-headless.html">
-<link rel="alternate" hreflang="pt" href="https://inematds.github.io/cc50dicas/guia/t/42-headless.html">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/cc50dicas/guia/en/t/42-headless.html">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/cc50dicas/guia/es/t/42-headless.html">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/42-headless.html">
+<link rel="alternate" hreflang="pt" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/42-headless.html">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/en/t/42-headless.html">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/es/t/42-headless.html">
 <meta property="og:title" content="42 · Modo sem interface — Claude Code | cc50dicas">
 <meta property="og:description" content="claude -p roda o Claude Code sem a tela interativa: num script, num agendador ou num pipeline. Você manda a tarefa, ele executa e devolve o resultado.">
-<meta property="og:image" content="https://inematds.github.io/cc50dicas/guia/assets/banner.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/assets/banner.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--amb2:#fde68a;--sky:#38bdf8;--pro:#cbd5e1;color-scheme:dark}
-body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#a16207;--amb2:#854d0e;--sky:#0369a1;--pro:#b45309;color-scheme:light}
+:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;color-scheme:dark}
+body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;color-scheme:light}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
@@ -32,7 +33,7 @@ body.light nav{background:rgba(246,247,249,.86)}
 nav .wrap{display:flex;align-items:center;gap:18px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
 nav .sep{color:var(--mut);opacity:.45}
-nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .clubpro{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:16px;font-size:.92rem}
@@ -40,7 +41,7 @@ nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
 .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px}.lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
 .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;font-size:1.05rem}
-.btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+.btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
 body.light .btn{color:#fff}
 .btn:hover{text-decoration:none;filter:brightness(1.05)}
 .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
@@ -123,26 +124,26 @@ body.light pre{background:#0e0e14;color:#d6d6e0}
 <nav><div class="wrap">
   <a class="brand" href="../index.html">⚡ cc50dicas</a>
   <span class="sep">|</span>
-  <span class="clubpro"><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
+  <span class="clubpro"><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-cc50dicas" target="_blank" rel="noopener">ARCKHÉ AI</a></span>
   <div class="links">
     <a class="sec" href="../index.html#niveis">Os 5 níveis</a>
     <a class="sec" href="../index.html#indice">Todas as técnicas</a>
     <a class="sec" href="../../pdf/cc50dicas-pt.pdf">PDF</a>
     <span class="lang"><a class=on href="../t/42-headless.html">PT</a><a href="../en/t/42-headless.html">EN</a><a href="../es/t/42-headless.html">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="tema" title="tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/cc50dicas" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-cc50dicas" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 <main style="--c:#FB7185"><div class="wrap narrow">
 <div class="cap-hero"><div class="crumb"><a href="../index.html#indice">Todas as técnicas</a> · Nível 5 — Engenharia e automação</div>
 <h1><span class="nn">42</span> Modo sem interface</h1><div class="en">Headless mode</div><div class="badges"><span class="bd">intermediário</span><span class="bd">recurso nativo</span><span class="bd testado">testado</span></div></div>
 <div class="bloco"><h2><span class="i">02</span>Resumo rápido</h2><p class="resumo-cap">claude -p roda o Claude Code sem a tela interativa: num script, num agendador ou num pipeline. Você manda a tarefa, ele executa e devolve o resultado.</p></div><div class="bloco"><h2><span class="i">03</span>Qual problema resolve</h2><p>Tarefas repetitivas (revisar relatórios toda manhã, triagem de issues) dependem de você abrir o terminal.</p></div><div class="bloco"><h2><span class="i">04</span>Como funciona</h2><p>O modo print (-p) executa um pedido e encerra. --allowedTools define o que pode rodar sem pedir; --output-format json devolve metadados como custo e sessão; --max-turns limita turnos. --bare pula a descoberta de hooks, skills, MCP e CLAUDE.md para iniciar mais rápido.</p></div><div class="bloco"><h2><span class="i">05</span>Como usar</h2><ol class="passos"><li>Teste o pedido de forma interativa primeiro.</li><li>Passe para claude -p com as ferramentas permitidas.</li><li>Agende (cron, systemd, CI) com timeout.</li></ol><div class="cod"><div class="rot"><span>Execução simples</span><button type="button" data-ok="copiado">copiar</button></div><pre><code>claude -p &quot;Resuma os erros do log de hoje em 5 linhas&quot; --allowedTools &quot;Read,Bash(grep *)&quot;</code></pre></div><div class="cod"><div class="rot"><span>Com limite de turnos e saída JSON</span><button type="button" data-ok="copiado">copiar</button></div><pre><code>claude -p &quot;Revise CHANGELOG.md&quot; --max-turns 5 --output-format json</code></pre></div></div><div class="bloco"><h2><span class="i">06</span>Exemplo prático</h2><p>Um agendamento às 7h roda claude -p sobre os logs da noite e grava o resumo num arquivo.</p></div><div class="bloco"><h2><span class="i">07</span>Antes e depois</h2><div class="ad"><div class="card"><h3>Antes</h3><p>Tarefa que só acontece se você lembrar.</p></div><div class="card dep"><h3>Depois</h3><p>Rotina automática.</p></div></div></div><div class="bloco"><h2><span class="i">08</span>Benefícios</h2><ul class="lst"><li>Automação de tarefas recorrentes.</li></ul></div><div class="bloco"><h2><span class="i">09</span>Riscos e limitações</h2><ul class="lst"><li>Sem --bare, claude -p roda os hooks e conecta os MCP do projeto mesmo em pasta não confiável, sem perguntar. Cuidado com repositórios de terceiros.</li><li>Sempre com timeout e limite de turnos.</li><li>O modo --bare não usa o login da assinatura; ele exige ANTHROPIC_API_KEY (cobrança por API). Na assinatura, rode sem --bare e limite o que o repositório pode carregar.</li></ul></div><div class="bloco"><h2><span class="i">10</span>Compatibilidade</h2><p>Todas as versões atuais. --bare exige ANTHROPIC_API_KEY: não funciona só com o login do Pro, Max ou Team.</p><p class="mut">recurso nativo · estável</p></div><div class="bloco"><h2><span class="i">11</span>Resultado do teste</h2><p><span class="bd testado">testado</span> Todos os testes desta produção foram feitos com claude -p em Claude Code 2.1.337 (pasta evidencias/).</p></div><div class="bloco"><h2><span class="i">12</span>Referências</h2><ul class="lst"><li><a href="https://code.claude.com/docs/en/headless" target="_blank" rel="noopener">Run Claude Code programmatically</a></li><li><a href="https://code.claude.com/docs/en/cli-reference" target="_blank" rel="noopener">CLI reference</a></li></ul></div>
-<p class="fim">O manual é grátis no inema.club, direto na internet. Qual dessas você vai aplicar primeiro? <a href="https://inema.club">inema.club</a> · Atualizado em 05/12/2026</p>
+<p class="fim">O manual é grátis no arckhe, direto na internet. Qual dessas você vai aplicar primeiro? <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">arckhe</a> · Atualizado em 05/12/2026</p>
 <div class="pn">
 <a class="btn ghost" href="41-mcp.html">← 41 MCP, conectando ferramentas</a>
 <a class="btn" href="43-saida-estruturada.html">43 Saída estruturada em JSON →</a>
 </div></div></main>
-<footer><div class="wrap"><p>cc50dicas · <a href="https://github.com/inematds/cc50dicas">inematds/cc50dicas</a> · <a href="https://inema.club">INEMA.CLUB</a></p></div></footer>
+<footer><div class="wrap"><p>cc50dicas · <a href="https://github.com/linnoff88-dev/arckhe-cc50dicas">linnoff88-dev/cc50dicas</a> · <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">ARCKHÉ AI</a></p></div></footer>
 <script>(function(){var K='cc50dicas-theme',b=document.body,t=document.getElementById('themeToggle');if(!t)return;
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️'}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark')})})();

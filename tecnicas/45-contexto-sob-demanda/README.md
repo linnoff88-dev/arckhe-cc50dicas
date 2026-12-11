@@ -2,7 +2,7 @@
 
 Nível 5 — Engenharia e automação · intermediário · recurso nativo · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/45-contexto-sob-demanda.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/45-contexto-sob-demanda.html
 
 ## Resumo rápido
 Não carregue tudo em toda sessão. Skills, regras por caminho e subagentes trazem conhecimento só quando a tarefa precisa.

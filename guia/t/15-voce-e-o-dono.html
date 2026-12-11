@@ -1,23 +1,24 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>15 · Você é o dono do código — Claude Code | cc50dicas</title>
 <meta name="description" content="Uma frase do guia oficial de prompting faz o modelo cuidar do código como dono: juntar duplicações e manter o desenho em ordem.">
-<link rel="canonical" href="https://inematds.github.io/cc50dicas/guia/t/15-voce-e-o-dono.html">
-<link rel="alternate" hreflang="pt" href="https://inematds.github.io/cc50dicas/guia/t/15-voce-e-o-dono.html">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/cc50dicas/guia/en/t/15-voce-e-o-dono.html">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/cc50dicas/guia/es/t/15-voce-e-o-dono.html">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/15-voce-e-o-dono.html">
+<link rel="alternate" hreflang="pt" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/15-voce-e-o-dono.html">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/en/t/15-voce-e-o-dono.html">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/es/t/15-voce-e-o-dono.html">
 <meta property="og:title" content="15 · Você é o dono do código — Claude Code | cc50dicas">
 <meta property="og:description" content="Uma frase do guia oficial de prompting faz o modelo cuidar do código como dono: juntar duplicações e manter o desenho em ordem.">
-<meta property="og:image" content="https://inematds.github.io/cc50dicas/guia/assets/banner.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/assets/banner.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--amb2:#fde68a;--sky:#38bdf8;--pro:#cbd5e1;color-scheme:dark}
-body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#a16207;--amb2:#854d0e;--sky:#0369a1;--pro:#b45309;color-scheme:light}
+:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;color-scheme:dark}
+body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;color-scheme:light}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
@@ -32,7 +33,7 @@ body.light nav{background:rgba(246,247,249,.86)}
 nav .wrap{display:flex;align-items:center;gap:18px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
 nav .sep{color:var(--mut);opacity:.45}
-nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .clubpro{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:16px;font-size:.92rem}
@@ -40,7 +41,7 @@ nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
 .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px}.lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
 .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;font-size:1.05rem}
-.btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+.btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
 body.light .btn{color:#fff}
 .btn:hover{text-decoration:none;filter:brightness(1.05)}
 .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
@@ -123,26 +124,26 @@ body.light pre{background:#0e0e14;color:#d6d6e0}
 <nav><div class="wrap">
   <a class="brand" href="../index.html">⚡ cc50dicas</a>
   <span class="sep">|</span>
-  <span class="clubpro"><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
+  <span class="clubpro"><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-cc50dicas" target="_blank" rel="noopener">ARCKHÉ AI</a></span>
   <div class="links">
     <a class="sec" href="../index.html#niveis">Os 5 níveis</a>
     <a class="sec" href="../index.html#indice">Todas as técnicas</a>
     <a class="sec" href="../../pdf/cc50dicas-pt.pdf">PDF</a>
     <span class="lang"><a class=on href="../t/15-voce-e-o-dono.html">PT</a><a href="../en/t/15-voce-e-o-dono.html">EN</a><a href="../es/t/15-voce-e-o-dono.html">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="tema" title="tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/cc50dicas" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-cc50dicas" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
-<main style="--c:#38BDF8"><div class="wrap narrow">
+<main style="--c:#697B93"><div class="wrap narrow">
 <div class="cap-hero"><div class="crumb"><a href="../index.html#indice">Todas as técnicas</a> · Nível 2 — Comunique melhor</div>
 <h1><span class="nn">15</span> Você é o dono do código</h1><div class="en">You are the owner</div><div class="badges"><span class="bd">intermediário</span><span class="bd">técnica de prompt</span><span class="bd documentado">documentado</span></div></div>
 <div class="bloco"><h2><span class="i">02</span>Resumo rápido</h2><p class="resumo-cap">Uma frase do guia oficial de prompting faz o modelo cuidar do código como dono: juntar duplicações e manter o desenho em ordem.</p></div><div class="bloco"><h2><span class="i">03</span>Qual problema resolve</h2><p>O Claude adiciona código novo ao lado do antigo em vez de reaproveitar, e o projeto vai acumulando cópias.</p></div><div class="bloco"><h2><span class="i">04</span>Como funciona</h2><p>Segundo o guia de prompting do Fable 5.2, nos testes da Anthropic em tarefas pequenas o modelo consolidou código duplicado em menos de 10% das vezes sem a frase e em cerca de 75% com ela. Ela também aumenta tokens e mudanças que você não pediu.</p></div><div class="bloco"><h2><span class="i">05</span>Como usar</h2><ol class="passos"><li>Use a frase em projetos seus, quando quiser qualidade de longo prazo.</li><li>Deixe de fora quando o código é de outra pessoa ou você quer mudança mínima.</li></ol><div class="cod"><div class="rot"><span>Frase (no prompt ou no CLAUDE.md do projeto)</span><button type="button" data-ok="copiado">copiar</button></div><pre><code>Você é o dono e mantenedor de longo prazo desta base de código, e o desenho dela é decisão sua.</code></pre></div></div><div class="bloco"><h2><span class="i">06</span>Exemplo prático</h2><p>Ao corrigir um bug em uma de três funções quase iguais, o Claude cria uma função única e ajusta as três chamadas.</p></div><div class="bloco"><h2><span class="i">07</span>Antes e depois</h2><div class="ad"><div class="card"><h3>Antes</h3><p>Remendo local, duplicação crescendo.</p></div><div class="card dep"><h3>Depois</h3><p>Código consolidado e mais fácil de manter.</p></div></div></div><div class="bloco"><h2><span class="i">08</span>Benefícios</h2><ul class="lst"><li>Menos duplicação e dívida técnica.</li></ul></div><div class="bloco"><h2><span class="i">09</span>Riscos e limitações</h2><ul class="lst"><li>Mudanças além do pedido. Mesmo com &quot;sem refatorações extras&quot; no prompt, a Anthropic mediu consolidação em mais da metade das execuções.</li><li>Mais tokens.</li></ul></div><div class="bloco"><h2><span class="i">10</span>Compatibilidade</h2><p>Medido com Fable 5.2; vale testar no seu modelo.</p><p class="mut">técnica de prompt · estável</p></div><div class="bloco"><h2><span class="i">11</span>Resultado do teste</h2><p><span class="bd documentado">documentado</span> Números do guia oficial de prompting do Fable 5.2, conferidos em 05/12/2026. Não reproduzidos aqui.</p></div><div class="bloco"><h2><span class="i">12</span>Referências</h2><ul class="lst"><li><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2" target="_blank" rel="noopener">Prompting Claude Fable 5.2 — code ownership</a></li></ul></div>
-<p class="fim">O manual é grátis no inema.club, direto na internet. Qual dessas você vai aplicar primeiro? <a href="https://inema.club">inema.club</a> · Atualizado em 05/12/2026</p>
+<p class="fim">O manual é grátis no arckhe, direto na internet. Qual dessas você vai aplicar primeiro? <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">arckhe</a> · Atualizado em 05/12/2026</p>
 <div class="pn">
 <a class="btn ghost" href="14-seja-ambicioso.html">← 14 Seja ambicioso</a>
 <a class="btn" href="16-por-que-nao-achou.html">16 Pergunte por que ele não achou →</a>
 </div></div></main>
-<footer><div class="wrap"><p>cc50dicas · <a href="https://github.com/inematds/cc50dicas">inematds/cc50dicas</a> · <a href="https://inema.club">INEMA.CLUB</a></p></div></footer>
+<footer><div class="wrap"><p>cc50dicas · <a href="https://github.com/linnoff88-dev/arckhe-cc50dicas">linnoff88-dev/cc50dicas</a> · <a href="https://linnoff88-dev.github.io/arckhe-cc50dicas">ARCKHÉ AI</a></p></div></footer>
 <script>(function(){var K='cc50dicas-theme',b=document.body,t=document.getElementById('themeToggle');if(!t)return;
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️'}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark')})})();

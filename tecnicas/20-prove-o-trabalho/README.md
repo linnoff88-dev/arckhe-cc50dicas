@@ -2,7 +2,7 @@
 
 Nível 3 — Gerencie como um funcionário · básico · recurso nativo · estável · teste: usado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/20-prove-o-trabalho.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/20-prove-o-trabalho.html
 
 ## Resumo rápido
 Não aceite "pronto" sem prova. Diga como você confere o trabalho e mande o Claude conferir sozinho e iterar antes de te entregar.

@@ -2,7 +2,7 @@
 
 Nível 5 — Engenharia e automação · avançado · prática de engenharia · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/49-testes-de-regressao.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/49-testes-de-regressao.html
 
 ## Resumo rápido
 Guarde um conjunto fixo de tarefas com o resultado esperado e rode de novo sempre que mudar modelo, prompt, skill ou configuração. Você descobre se algo piorou antes de usar no trabalho de verdade.

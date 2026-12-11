@@ -2,7 +2,7 @@
 
 Nível 4 — Escale sua operação · básico · prática de engenharia · estável · teste: usado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/33-handoff.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/33-handoff.html
 
 ## Resumo rápido
 Antes de limpar uma sessão longa, peça um bilhete com o que foi feito, o que foi decidido e o que falta. A sessão nova começa com as conclusões, sem as tentativas falhas.

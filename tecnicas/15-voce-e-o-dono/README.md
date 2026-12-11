@@ -2,7 +2,7 @@
 
 Nível 2 — Comunique melhor · intermediário · técnica de prompt · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/15-voce-e-o-dono.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/15-voce-e-o-dono.html
 
 ## Resumo rápido
 Uma frase do guia oficial de prompting faz o modelo cuidar do código como dono: juntar duplicações e manter o desenho em ordem.

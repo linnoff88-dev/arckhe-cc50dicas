@@ -1,6 +1,6 @@
 {
  "titulo": "Você ainda copia e cola dados de outros sistemas para dentro do Claude? #ClaudeCode",
- "descricao": "O MCP é o padrão aberto que liga o Claude Code a bancos de dados, APIs, navegadores e serviços. Um comando adiciona o servidor e as ferramentas dele aparecem para o Claude.\n\nTécnica 41: MCP, conectando ferramentas (MCP).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/41-mcp.html\n\nBase: documentação oficial da Anthropic\n- Connect Claude Code to tools via MCP: https://code.claude.com/docs/en/mcp\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/41-mcp.html"
+ "descricao": "O MCP é o padrão aberto que liga o Claude Code a bancos de dados, APIs, navegadores e serviços. Um comando adiciona o servidor e as ferramentas dele aparecem para o Claude.\n\nTécnica 41: MCP, conectando ferramentas (MCP).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/41-mcp.html\n\nBase: documentação oficial da Anthropic\n- Connect Claude Code to tools via MCP: https://code.claude.com/docs/en/mcp\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/41-mcp.html"
 }

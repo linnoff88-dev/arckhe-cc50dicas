@@ -1,6 +1,6 @@
 {
  "titulo": "O Claude disse que terminou. Você testou e não funciona #ClaudeCode",
- "descricao": "Não aceite \"pronto\" sem prova. Diga como você confere o trabalho e mande o Claude conferir sozinho e iterar antes de te entregar.\n\nTécnica 20: Faça ele provar o trabalho (Make it prove it).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/20-prove-o-trabalho.html\n\nBase: documentação oficial da Anthropic\n- Best practices — give Claude a way to verify: https://code.claude.com/docs/en/best-practices\n- Skills — run and verify your app: https://code.claude.com/docs/en/skills\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/20-prove-o-trabalho.html"
+ "descricao": "Não aceite \"pronto\" sem prova. Diga como você confere o trabalho e mande o Claude conferir sozinho e iterar antes de te entregar.\n\nTécnica 20: Faça ele provar o trabalho (Make it prove it).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/20-prove-o-trabalho.html\n\nBase: documentação oficial da Anthropic\n- Best practices — give Claude a way to verify: https://code.claude.com/docs/en/best-practices\n- Skills — run and verify your app: https://code.claude.com/docs/en/skills\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/20-prove-o-trabalho.html"
 }

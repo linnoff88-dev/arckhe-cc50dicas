@@ -1,6 +1,6 @@
 {
  "titulo": "Corrigiu o Claude duas vezes e ele continua errando? Pare de corrigir #ClaudeCode",
- "descricao": "Quando você já corrigiu o Claude duas vezes e ele continua errado, não corrija uma terceira. Limpe a conversa com /clear ou volte a um ponto anterior com /rewind e reescreva o pedido com o que aprendeu.\n\nTécnica 03: Limpar e voltar no contexto (/clear and /rewind).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/03-clear-rewind.html\n\nBase: documentação oficial da Anthropic\n- Best practices — course-correct early: https://code.claude.com/docs/en/best-practices\n- Checkpointing: https://code.claude.com/docs/en/checkpointing\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/03-clear-rewind.html"
+ "descricao": "Quando você já corrigiu o Claude duas vezes e ele continua errado, não corrija uma terceira. Limpe a conversa com /clear ou volte a um ponto anterior com /rewind e reescreva o pedido com o que aprendeu.\n\nTécnica 03: Limpar e voltar no contexto (/clear and /rewind).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/03-clear-rewind.html\n\nBase: documentação oficial da Anthropic\n- Best practices — course-correct early: https://code.claude.com/docs/en/best-practices\n- Checkpointing: https://code.claude.com/docs/en/checkpointing\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/03-clear-rewind.html"
 }

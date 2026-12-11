@@ -11,7 +11,7 @@ musica: true
 voz:
   ref: nei
 correcoes:
-  enema: inema
+  enema: arckhe
   cloud: Claude
   claud: Claude
   antropik: Anthropic
@@ -69,7 +69,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">17</span><h1 style="margin-top:70px;font-size:140px">Você virou o <span class="y">estagiário</span> do <span class="y">Claude</span> Code.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Não, faça você</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:330px"><span class="nn">17</span><h1 style="margin-top:70px;font-size:140px">Você virou o <span class="y">estagiário</span> do <span class="y">Claude</span> Code.</h1><div style="margin-top:56px;font-family:Sora;font-weight:800;font-size:52px" class="k">→ Não, faça você</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: 'Ele te passa uma lista: instala isso, cria aquilo, roda o script. Responde só:'
   html: '<section class="card cc" style="--c:#38BDF8"><div class="glow"></div><style>
 
@@ -115,7 +115,7 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Não, faça você</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">No, you go do it</div><span class="chip">PROMPT</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:480px"><div class="r" style="font-family:Sora;font-weight:800;font-size:44px;letter-spacing:5px;color:#9a9aa6">A TÉCNICA</div><h1 class="k" style="font-size:150px;margin:24px 0 18px">Não, faça você</h1><div style="font-family:Sora;font-size:44px;color:#9a9aa6;margin-bottom:50px">No, you go do it</div><span class="chip">PROMPT</span></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: não, faça você. Na maioria das vezes ele consegue e ainda confere o resultado.
   html: '<section class="card cc" style="--c:#38BDF8"><div class="glow"></div><style>
 
@@ -165,7 +165,7 @@ cenas:
     <span style="white-space:nowrap">chame</span> <span style="white-space:nowrap">se</span> <span style="white-space:nowrap">precisar</span> <span style="white-space:nowrap">de</span> <span style="white-space:nowrap">algo</span> <span style="white-space:nowrap">que</span> <span style="white-space:nowrap">só</span> <span style="white-space:nowrap">eu</span> <span style="white-space:nowrap">posso</span> <span style="white-space:nowrap">fazer.</span>
 
 
-    <span class="p">›</span> <span style="white-space:nowrap">!</span> <span style="white-space:nowrap">gh</span> <span style="white-space:nowrap">auth</span> <span style="white-space:nowrap">login</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
+    <span class="p">›</span> <span style="white-space:nowrap">!</span> <span style="white-space:nowrap">gh</span> <span style="white-space:nowrap">auth</span> <span style="white-space:nowrap">login</span></pre></div><div class="selo" style="position:static;color:#9a9aa6;border-color:#3a3a46;align-self:flex-start">CONFERIDO NA DOCUMENTAÇÃO DA ANTHROPIC</div></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
 - fala: E quando for uma coisa que só você pode fazer, tipo um login, você roda com exclamação na frente, dentro da própria sessão.
   html: '<section class="card cc" style="--c:#38BDF8"><div class="glow"></div><style>
 
@@ -211,8 +211,8 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Você copiando comandos do chat para o terminal.</p></div><div class="box" style="top:840px;border-color:#38BDF8"><div class="r" style="color:#38BDF8">DEPOIS</div><p>Você só decide; ele executa.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>INEMA.CLUB</b></div></section>'
-- fala: Você já usa isso? O manual completo é grátis no inema ponto club, direto na internet.
+    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div class="box" style="top:330px"><div class="r" style="color:#f87171">ANTES</div><p>Você copiando comandos do chat para o terminal.</p></div><div class="box" style="top:840px;border-color:#38BDF8"><div class="r" style="color:#38BDF8">DEPOIS</div><p>Você só decide; ele executa.</p></div><div class="rod"><span>MANUAL GRÁTIS</span><b>ARCKHÉ AI</b></div></section>'
+- fala: Você já usa isso? O manual completo é grátis no arckhe ponto club, direto na internet.
   html: '<section class="card cc" style="--c:#38BDF8"><div class="glow"></div><style>
 
     @import url(''https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=block'');
@@ -257,4 +257,4 @@ cenas:
 
     .cc .box p{font-size:58px;line-height:1.25;font-weight:600}
 
-    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">INEMA.CLUB</div></div></section>'
+    </style><div class="topo"><span>NÍVEL 2 · COMUNIQUE MELHOR</span><span class="m">CLAUDE CODE</span></div><div style="position:absolute;left:70px;right:70px;top:460px"><h1 style="font-size:150px">VOCÊ JÁ<br>USA <span class="k">ISSO?</span></h1><div style="margin-top:80px;font-family:Sora;font-weight:800;font-size:56px;color:#9a9aa6">MANUAL COMPLETO, GRÁTIS</div><div style="font-family:Sora;font-weight:800;font-size:110px;color:#FACC15;margin-top:10px">ARCKHÉ AI</div></div></section>'

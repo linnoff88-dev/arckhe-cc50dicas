@@ -2,7 +2,7 @@
 
 Nível 4 — Escale sua operação · avançado · técnica de prompt · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/38-modelo-gerente.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/38-modelo-gerente.html
 
 ## Resumo rápido
 Coloque o modelo mais capaz só para orquestrar: planejar, distribuir tarefas para subagentes de modelos mais baratos, interpretar e verificar o que eles trazem. Ele não executa nada.

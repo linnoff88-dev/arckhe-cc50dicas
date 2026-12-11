@@ -1,6 +1,6 @@
 {
  "titulo": "Duas palavras fazem o Claude parar de entregar o mínimo #ClaudeCode",
- "descricao": "O Claude tende a ler o pedido de forma conservadora e construir o mínimo que atende. A expressão \"be ambitious\", com a descrição do que é bom, libera a versão completa.\n\nTécnica 14: Seja ambicioso (Be ambitious).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/14-seja-ambicioso.html\n\nBase: documentação oficial da Anthropic\n- Best practices — be ambitious: https://code.claude.com/docs/en/best-practices\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/14-seja-ambicioso.html"
+ "descricao": "O Claude tende a ler o pedido de forma conservadora e construir o mínimo que atende. A expressão \"be ambitious\", com a descrição do que é bom, libera a versão completa.\n\nTécnica 14: Seja ambicioso (Be ambitious).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/14-seja-ambicioso.html\n\nBase: documentação oficial da Anthropic\n- Best practices — be ambitious: https://code.claude.com/docs/en/best-practices\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/14-seja-ambicioso.html"
 }

@@ -2,7 +2,7 @@
 
 Nível 2 — Comunique melhor · intermediário · técnica de prompt · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/13-tres-planos.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/13-tres-planos.html
 
 ## Resumo rápido
 Antes de executar, peça três planos de ângulos diferentes e pergunte qual tem mais chance de dar certo e por quê.

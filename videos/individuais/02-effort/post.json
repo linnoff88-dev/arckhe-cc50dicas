@@ -1,6 +1,6 @@
 {
  "titulo": "Deixar o Claude Code no esforço máximo pode deixar a resposta pior #ClaudeCode",
- "descricao": "O effort controla quanto o modelo pensa em cada passo. Mais esforço não é sempre melhor: gasta mais tempo e mais uso, e em tarefa simples não melhora o resultado.\n\nTécnica 02: Esforço de raciocínio (Effort).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/02-effort.html\n\nBase: documentação oficial da Anthropic\n- Model configuration — Adjust effort level: https://code.claude.com/docs/en/model-config#adjust-effort-level\n- Prompting Claude Fable 5.2 — effort: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/02-effort.html"
+ "descricao": "O effort controla quanto o modelo pensa em cada passo. Mais esforço não é sempre melhor: gasta mais tempo e mais uso, e em tarefa simples não melhora o resultado.\n\nTécnica 02: Esforço de raciocínio (Effort).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/02-effort.html\n\nBase: documentação oficial da Anthropic\n- Model configuration — Adjust effort level: https://code.claude.com/docs/en/model-config#adjust-effort-level\n- Prompting Claude Fable 5.2 — effort: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/02-effort.html"
 }

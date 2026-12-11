@@ -2,7 +2,7 @@
 
 Nível 5 — Engenharia e automação · intermediário · recurso nativo · estável · teste: testado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/42-headless.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/42-headless.html
 
 ## Resumo rápido
 claude -p roda o Claude Code sem a tela interativa: num script, num agendador ou num pipeline. Você manda a tarefa, ele executa e devolve o resultado.

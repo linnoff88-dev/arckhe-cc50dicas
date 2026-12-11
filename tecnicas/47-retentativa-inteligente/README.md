@@ -2,7 +2,7 @@
 
 Nível 5 — Engenharia e automação · avançado · prática de engenharia · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/47-retentativa-inteligente.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/47-retentativa-inteligente.html
 
 ## Resumo rápido
 Nem toda falha merece nova tentativa. Separe falha temporária (rede, sobrecarga), permanente (credencial errada, arquivo ausente) e repetitiva (mesmo erro de novo), e trate cada uma de um jeito.

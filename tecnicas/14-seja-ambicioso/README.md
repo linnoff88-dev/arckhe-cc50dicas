@@ -2,7 +2,7 @@
 
 Nível 2 — Comunique melhor · básico · técnica de prompt · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/14-seja-ambicioso.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/14-seja-ambicioso.html
 
 ## Resumo rápido
 O Claude tende a ler o pedido de forma conservadora e construir o mínimo que atende. A expressão "be ambitious", com a descrição do que é bom, libera a versão completa.

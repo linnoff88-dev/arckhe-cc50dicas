@@ -1,6 +1,6 @@
 {
  "titulo": "Duas sessões do Claude no mesmo projeto, e uma apagou o trabalho da outra #ClaudeCode",
- "descricao": "Cada sessão trabalha numa cópia própria do repositório (uma worktree, com branch próprio). Vários agentes no mesmo projeto sem sobrescrever o trabalho um do outro.\n\nTécnica 44: Worktrees, isolamento entre agentes (Git worktrees).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/44-worktrees.html\n\nBase: documentação oficial da Anthropic\n- Run parallel sessions with worktrees: https://code.claude.com/docs/en/worktrees\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/44-worktrees.html"
+ "descricao": "Cada sessão trabalha numa cópia própria do repositório (uma worktree, com branch próprio). Vários agentes no mesmo projeto sem sobrescrever o trabalho um do outro.\n\nTécnica 44: Worktrees, isolamento entre agentes (Git worktrees).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/44-worktrees.html\n\nBase: documentação oficial da Anthropic\n- Run parallel sessions with worktrees: https://code.claude.com/docs/en/worktrees\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/44-worktrees.html"
 }

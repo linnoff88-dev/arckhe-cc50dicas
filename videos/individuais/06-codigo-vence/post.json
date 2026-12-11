@@ -1,6 +1,6 @@
 {
  "titulo": "Seu CLAUDE.md está mentindo para o Claude, e ele está obedecendo #ClaudeCode",
- "descricao": "Instruções envelhecem e o código muda. Diga ao Claude o que fazer quando os dois discordarem: seguir o código e avisar você da diferença.\n\nTécnica 06: Quando divergir, o código vence (The code wins).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/06-codigo-vence.html\n\nBase: documentação oficial da Anthropic\n- How Claude remembers your project — consistency: https://code.claude.com/docs/en/memory\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/06-codigo-vence.html"
+ "descricao": "Instruções envelhecem e o código muda. Diga ao Claude o que fazer quando os dois discordarem: seguir o código e avisar você da diferença.\n\nTécnica 06: Quando divergir, o código vence (The code wins).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/06-codigo-vence.html\n\nBase: documentação oficial da Anthropic\n- How Claude remembers your project — consistency: https://code.claude.com/docs/en/memory\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/06-codigo-vence.html"
 }

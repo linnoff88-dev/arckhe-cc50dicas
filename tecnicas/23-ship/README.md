@@ -2,7 +2,7 @@
 
 Nível 3 — Gerencie como um funcionário · intermediário · recurso nativo · estável · teste: documentado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/23-ship.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/23-ship.html
 
 ## Resumo rápido
 /ship abre o pull request no GitHub, revisa a mudança e fica de olho: corrige checagens que falham, responde comentários e resolve conflitos. O merge fica com você.

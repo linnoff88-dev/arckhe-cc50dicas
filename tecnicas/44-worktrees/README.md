@@ -2,7 +2,7 @@
 
 Nível 5 — Engenharia e automação · intermediário · recurso nativo · estável · teste: testado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/44-worktrees.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/44-worktrees.html
 
 ## Resumo rápido
 Cada sessão trabalha numa cópia própria do repositório (uma worktree, com branch próprio). Vários agentes no mesmo projeto sem sobrescrever o trabalho um do outro.

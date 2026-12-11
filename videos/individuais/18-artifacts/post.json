@@ -1,6 +1,6 @@
 {
  "titulo": "Pare de mandar relatório em anexo que fica velho no dia seguinte #ClaudeCode",
- "descricao": "Em vez de copiar o resultado para um documento ou mandar HTML por mensagem, peça ao Claude Code para publicar como artefato: uma página viva no claude.ai que se atualiza a cada versão.\n\nTécnica 18: Artefatos compartilháveis (Artifacts).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/18-artifacts.html\n\nBase: documentação oficial da Anthropic\n- Share session output as artifacts: https://code.claude.com/docs/en/artifacts\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/18-artifacts.html"
+ "descricao": "Em vez de copiar o resultado para um documento ou mandar HTML por mensagem, peça ao Claude Code para publicar como artefato: uma página viva no claude.ai que se atualiza a cada versão.\n\nTécnica 18: Artefatos compartilháveis (Artifacts).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/18-artifacts.html\n\nBase: documentação oficial da Anthropic\n- Share session output as artifacts: https://code.claude.com/docs/en/artifacts\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/18-artifacts.html"
 }

@@ -2,7 +2,7 @@
 
 Nível 3 — Gerencie como um funcionário · intermediário · recurso nativo · estável · teste: testado
 
-Página: https://inematds.github.io/cc50dicas/guia/t/27-regras-deny.html
+Página: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/27-regras-deny.html
 
 ## Resumo rápido
 Se um agente pode tocar em algo, assuma que um dia vai tocar. O que nunca pode acontecer não vai no prompt: vai numa regra deny ou numa credencial que não permite a ação.

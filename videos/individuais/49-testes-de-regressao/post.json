@@ -1,6 +1,6 @@
 {
  "titulo": "Você atualizou uma skill e ela parou de fazer o que fazia. E só percebeu semanas depois #ClaudeCode",
- "descricao": "Guarde um conjunto fixo de tarefas com o resultado esperado e rode de novo sempre que mudar modelo, prompt, skill ou configuração. Você descobre se algo piorou antes de usar no trabalho de verdade.\n\nTécnica 49: Testes de regressão (Regression testing).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/49-testes-de-regressao.html\n\nBase: documentação oficial da Anthropic\n- Run Claude Code programmatically: https://code.claude.com/docs/en/headless\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/49-testes-de-regressao.html"
+ "descricao": "Guarde um conjunto fixo de tarefas com o resultado esperado e rode de novo sempre que mudar modelo, prompt, skill ou configuração. Você descobre se algo piorou antes de usar no trabalho de verdade.\n\nTécnica 49: Testes de regressão (Regression testing).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/49-testes-de-regressao.html\n\nBase: documentação oficial da Anthropic\n- Run Claude Code programmatically: https://code.claude.com/docs/en/headless\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/49-testes-de-regressao.html"
 }

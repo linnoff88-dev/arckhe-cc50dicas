@@ -1,6 +1,6 @@
 {
  "titulo": "Uma frase fez o Claude limpar código duplicado em setenta e cinco por cento das… #ClaudeCode",
- "descricao": "Uma frase do guia oficial de prompting faz o modelo cuidar do código como dono: juntar duplicações e manter o desenho em ordem.\n\nTécnica 15: Você é o dono do código (You are the owner).\nManual grátis, com o comando pronto para copiar: https://inematds.github.io/cc50dicas/guia/t/15-voce-e-o-dono.html\n\nBase: documentação oficial da Anthropic\n- Prompting Claude Fable 5.2 — code ownership: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2\n\n#ClaudeCode #IA #Programação #INEMA",
- "tags": "Claude Code,Anthropic,IA,programação,agentes,INEMA",
- "url": "https://inematds.github.io/cc50dicas/guia/t/15-voce-e-o-dono.html"
+ "descricao": "Uma frase do guia oficial de prompting faz o modelo cuidar do código como dono: juntar duplicações e manter o desenho em ordem.\n\nTécnica 15: Você é o dono do código (You are the owner).\nManual grátis, com o comando pronto para copiar: https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/15-voce-e-o-dono.html\n\nBase: documentação oficial da Anthropic\n- Prompting Claude Fable 5.2 — code ownership: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2\n\n#ClaudeCode #IA #Programação #ARCKHÉ AI",
+ "tags": "Claude Code,Anthropic,IA,programação,agentes,ARCKHÉ AI",
+ "url": "https://linnoff88-dev.github.io/arckhe-cc50dicas/guia/t/15-voce-e-o-dono.html"
 }
